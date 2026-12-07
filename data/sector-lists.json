@@ -1,61 +1,61 @@
 {
- "fetchedAt": "2026-11-30",
+ "fetchedAt": "2026-12-07",
  "lists": [
   {
    "kind": "sector",
    "name": "Basic Materials",
    "sector": null,
-   "total": 433,
+   "total": 434,
    "stocks": [
     {
      "symbol": "ULTRACEMCO.NS",
      "name": "UltraTech Cement Limited",
-     "marketCap": 376903
+     "marketCap": 354936
     },
     {
      "symbol": "JSWSTEEL.NS",
      "name": "JSW Steel Limited",
-     "marketCap": 325356
+     "marketCap": 328897
     },
     {
      "symbol": "ASIANPAINT.NS",
      "name": "Asian Paints Limited",
-     "marketCap": 244035
+     "marketCap": 244696
     },
     {
      "symbol": "HINDZINC.NS",
      "name": "Hindustan Zinc Limited",
-     "marketCap": 229012
+     "marketCap": 233576
     },
     {
      "symbol": "GRASIM.NS",
      "name": "Grasim Industries Limited",
-     "marketCap": 219698
-    },
-    {
-     "symbol": "TATASTEEL.NS",
-     "name": "Tata Steel Limited",
-     "marketCap": 206721
+     "marketCap": 208574
     },
     {
      "symbol": "HINDALCO.NS",
      "name": "Hindalco Industries Limited",
-     "marketCap": 205845
+     "marketCap": 205535
+    },
+    {
+     "symbol": "TATASTEEL.NS",
+     "name": "Tata Steel Limited",
+     "marketCap": 202667
     },
     {
      "symbol": "SOLARINDS.NS",
      "name": "Solar Industries India Limited",
-     "marketCap": 181885
-    },
-    {
-     "symbol": "PIDILITIND.NS",
-     "name": "Pidilite Industries Limited",
-     "marketCap": 160216
+     "marketCap": 179758
     },
     {
      "symbol": "VAML.NS",
      "name": "Vedanta Aluminium Metal Limited",
-     "marketCap": 148983
+     "marketCap": 161183
+    },
+    {
+     "symbol": "PIDILITIND.NS",
+     "name": "Pidilite Industries Limited",
+     "marketCap": 158172
     }
    ]
   },
@@ -68,52 +68,52 @@
     {
      "symbol": "COROMANDEL.NS",
      "name": "Coromandel International Limited",
-     "marketCap": 58614
+     "marketCap": 58477
     },
     {
      "symbol": "FACT.NS",
      "name": "The Fertilisers and Chemicals Travancore Limited",
-     "marketCap": 51708
+     "marketCap": 50129
     },
     {
      "symbol": "UPL.NS",
      "name": "UPL Limited",
-     "marketCap": 48101
+     "marketCap": 47006
     },
     {
      "symbol": "PIIND.NS",
      "name": "PI Industries Limited",
-     "marketCap": 24713
+     "marketCap": 24622
     },
     {
      "symbol": "SUMICHEM.NS",
      "name": "Sumitomo Chemical India Limited",
-     "marketCap": 16781
+     "marketCap": 17982
     },
     {
      "symbol": "BAYERCROP.NS",
      "name": "Bayer CropScience Limited",
-     "marketCap": 15070
-    },
-    {
-     "symbol": "CHAMBLFERT.NS",
-     "name": "Chambal Fertilisers and Chemicals Limited",
-     "marketCap": 14654
+     "marketCap": 15193
     },
     {
      "symbol": "PARADEEP.NS",
      "name": "Paradeep Phosphates Limited",
-     "marketCap": 14436
+     "marketCap": 14530
+    },
+    {
+     "symbol": "CHAMBLFERT.NS",
+     "name": "Chambal Fertilisers and Chemicals Limited",
+     "marketCap": 14151
     },
     {
      "symbol": "EIDPARRY.NS",
      "name": "E.I.D.- Parry (India) Limited",
-     "marketCap": 11810
+     "marketCap": 11832
     },
     {
      "symbol": "MBAPL.NS",
      "name": "Madhya Bharat Agro Products Limited",
-     "marketCap": 8432
+     "marketCap": 8531
     }
    ]
   },
@@ -126,32 +126,32 @@
     {
      "symbol": "HINDALCO.NS",
      "name": "Hindalco Industries Limited",
-     "marketCap": 205845
+     "marketCap": 205535
     },
     {
      "symbol": "VAML.NS",
      "name": "Vedanta Aluminium Metal Limited",
-     "marketCap": 148983
+     "marketCap": 161183
     },
     {
      "symbol": "NATIONALUM.NS",
      "name": "National Aluminium Company Limited",
-     "marketCap": 57532
+     "marketCap": 56173
     },
     {
      "symbol": "ARFIN.NS",
      "name": "Arfin India Limited",
-     "marketCap": 1590
+     "marketCap": 1951
     },
     {
      "symbol": "MMP.NS",
      "name": "MMP Industries Limited",
-     "marketCap": 1192
+     "marketCap": 1129
     },
     {
      "symbol": "BELDING.NS",
      "name": "Belding India Limited",
-     "marketCap": 1081
+     "marketCap": 1084
     },
     {
      "symbol": "BAHETI.NS",
@@ -161,17 +161,17 @@
     {
      "symbol": "MAANALU.NS",
      "name": "Maan Aluminium Limited",
-     "marketCap": 597
+     "marketCap": 577
     },
     {
      "symbol": "MANAKALUCO.NS",
      "name": "Manaksia Aluminium Company Limited",
-     "marketCap": 196
+     "marketCap": 193
     },
     {
      "symbol": "CENTEXT.NS",
      "name": "Century Extrusions Limited",
-     "marketCap": 133
+     "marketCap": 132
     }
    ]
   },
@@ -184,52 +184,52 @@
     {
      "symbol": "ULTRACEMCO.NS",
      "name": "UltraTech Cement Limited",
-     "marketCap": 376903
+     "marketCap": 354936
     },
     {
      "symbol": "GRASIM.NS",
      "name": "Grasim Industries Limited",
-     "marketCap": 219698
+     "marketCap": 208574
     },
     {
      "symbol": "AMBUJACEM.NS",
      "name": "Ambuja Cements Limited",
-     "marketCap": 97653
+     "marketCap": 91218
     },
     {
      "symbol": "SHREECEM.NS",
      "name": "Shree Cement Limited",
-     "marketCap": 94477
+     "marketCap": 86594
     },
     {
      "symbol": "JKCEMENT.NS",
      "name": "J.K. Cement Limited",
-     "marketCap": 42571
+     "marketCap": 39523
     },
     {
      "symbol": "DALBHARAT.NS",
      "name": "Dalmia Bharat Limited",
-     "marketCap": 28107
+     "marketCap": 26976
     },
     {
      "symbol": "ACC.NS",
      "name": "ACC Limited",
-     "marketCap": 23524
+     "marketCap": 22275
     },
     {
      "symbol": "RAMCOCEM.NS",
      "name": "The Ramco Cements Limited",
-     "marketCap": 19395
+     "marketCap": 18764
     },
     {
      "symbol": "JSWCEMENT.NS",
      "name": "JSW Cement Limited",
-     "marketCap": 17744
+     "marketCap": 17083
     },
     {
      "symbol": "INDIACEM.NS",
      "name": "The India Cements Limited",
-     "marketCap": 14626
+     "marketCap": 13685
     }
    ]
   },
@@ -237,57 +237,57 @@
    "kind": "industry",
    "name": "Chemicals",
    "sector": "Basic Materials",
-   "total": 48,
+   "total": 49,
    "stocks": [
     {
      "symbol": "NAVINFLUOR.NS",
      "name": "Navin Fluorine International Limited",
-     "marketCap": 53336
+     "marketCap": 56716
     },
     {
      "symbol": "DEEPAKNTR.NS",
      "name": "Deepak Nitrite Limited",
-     "marketCap": 20924
+     "marketCap": 22008
     },
     {
      "symbol": "DEEPAKFERT.NS",
      "name": "Deepak Fertilisers And Petrochemicals Corporation Limited",
-     "marketCap": 18777
+     "marketCap": 19106
     },
     {
      "symbol": "TATACHEM.NS",
      "name": "Tata Chemicals Limited",
-     "marketCap": 17079
+     "marketCap": 17676
     },
     {
      "symbol": "RPEL.NS",
      "name": "Raghav Productivity Enhancers Limited",
-     "marketCap": 9211
+     "marketCap": 9770
     },
     {
      "symbol": "GNFC.NS",
      "name": "Gujarat Narmada Valley Fertilizers & Chemicals Limited",
-     "marketCap": 6587
+     "marketCap": 6500
     },
     {
      "symbol": "ACI.NS",
      "name": "Archean Chemical Industries Limited",
-     "marketCap": 5410
-    },
-    {
-     "symbol": "FOSECOIND.NS",
-     "name": "Foseco India Limited",
-     "marketCap": 4527
-    },
-    {
-     "symbol": "GUJALKALI.NS",
-     "name": "Gujarat Alkalies and Chemicals Limited",
-     "marketCap": 4172
+     "marketCap": 5794
     },
     {
      "symbol": "CHEMPLASTS.NS",
      "name": "Chemplast Sanmar Limited",
-     "marketCap": 4067
+     "marketCap": 4737
+    },
+    {
+     "symbol": "FOSECOIND.NS",
+     "name": "Foseco India Limited",
+     "marketCap": 4592
+    },
+    {
+     "symbol": "EPIGRAL.NS",
+     "name": "Epigral Limited",
+     "marketCap": 4374
     }
    ]
   },
@@ -300,32 +300,32 @@
     {
      "symbol": "HINDCOPPER.NS",
      "name": "Hindustan Copper Limited",
-     "marketCap": 40446
+     "marketCap": 39421
     },
     {
      "symbol": "CUBEXTUB.NS",
      "name": "Cubex Tubings Limited",
-     "marketCap": 311
+     "marketCap": 325
     },
     {
      "symbol": "BHAGYANGR.NS",
      "name": "Bhagyanagar India Limited",
-     "marketCap": 257
+     "marketCap": 232
     },
     {
      "symbol": "MCL.NS",
      "name": "M Tek Copper Limited",
-     "marketCap": 140
+     "marketCap": 139
     },
     {
      "symbol": "RAJMET.NS",
      "name": "Rajnandini Metal Limited",
-     "marketCap": 78
+     "marketCap": 79
     },
     {
      "symbol": "SAGARDEEP.NS",
      "name": "Sagardeep Alloys Limited",
-     "marketCap": 42
+     "marketCap": 43
     }
    ]
   },
@@ -338,7 +338,7 @@
     {
      "symbol": "DECNGOLD.NS",
      "name": "Deccan Gold Mines Limited",
-     "marketCap": 3294
+     "marketCap": 3358
     }
    ]
   },
@@ -351,37 +351,37 @@
     {
      "symbol": "CENTURYPLY.NS",
      "name": "Century Plyboards (India) Limited",
-     "marketCap": 14565
+     "marketCap": 13759
     },
     {
      "symbol": "GREENLAM.NS",
      "name": "Greenlam Industries Limited",
-     "marketCap": 5493
+     "marketCap": 5767
     },
     {
      "symbol": "GREENPLY.NS",
      "name": "Greenply Industries Limited",
-     "marketCap": 3357
+     "marketCap": 3251
     },
     {
      "symbol": "GREENPANEL.NS",
      "name": "Greenpanel Industries Limited",
-     "marketCap": 1848
+     "marketCap": 1871
     },
     {
      "symbol": "IWP.NS",
      "name": "The Indian Wood Products Company Limited",
-     "marketCap": 214
+     "marketCap": 213
     },
     {
      "symbol": "ARCHIDPLY.NS",
      "name": "Archidply Industries Limited",
-     "marketCap": 166
+     "marketCap": 156
     },
     {
      "symbol": "WIPL.NS",
      "name": "The Western India Plywoods Limited",
-     "marketCap": 138
+     "marketCap": 137
     }
    ]
   },
@@ -394,52 +394,52 @@
     {
      "symbol": "HINDZINC.NS",
      "name": "Hindustan Zinc Limited",
-     "marketCap": 229012
+     "marketCap": 233576
     },
     {
      "symbol": "VEDL.NS",
      "name": "Vedanta Limited",
-     "marketCap": 94957
+     "marketCap": 96058
     },
     {
      "symbol": "VOGL.NS",
      "name": "Vedanta Oil and Gas Limited",
-     "marketCap": 11373
+     "marketCap": 11572
     },
     {
      "symbol": "JAINREC.NS",
      "name": "Jain Resource Recycling Limited",
-     "marketCap": 9621
+     "marketCap": 9561
     },
     {
      "symbol": "IMFA.NS",
      "name": "Indian Metals and Ferro Alloys Limited",
-     "marketCap": 5347
+     "marketCap": 5361
     },
     {
      "symbol": "MOIL.NS",
      "name": "MOIL Limited",
-     "marketCap": 4483
+     "marketCap": 4751
     },
     {
      "symbol": "ASHAPURMIN.NS",
      "name": "Ashapura Minechem Limited",
-     "marketCap": 3993
+     "marketCap": 3847
     },
     {
      "symbol": "JGCHEM.NS",
      "name": "J.G. Chemicals Limited",
-     "marketCap": 1959
+     "marketCap": 1985
     },
     {
      "symbol": "20MICRONS.NS",
      "name": "20 Microns Limited",
-     "marketCap": 643
+     "marketCap": 614
     },
     {
      "symbol": "NILE.NS",
      "name": "Nile Limited",
-     "marketCap": 346
+     "marketCap": 354
     }
    ]
   },
@@ -452,7 +452,7 @@
     {
      "symbol": "IGIL.NS",
      "name": "International Gemological Institute Limited",
-     "marketCap": 20350
+     "marketCap": 21009
     }
    ]
   },
@@ -465,52 +465,52 @@
     {
      "symbol": "JKPAPER.NS",
      "name": "JK Paper Limited",
-     "marketCap": 6343
+     "marketCap": 6419
     },
     {
      "symbol": "WSTCSTPAPR.NS",
      "name": "West Coast Paper Mills Limited",
-     "marketCap": 4361
+     "marketCap": 4266
     },
     {
      "symbol": "SESHAPAPER.NS",
      "name": "Seshasayee Paper and Boards Limited",
-     "marketCap": 1335
+     "marketCap": 1301
     },
     {
      "symbol": "ANDHRAPAP.NS",
      "name": "Andhra Paper Limited",
-     "marketCap": 1244
+     "marketCap": 1227
     },
     {
      "symbol": "NRAIL.NS",
      "name": "N R Agarwal Industries Limited",
-     "marketCap": 997
+     "marketCap": 1017
     },
     {
      "symbol": "TNPL.NS",
      "name": "Tamil Nadu Newsprint and Papers Limited",
-     "marketCap": 932
+     "marketCap": 920
     },
     {
      "symbol": "PDMJEPAPER.NS",
      "name": "Pudumjee Paper Products Limited",
-     "marketCap": 824
+     "marketCap": 792
     },
     {
      "symbol": "EMAMIPAP.NS",
      "name": "Emami Paper Mills Limited",
-     "marketCap": 682
+     "marketCap": 667
     },
     {
      "symbol": "KUANTUM.NS",
      "name": "Kuantum Papers Limited",
-     "marketCap": 614
+     "marketCap": 611
     },
     {
-     "symbol": "VOITHPAPR.NS",
-     "name": "Voith Paper Fabrics India Limited",
-     "marketCap": 591
+     "symbol": "SATIA.NS",
+     "name": "Satia Industries Limited",
+     "marketCap": 586
     }
    ]
   },
@@ -523,52 +523,52 @@
     {
      "symbol": "ASIANPAINT.NS",
      "name": "Asian Paints Limited",
-     "marketCap": 244035
+     "marketCap": 244696
     },
     {
      "symbol": "SOLARINDS.NS",
      "name": "Solar Industries India Limited",
-     "marketCap": 181885
+     "marketCap": 179758
     },
     {
      "symbol": "PIDILITIND.NS",
      "name": "Pidilite Industries Limited",
-     "marketCap": 160216
-    },
-    {
-     "symbol": "LINDEINDIA.NS",
-     "name": "Linde India Limited",
-     "marketCap": 58091
-    },
-    {
-     "symbol": "BERGEPAINT.NS",
-     "name": "Berger Paints India Limited",
-     "marketCap": 54825
+     "marketCap": 158172
     },
     {
      "symbol": "FLUOROCHEM.NS",
      "name": "Gujarat Fluorochemicals Limited",
-     "marketCap": 54065
+     "marketCap": 59290
+    },
+    {
+     "symbol": "LINDEINDIA.NS",
+     "name": "Linde India Limited",
+     "marketCap": 56062
+    },
+    {
+     "symbol": "BERGEPAINT.NS",
+     "name": "Berger Paints India Limited",
+     "marketCap": 54219
     },
     {
      "symbol": "ACUTAAS.NS",
      "name": "Acutaas Chemicals Limited",
-     "marketCap": 33444
+     "marketCap": 35508
     },
     {
      "symbol": "HSCL.NS",
      "name": "Himadri Speciality Chemical Limited",
-     "marketCap": 27474
+     "marketCap": 28458
     },
     {
      "symbol": "AETHER.NS",
      "name": "Aether Industries Limited",
-     "marketCap": 23751
+     "marketCap": 24945
     },
     {
      "symbol": "FINEORG.NS",
      "name": "Fine Organic Industries Limited",
-     "marketCap": 17792
+     "marketCap": 19348
     }
    ]
   },
@@ -581,52 +581,52 @@
     {
      "symbol": "JSWSTEEL.NS",
      "name": "JSW Steel Limited",
-     "marketCap": 325356
+     "marketCap": 328897
     },
     {
      "symbol": "TATASTEEL.NS",
      "name": "Tata Steel Limited",
-     "marketCap": 206721
+     "marketCap": 202667
     },
     {
      "symbol": "JINDALSTEL.NS",
      "name": "Jindal Steel Limited",
-     "marketCap": 116558
+     "marketCap": 112995
     },
     {
      "symbol": "LLOYDSME.NS",
      "name": "Lloyds Metals and Energy Limited",
-     "marketCap": 86205
+     "marketCap": 85136
     },
     {
      "symbol": "SAIL.NS",
      "name": "Steel Authority of India Limited",
-     "marketCap": 67022
+     "marketCap": 67121
     },
     {
      "symbol": "WELCORP.NS",
      "name": "Welspun Corp Limited",
-     "marketCap": 61174
+     "marketCap": 63062
     },
     {
      "symbol": "NMDC.NS",
      "name": "NMDC Limited",
-     "marketCap": 61173
+     "marketCap": 59609
     },
     {
      "symbol": "JSL.NS",
      "name": "Jindal Stainless Limited",
-     "marketCap": 60626
+     "marketCap": 58406
     },
     {
      "symbol": "APLAPOLLO.NS",
      "name": "APL Apollo Tubes Limited",
-     "marketCap": 44531
+     "marketCap": 43315
     },
     {
      "symbol": "SHYAMMETL.NS",
      "name": "Shyam Metalics and Energy Limited",
-     "marketCap": 36719
+     "marketCap": 37691
     }
    ]
   },
@@ -639,52 +639,52 @@
     {
      "symbol": "BHARTIARTL.NS",
      "name": "Bharti Airtel Limited",
-     "marketCap": 1339173
+     "marketCap": 1282207
     },
     {
      "symbol": "IDEA.NS",
      "name": "Vodafone Idea Limited",
-     "marketCap": 126111
+     "marketCap": 130337
     },
     {
      "symbol": "INDUSTOWER.NS",
      "name": "Indus Towers Limited",
-     "marketCap": 100032
+     "marketCap": 100995
     },
     {
      "symbol": "NAUKRI.NS",
      "name": "Info Edge (India) Limited",
-     "marketCap": 78480
+     "marketCap": 79834
     },
     {
      "symbol": "BHARTIHEXA.NS",
      "name": "Bharti Hexacom Limited",
-     "marketCap": 77705
+     "marketCap": 77290
     },
     {
      "symbol": "TATACOMM.NS",
      "name": "Tata Communications Limited",
-     "marketCap": 49874
+     "marketCap": 50201
     },
     {
      "symbol": "SUNTV.NS",
      "name": "Sun TV Network Limited",
-     "marketCap": 25338
+     "marketCap": 25939
     },
     {
      "symbol": "AFFLE.NS",
      "name": "Affle 3i Limited",
-     "marketCap": 23667
+     "marketCap": 23400
     },
     {
      "symbol": "PFOCUS.NS",
      "name": "Prime Focus Limited",
-     "marketCap": 17620
+     "marketCap": 18135
     },
     {
-     "symbol": "NAZARA.NS",
-     "name": "Nazara Technologies Limited",
-     "marketCap": 15941
+     "symbol": "PVRINOX.NS",
+     "name": "PVR INOX Limited",
+     "marketCap": 16311
     }
    ]
   },
@@ -697,37 +697,37 @@
     {
      "symbol": "AFFLE.NS",
      "name": "Affle 3i Limited",
-     "marketCap": 23667
+     "marketCap": 23400
     },
     {
      "symbol": "BCG.NS",
      "name": "Brightcom Group Limited",
-     "marketCap": 1752
+     "marketCap": 1700
     },
     {
      "symbol": "SIGNPOST.NS",
      "name": "Signpost India Limited",
-     "marketCap": 1109
+     "marketCap": 1106
     },
     {
      "symbol": "PRAVEG.NS",
      "name": "Praveg Limited",
-     "marketCap": 531
+     "marketCap": 539
     },
     {
      "symbol": "RKSWAMY.NS",
      "name": "R K Swamy Limited",
-     "marketCap": 403
+     "marketCap": 395
     },
     {
      "symbol": "TOUCHWOOD.NS",
      "name": "Touchwood Entertainment Limited",
-     "marketCap": 64
+     "marketCap": 62
     },
     {
      "symbol": "ODIGMA.NS",
      "name": "Odigma Consultancy Solutions Limited",
-     "marketCap": 59
+     "marketCap": 58
     }
    ]
   },
@@ -740,42 +740,42 @@
     {
      "symbol": "SUNTV.NS",
      "name": "Sun TV Network Limited",
-     "marketCap": 25338
+     "marketCap": 25939
     },
     {
      "symbol": "ZEEL.NS",
      "name": "Zee Entertainment Enterprises Limited",
-     "marketCap": 6454
+     "marketCap": 6623
     },
     {
      "symbol": "NDTV.NS",
      "name": "New Delhi Television Limited",
-     "marketCap": 702
+     "marketCap": 695
     },
     {
      "symbol": "TVTODAY.NS",
      "name": "T.V. Today Network Limited",
-     "marketCap": 598
+     "marketCap": 610
     },
     {
      "symbol": "ZEEMEDIA.NS",
      "name": "Zee Media Corporation Limited",
-     "marketCap": 446
+     "marketCap": 467
     },
     {
      "symbol": "ENIL.NS",
      "name": "Entertainment Network (India) Limited",
-     "marketCap": 379
+     "marketCap": 364
     },
     {
      "symbol": "AQYLON.NS",
      "name": "Aqylon Nexus Limited",
-     "marketCap": 288
+     "marketCap": 330
     },
     {
      "symbol": "RADIOCITY.NS",
      "name": "Music Broadcast Limited",
-     "marketCap": 205
+     "marketCap": 211
     },
     {
      "symbol": "BAGFILMS.NS",
@@ -785,7 +785,7 @@
     {
      "symbol": "RAJTV.NS",
      "name": "Raj Television Network Limited",
-     "marketCap": 41
+     "marketCap": 42
     }
    ]
   },
@@ -798,7 +798,7 @@
     {
      "symbol": "NAZARA.NS",
      "name": "Nazara Technologies Limited",
-     "marketCap": 15941
+     "marketCap": 16051
     }
    ]
   },
@@ -811,52 +811,52 @@
     {
      "symbol": "PFOCUS.NS",
      "name": "Prime Focus Limited",
-     "marketCap": 17620
+     "marketCap": 18135
     },
     {
      "symbol": "PVRINOX.NS",
      "name": "PVR INOX Limited",
-     "marketCap": 15826
+     "marketCap": 16311
     },
     {
      "symbol": "SAREGAMA.NS",
      "name": "Saregama India Limited",
-     "marketCap": 11602
+     "marketCap": 11313
     },
     {
      "symbol": "TIPSMUSIC.NS",
      "name": "Tips Music Limited",
-     "marketCap": 9744
+     "marketCap": 10290
     },
     {
      "symbol": "NETWORK18.NS",
      "name": "Network18 Media & Investments Limited",
-     "marketCap": 3820
+     "marketCap": 3793
     },
     {
      "symbol": "IMAGICAA.NS",
      "name": "Imagicaaworld Entertainment Limited",
-     "marketCap": 2259
+     "marketCap": 2264
     },
     {
      "symbol": "MMWL.NS",
      "name": "Media Matrix Worldwide Limited",
-     "marketCap": 2183
+     "marketCap": 1894
     },
     {
      "symbol": "SUNSHINE.NS",
      "name": "Sunshine Pictures Limited",
-     "marketCap": 1652
+     "marketCap": 1849
     },
     {
      "symbol": "HATHWAY.NS",
      "name": "Hathway Cable and Datacom Limited",
-     "marketCap": 1613
+     "marketCap": 1628
     },
     {
      "symbol": "PANORAMA.NS",
      "name": "Panorama Studios International Limited",
-     "marketCap": 1452
+     "marketCap": 1410
     }
    ]
   },
@@ -869,22 +869,22 @@
     {
      "symbol": "NAUKRI.NS",
      "name": "Info Edge (India) Limited",
-     "marketCap": 78480
+     "marketCap": 79834
     },
     {
      "symbol": "JUSTDIAL.NS",
      "name": "Just Dial Limited",
-     "marketCap": 5759
+     "marketCap": 6050
     },
     {
      "symbol": "MATRIMONY.NS",
      "name": "Matrimony.com Limited",
-     "marketCap": 1083
+     "marketCap": 1088
     },
     {
      "symbol": "DGCONTENT.NS",
      "name": "Digicontent Limited",
-     "marketCap": 120
+     "marketCap": 114
     }
    ]
   },
@@ -897,47 +897,47 @@
     {
      "symbol": "MPSLTD.NS",
      "name": "MPS Limited",
-     "marketCap": 3543
-    },
-    {
-     "symbol": "DBCORP.NS",
-     "name": "D. B. Corp Limited",
-     "marketCap": 2607
+     "marketCap": 3383
     },
     {
      "symbol": "NAVNETEDUL.NS",
      "name": "Navneet Education Limited",
-     "marketCap": 2607
+     "marketCap": 2619
+    },
+    {
+     "symbol": "DBCORP.NS",
+     "name": "D. B. Corp Limited",
+     "marketCap": 2531
     },
     {
      "symbol": "JAGRAN.NS",
      "name": "Jagran Prakashan Limited",
-     "marketCap": 1412
+     "marketCap": 1439
     },
     {
      "symbol": "SANDESH.NS",
      "name": "The Sandesh Limited",
-     "marketCap": 736
+     "marketCap": 717
     },
     {
      "symbol": "HMVL.NS",
      "name": "Hindustan Media Ventures Limited",
-     "marketCap": 729
+     "marketCap": 715
     },
     {
      "symbol": "HTMEDIA.NS",
      "name": "HT Media Limited",
-     "marketCap": 555
+     "marketCap": 559
     },
     {
      "symbol": "SCHAND.NS",
      "name": "S Chand And Company Limited",
-     "marketCap": 418
+     "marketCap": 445
     },
     {
      "symbol": "SAMBHAAV.NS",
      "name": "Sambhaav Media Limited",
-     "marketCap": 102
+     "marketCap": 108
     },
     {
      "symbol": "CYBERMEDIA.NS",
@@ -955,52 +955,52 @@
     {
      "symbol": "BHARTIARTL.NS",
      "name": "Bharti Airtel Limited",
-     "marketCap": 1339173
+     "marketCap": 1282207
     },
     {
      "symbol": "IDEA.NS",
      "name": "Vodafone Idea Limited",
-     "marketCap": 126111
+     "marketCap": 130337
     },
     {
      "symbol": "INDUSTOWER.NS",
      "name": "Indus Towers Limited",
-     "marketCap": 100032
+     "marketCap": 100995
     },
     {
      "symbol": "BHARTIHEXA.NS",
      "name": "Bharti Hexacom Limited",
-     "marketCap": 77705
+     "marketCap": 77290
     },
     {
      "symbol": "TATACOMM.NS",
      "name": "Tata Communications Limited",
-     "marketCap": 49874
+     "marketCap": 50201
     },
     {
      "symbol": "RAILTEL.NS",
      "name": "RailTel Corporation of India Limited",
-     "marketCap": 7905
+     "marketCap": 7748
     },
     {
      "symbol": "TTML.NS",
      "name": "Tata Teleservices (Maharashtra) Limited",
-     "marketCap": 6301
+     "marketCap": 6389
     },
     {
      "symbol": "ROUTE.NS",
      "name": "Route Mobile Limited",
-     "marketCap": 2734
+     "marketCap": 2766
     },
     {
      "symbol": "STLNETWORK.NS",
      "name": "STL Networks Limited",
-     "marketCap": 2016
+     "marketCap": 2237
     },
     {
      "symbol": "MTNL.NS",
      "name": "Mahanagar Telephone Nigam Limited",
-     "marketCap": 1503
+     "marketCap": 1625
     }
    ]
   },
@@ -1008,57 +1008,47 @@
    "kind": "sector",
    "name": "Consumer Cyclical",
    "sector": null,
-   "total": 510,
+   "total": 509,
    "stocks": [
     {
      "symbol": "MARUTI.NS",
      "name": "Maruti Suzuki India Limited",
-     "marketCap": 436391
-    },
-    {
-     "symbol": "M&M.NS",
-     "name": "Mahindra & Mahindra Limited",
-     "marketCap": 420267
+     "marketCap": 427305
     },
     {
      "symbol": "TITAN.NS",
      "name": "Titan Company Limited",
-     "marketCap": 418368
+     "marketCap": 414233
+    },
+    {
+     "symbol": "M&M.NS",
+     "name": "Mahindra & Mahindra Limited",
+     "marketCap": 404657
     },
     {
      "symbol": "ETERNAL.NS",
      "name": "Eternal Limited",
-     "marketCap": 351744
+     "marketCap": 349164
     },
     {
      "symbol": "BAJAJ-AUTO.NS",
      "name": "Bajaj Auto Limited",
-     "marketCap": 289918
+     "marketCap": 278926
     },
     {
      "symbol": "EICHERMOT.NS",
      "name": "Eicher Motors Limited",
-     "marketCap": 221560
+     "marketCap": 222658
     },
     {
      "symbol": "MOTHERSON.NS",
      "name": "Samvardhana Motherson International Limited",
-     "marketCap": 183836
+     "marketCap": 177532
     },
     {
      "symbol": "TRENT.NS",
      "name": "Trent Limited",
-     "marketCap": 176447
-    },
-    {
-     "symbol": "HYUNDAI.NS",
-     "name": "Hyundai Motor India Limited",
-     "marketCap": 161371
-    },
-    {
-     "symbol": "TMCV.NS",
-     "name": "Tata Motors Limited",
-     "marketCap": 157993
+     "marketCap": 177092
     }
    ]
   },
@@ -1066,57 +1056,57 @@
    "kind": "industry",
    "name": "Apparel Manufacturing",
    "sector": "Consumer Cyclical",
-   "total": 32,
+   "total": 31,
    "stocks": [
     {
      "symbol": "PAGEIND.NS",
      "name": "Page Industries Limited",
-     "marketCap": 34287
+     "marketCap": 35575
     },
     {
      "symbol": "PGIL.NS",
      "name": "Pearl Global Industries Limited",
-     "marketCap": 14116
+     "marketCap": 14293
     },
     {
      "symbol": "MANYAVAR.NS",
      "name": "Vedant Fashions Limited",
-     "marketCap": 11387
+     "marketCap": 11930
     },
     {
      "symbol": "GOKEX.NS",
      "name": "Gokaldas Exports Limited",
-     "marketCap": 5822
+     "marketCap": 5711
     },
     {
      "symbol": "ABFRL.NS",
      "name": "Aditya Birla Fashion and Retail Limited",
-     "marketCap": 4798
-    },
-    {
-     "symbol": "RAYMONDLSL.NS",
-     "name": "Raymond Lifestyle Limited",
-     "marketCap": 3463
-    },
-    {
-     "symbol": "LUXIND.NS",
-     "name": "Lux Industries Limited",
-     "marketCap": 3405
+     "marketCap": 4616
     },
     {
      "symbol": "SBC.NS",
      "name": "SBC Exports Limited",
-     "marketCap": 3338
+     "marketCap": 3510
+    },
+    {
+     "symbol": "LUXIND.NS",
+     "name": "Lux Industries Limited",
+     "marketCap": 3459
     },
     {
      "symbol": "KITEX.NS",
      "name": "Kitex Garments Limited",
-     "marketCap": 3064
+     "marketCap": 3347
+    },
+    {
+     "symbol": "RAYMONDLSL.NS",
+     "name": "Raymond Lifestyle Limited",
+     "marketCap": 3252
     },
     {
      "symbol": "KKCL.NS",
      "name": "Kewal Kiran Clothing Limited",
-     "marketCap": 2539
+     "marketCap": 2531
     }
    ]
   },
@@ -1129,52 +1119,52 @@
     {
      "symbol": "TRENT.NS",
      "name": "Trent Limited",
-     "marketCap": 176447
+     "marketCap": 177092
     },
     {
      "symbol": "METROBRAND.NS",
      "name": "Metro Brands Limited",
-     "marketCap": 22233
+     "marketCap": 22492
     },
     {
      "symbol": "ABLBL.NS",
      "name": "Aditya Birla Lifestyle Brands Limited",
-     "marketCap": 9654
+     "marketCap": 9713
     },
     {
      "symbol": "V2RETAIL.NS",
      "name": "V2 Retail Limited",
-     "marketCap": 5289
+     "marketCap": 5277
     },
     {
      "symbol": "ARVINDFASN.NS",
      "name": "Arvind Fashions Limited",
-     "marketCap": 4751
+     "marketCap": 4731
     },
     {
      "symbol": "STYLEBAAZA.NS",
      "name": "Baazar Style Retail Limited",
-     "marketCap": 4128
-    },
-    {
-     "symbol": "GOCOLORS.NS",
-     "name": "Go Fashion (India) Limited",
-     "marketCap": 1435
+     "marketCap": 4666
     },
     {
      "symbol": "KALAMANDIR.NS",
      "name": "Sai Silks (Kalamandir) Limited",
-     "marketCap": 1380
+     "marketCap": 1514
+    },
+    {
+     "symbol": "GOCOLORS.NS",
+     "name": "Go Fashion (India) Limited",
+     "marketCap": 1362
     },
     {
      "symbol": "MUFTI.NS",
      "name": "Credo Brands Marketing Limited",
-     "marketCap": 485
+     "marketCap": 491
     },
     {
      "symbol": "SSDL.NS",
      "name": "Saraswati Saree Depot Limited",
-     "marketCap": 244
+     "marketCap": 257
     }
    ]
   },
@@ -1187,22 +1177,22 @@
     {
      "symbol": "CARTRADE.NS",
      "name": "CarTrade Tech Limited",
-     "marketCap": 12330
+     "marketCap": 12377
     },
     {
      "symbol": "LANDMARK.NS",
      "name": "Landmark Cars Limited",
-     "marketCap": 1785
+     "marketCap": 1747
     },
     {
      "symbol": "PVSL.NS",
      "name": "Popular Vehicles and Services Limited",
-     "marketCap": 605
+     "marketCap": 613
     },
     {
      "symbol": "COMPEAU.NS",
      "name": "Competent Automobiles Company Limited",
-     "marketCap": 233
+     "marketCap": 219
     }
    ]
   },
@@ -1215,52 +1205,47 @@
     {
      "symbol": "MARUTI.NS",
      "name": "Maruti Suzuki India Limited",
-     "marketCap": 436391
+     "marketCap": 427305
     },
     {
      "symbol": "M&M.NS",
      "name": "Mahindra & Mahindra Limited",
-     "marketCap": 420267
+     "marketCap": 404657
     },
     {
      "symbol": "BAJAJ-AUTO.NS",
      "name": "Bajaj Auto Limited",
-     "marketCap": 289918
+     "marketCap": 278926
     },
     {
      "symbol": "EICHERMOT.NS",
      "name": "Eicher Motors Limited",
-     "marketCap": 221560
+     "marketCap": 222658
     },
     {
      "symbol": "HYUNDAI.NS",
      "name": "Hyundai Motor India Limited",
-     "marketCap": 161371
+     "marketCap": 156820
     },
     {
      "symbol": "TMCV.NS",
      "name": "Tata Motors Limited",
-     "marketCap": 157993
+     "marketCap": 156447
     },
     {
      "symbol": "HEROMOTOCO.NS",
      "name": "Hero MotoCorp Limited",
-     "marketCap": 114733
+     "marketCap": 108388
     },
     {
      "symbol": "TMPV.NS",
      "name": "Tata Motors Passenger Vehicles Limited",
-     "marketCap": 96072
+     "marketCap": 95999
     },
     {
      "symbol": "ATHERENERG.NS",
      "name": "Ather Energy Limited",
-     "marketCap": 79569
-    },
-    {
-     "symbol": "FORCEMOT.NS",
-     "name": "Force Motors Limited",
-     "marketCap": 27851
+     "marketCap": 76942
     }
    ]
   },
@@ -1273,52 +1258,47 @@
     {
      "symbol": "MOTHERSON.NS",
      "name": "Samvardhana Motherson International Limited",
-     "marketCap": 183836
+     "marketCap": 177532
     },
     {
      "symbol": "UNOMINDA.NS",
      "name": "Uno Minda Limited",
-     "marketCap": 80395
+     "marketCap": 81995
     },
     {
      "symbol": "SONACOMS.NS",
      "name": "Sona BLW Precision Forgings Limited",
-     "marketCap": 57486
+     "marketCap": 61272
     },
     {
      "symbol": "SCHAEFFLER.NS",
      "name": "Schaeffler India Limited",
-     "marketCap": 57195
+     "marketCap": 57570
     },
     {
      "symbol": "MRF.NS",
      "name": "MRF Limited",
-     "marketCap": 56373
+     "marketCap": 54632
     },
     {
      "symbol": "BALKRISIND.NS",
      "name": "Balkrishna Industries Limited",
-     "marketCap": 46862
+     "marketCap": 44881
     },
     {
      "symbol": "ENDURANCE.NS",
      "name": "Endurance Technologies Limited",
-     "marketCap": 36819
+     "marketCap": 35242
     },
     {
      "symbol": "DHOOTTRANS.NS",
      "name": "Dhoot Transmission Limited",
-     "marketCap": 34248
-    },
-    {
-     "symbol": "EXIDEIND.NS",
-     "name": "Exide Industries Limited",
-     "marketCap": 33431
+     "marketCap": 34174
     },
     {
      "symbol": "CRAFTSMAN.NS",
      "name": "Craftsman Automation Limited",
-     "marketCap": 31778
+     "marketCap": 32424
     }
    ]
   },
@@ -1331,42 +1311,42 @@
     {
      "symbol": "VMM.NS",
      "name": "Vishal Mega Mart Limited",
-     "marketCap": 46848
+     "marketCap": 41189
     },
     {
      "symbol": "VMART.NS",
      "name": "V-Mart Retail Limited",
-     "marketCap": 6196
+     "marketCap": 6313
     },
     {
      "symbol": "SHOPERSTOP.NS",
      "name": "Shoppers Stop Limited",
-     "marketCap": 4239
+     "marketCap": 4303
     },
     {
      "symbol": "PATELRMART.NS",
      "name": "Patel Retail Limited",
-     "marketCap": 771
+     "marketCap": 799
     },
     {
      "symbol": "SPENCERS.NS",
      "name": "Spencer's Retail Limited",
-     "marketCap": 174
+     "marketCap": 178
     },
     {
      "symbol": "FELDVR.NS",
      "name": "Future Enterprises Limited",
-     "marketCap": 99
+     "marketCap": 89
     },
     {
      "symbol": "OSIAHYPER.NS",
      "name": "Osia Hyper Retail Limited",
-     "marketCap": 26
+     "marketCap": 24
     },
     {
      "symbol": "FEL.NS",
      "name": "Future Enterprises Limited",
-     "marketCap": 15
+     "marketCap": 18
     }
    ]
   },
@@ -1379,52 +1359,52 @@
     {
      "symbol": "BATAINDIA.NS",
      "name": "Bata India Limited",
-     "marketCap": 8021
+     "marketCap": 7776
     },
     {
      "symbol": "SAFARI.NS",
      "name": "Safari Industries (India) Limited",
-     "marketCap": 7579
+     "marketCap": 7336
     },
     {
      "symbol": "RELAXO.NS",
      "name": "Relaxo Footwears Limited",
-     "marketCap": 6668
+     "marketCap": 6578
     },
     {
      "symbol": "CAMPUS.NS",
      "name": "Campus Activewear Limited",
-     "marketCap": 5835
+     "marketCap": 6268
     },
     {
      "symbol": "REDTAPE.NS",
      "name": "REDTAPE Limited",
-     "marketCap": 5750
+     "marketCap": 5881
     },
     {
      "symbol": "VIPIND.NS",
      "name": "V.I.P. Industries Limited",
-     "marketCap": 3517
+     "marketCap": 3305
     },
     {
      "symbol": "BIL.NS",
      "name": "Bhartiya International Ltd.",
-     "marketCap": 1423
+     "marketCap": 1426
     },
     {
      "symbol": "SREEL.NS",
      "name": "Sreeleathers Limited",
-     "marketCap": 600
+     "marketCap": 591
     },
     {
      "symbol": "KDGREEN.NS",
      "name": "KD Green Industries Limited",
-     "marketCap": 425
+     "marketCap": 432
     },
     {
      "symbol": "LIBERTSHOE.NS",
      "name": "Liberty Shoes Ltd.",
-     "marketCap": 421
+     "marketCap": 412
     }
    ]
   },
@@ -1437,52 +1417,52 @@
     {
      "symbol": "VOLTAS.NS",
      "name": "Voltas Limited",
-     "marketCap": 38512
+     "marketCap": 39865
     },
     {
      "symbol": "AMBER.NS",
      "name": "Amber Enterprises India Limited",
-     "marketCap": 24017
+     "marketCap": 24121
     },
     {
      "symbol": "CROMPTON.NS",
      "name": "Crompton Greaves Consumer Electricals Limited",
-     "marketCap": 13462
+     "marketCap": 12608
     },
     {
      "symbol": "WHIRLPOOL.NS",
      "name": "Whirlpool of India Limited",
-     "marketCap": 10270
+     "marketCap": 10411
     },
     {
      "symbol": "CELLO.NS",
      "name": "Cello World Limited",
-     "marketCap": 8566
+     "marketCap": 8077
     },
     {
      "symbol": "EUREKAFORB.NS",
      "name": "Eureka Forbes Limited",
-     "marketCap": 7351
+     "marketCap": 7731
     },
     {
      "symbol": "TTKPRESTIG.NS",
      "name": "TTK Prestige Limited",
-     "marketCap": 7059
+     "marketCap": 6876
     },
     {
      "symbol": "SFL.NS",
      "name": "Sheela Foam Limited",
-     "marketCap": 6144
+     "marketCap": 6091
     },
     {
      "symbol": "STYLAMIND.NS",
      "name": "Stylam Industries Limited",
-     "marketCap": 5407
+     "marketCap": 5703
     },
     {
      "symbol": "IFBIND.NS",
      "name": "IFB Industries Limited",
-     "marketCap": 4574
+     "marketCap": 4609
     }
    ]
   },
@@ -1495,12 +1475,12 @@
     {
      "symbol": "BUILDPRO.NS",
      "name": "Shankara Buildpro Limited",
-     "marketCap": 1983
+     "marketCap": 1867
     },
     {
      "symbol": "SHANKARA.NS",
      "name": "Shankara Building Products Limited",
-     "marketCap": 262
+     "marketCap": 259
     }
    ]
   },
@@ -1513,47 +1493,47 @@
     {
      "symbol": "ETERNAL.NS",
      "name": "Eternal Limited",
-     "marketCap": 351744
+     "marketCap": 349164
     },
     {
      "symbol": "MEESHO.NS",
      "name": "Meesho Limited",
-     "marketCap": 121263
+     "marketCap": 124431
     },
     {
      "symbol": "NYKAA.NS",
      "name": "FSN E-Commerce Ventures Limited",
-     "marketCap": 103711
+     "marketCap": 104012
     },
     {
      "symbol": "SWIGGY.NS",
      "name": "Swiggy Limited",
-     "marketCap": 46828
+     "marketCap": 46424
     },
     {
      "symbol": "INDIAMART.NS",
      "name": "IndiaMART InterMESH Limited",
-     "marketCap": 9267
+     "marketCap": 9172
     },
     {
      "symbol": "FIRSTCRY.NS",
      "name": "Brainbees Solutions Limited",
-     "marketCap": 8194
+     "marketCap": 7984
     },
     {
      "symbol": "RTNINDIA.NS",
      "name": "RattanIndia Enterprises Limited",
-     "marketCap": 3357
+     "marketCap": 3206
     },
     {
      "symbol": "ACEVECTOR.NS",
      "name": "AceVector Limited",
-     "marketCap": 1022
+     "marketCap": 1018
     },
     {
      "symbol": "ISFT.NS",
      "name": "IntraSoft Technologies Limited",
-     "marketCap": 197
+     "marketCap": 204
     },
     {
      "symbol": "DIGIDRIVE.NS",
@@ -1571,12 +1551,12 @@
     {
      "symbol": "WONDERLA.NS",
      "name": "Wonderla Holidays Limited",
-     "marketCap": 3078
+     "marketCap": 3133
     },
     {
      "symbol": "NICCOPAR.NS",
      "name": "Nicco Parks & Resorts Limited",
-     "marketCap": 318
+     "marketCap": 327
     },
     {
      "symbol": "CRAVATEX.NS",
@@ -1599,52 +1579,47 @@
     {
      "symbol": "INDHOTEL.NS",
      "name": "The Indian Hotels Company Limited",
-     "marketCap": 127298
+     "marketCap": 129091
     },
     {
      "symbol": "THELEELA.NS",
      "name": "Leela Palaces Hotels & Resorts Limited",
-     "marketCap": 23706
+     "marketCap": 23506
     },
     {
      "symbol": "EIHOTEL.NS",
      "name": "EIH Limited",
-     "marketCap": 21835
+     "marketCap": 22103
     },
     {
      "symbol": "VENTIVE.NS",
      "name": "Ventive Hospitality Limited",
-     "marketCap": 12577
+     "marketCap": 12236
     },
     {
      "symbol": "LEMONTREE.NS",
      "name": "Lemon Tree Hotels Limited",
-     "marketCap": 9933
+     "marketCap": 9904
     },
     {
      "symbol": "ITDC.NS",
      "name": "India Tourism Development Corporation Limited",
-     "marketCap": 5740
+     "marketCap": 5706
     },
     {
      "symbol": "ELEVATE.NS",
      "name": "Elevate Campuses Limited",
-     "marketCap": 5171
+     "marketCap": 5202
     },
     {
      "symbol": "JUNIPER.NS",
      "name": "Juniper Hotels Limited",
-     "marketCap": 4357
+     "marketCap": 4332
     },
     {
      "symbol": "SAMHI.NS",
      "name": "SAMHI Hotels Limited",
-     "marketCap": 3548
-    },
-    {
-     "symbol": "ORIENTHOT.NS",
-     "name": "Oriental Hotels Limited",
-     "marketCap": 3155
+     "marketCap": 3407
     }
    ]
   },
@@ -1657,52 +1632,52 @@
     {
      "symbol": "TITAN.NS",
      "name": "Titan Company Limited",
-     "marketCap": 418368
+     "marketCap": 414233
     },
     {
      "symbol": "KALYANKJIL.NS",
      "name": "Kalyan Jewellers India Limited",
-     "marketCap": 68229
+     "marketCap": 71160
     },
     {
      "symbol": "LALITHAA.NS",
      "name": "Lalithaa Jewellery Mart Limited",
-     "marketCap": 17085
+     "marketCap": 17911
     },
     {
      "symbol": "PCJEWELLER.NS",
      "name": "PC Jeweller Limited",
-     "marketCap": 13888
+     "marketCap": 15359
     },
     {
      "symbol": "SKYGOLD.NS",
      "name": "Sky Gold and Diamonds Limited",
-     "marketCap": 13511
+     "marketCap": 14276
     },
     {
      "symbol": "THANGAMAYL.NS",
      "name": "Thangamayil Jewellery Limited",
-     "marketCap": 11768
+     "marketCap": 11358
     },
     {
      "symbol": "BLUESTONE.NS",
      "name": "BlueStone Jewellery and Lifestyle Limited",
-     "marketCap": 10637
+     "marketCap": 10663
     },
     {
      "symbol": "PNGJL.NS",
      "name": "P N Gadgil Jewellers Limited",
-     "marketCap": 8425
-    },
-    {
-     "symbol": "TIMEX.NS",
-     "name": "Timex Group India Limited",
-     "marketCap": 7660
+     "marketCap": 8547
     },
     {
      "symbol": "ETHOSLTD.NS",
      "name": "Ethos Limited",
-     "marketCap": 7388
+     "marketCap": 7434
+    },
+    {
+     "symbol": "KDDL.NS",
+     "name": "KDDL Limited",
+     "marketCap": 5546
     }
    ]
   },
@@ -1715,52 +1690,52 @@
     {
      "symbol": "TIMETECHNO.NS",
      "name": "Time Technoplast Limited",
-     "marketCap": 10313
+     "marketCap": 9967
     },
     {
      "symbol": "EPL.NS",
      "name": "EPL Limited",
-     "marketCap": 7509
+     "marketCap": 7282
     },
     {
      "symbol": "UFLEX.NS",
      "name": "Uflex Limited",
-     "marketCap": 4195
+     "marketCap": 4122
     },
     {
      "symbol": "AGI.NS",
      "name": "AGI Greenpac Limited",
-     "marketCap": 4172
+     "marketCap": 4084
     },
     {
      "symbol": "TCPLPACK.NS",
      "name": "TCPL Packaging Limited",
-     "marketCap": 3939
+     "marketCap": 4079
     },
     {
      "symbol": "JINDALPOLY.NS",
      "name": "Jindal Poly Films Limited",
-     "marketCap": 2741
+     "marketCap": 2693
     },
     {
      "symbol": "KNACK.NS",
      "name": "Knack Packaging Limited",
-     "marketCap": 2482
+     "marketCap": 2353
     },
     {
      "symbol": "MOLDTKPAC.NS",
      "name": "Mold-Tek Packaging Limited",
-     "marketCap": 2239
+     "marketCap": 2200
     },
     {
      "symbol": "COSMOFIRST.NS",
      "name": "Cosmo First Limited",
-     "marketCap": 2089
+     "marketCap": 2097
     },
     {
      "symbol": "HUHTAMAKI.NS",
      "name": "Huhtamaki India Limited",
-     "marketCap": 1691
+     "marketCap": 1747
     }
    ]
   },
@@ -1773,17 +1748,17 @@
     {
      "symbol": "ITCHOTELS.NS",
      "name": "ITC Hotels Limited",
-     "marketCap": 40881
+     "marketCap": 41039
     },
     {
      "symbol": "MHRIL.NS",
      "name": "Mahindra Holidays & Resorts India Limited",
-     "marketCap": 3981
+     "marketCap": 3812
     },
     {
      "symbol": "DELTACORP.NS",
      "name": "Delta Corp Limited",
-     "marketCap": 2292
+     "marketCap": 2294
     }
    ]
   },
@@ -1796,42 +1771,42 @@
     {
      "symbol": "DEVYANI.NS",
      "name": "Devyani International Limited",
-     "marketCap": 15911
+     "marketCap": 15650
     },
     {
      "symbol": "TRAVELFOOD.NS",
      "name": "Travel Food Services Limited",
-     "marketCap": 14908
+     "marketCap": 14894
     },
     {
      "symbol": "WESTLIFE.NS",
      "name": "Westlife Foodworld Limited",
-     "marketCap": 9765
-    },
-    {
-     "symbol": "SAPPHIRE.NS",
-     "name": "Sapphire Foods India Limited",
-     "marketCap": 6674
+     "marketCap": 9810
     },
     {
      "symbol": "RBA.NS",
      "name": "Restaurant Brands Asia Limited",
-     "marketCap": 6243
+     "marketCap": 6846
+    },
+    {
+     "symbol": "SAPPHIRE.NS",
+     "name": "Sapphire Foods India Limited",
+     "marketCap": 6632
     },
     {
      "symbol": "UFBL.NS",
      "name": "United Foodbrands Limited",
-     "marketCap": 2008
+     "marketCap": 1881
     },
     {
      "symbol": "SPECIALITY.NS",
      "name": "Speciality Restaurants Limited",
-     "marketCap": 674
+     "marketCap": 652
     },
     {
      "symbol": "COFFEEDAY.NS",
      "name": "Coffee Day Enterprises Limited",
-     "marketCap": 584
+     "marketCap": 625
     },
     {
      "symbol": "DANGEE.NS",
@@ -1849,22 +1824,22 @@
     {
      "symbol": "AVL.NS",
      "name": "Aditya Vision Limited",
-     "marketCap": 7236
+     "marketCap": 6972
     },
     {
      "symbol": "EMIL.NS",
      "name": "Electronics Mart India Limited",
-     "marketCap": 5036
+     "marketCap": 5198
     },
     {
      "symbol": "SSRETAIL.NS",
      "name": "SS RETAIL LIMITED",
-     "marketCap": 4908
+     "marketCap": 4855
     },
     {
      "symbol": "PRAXIS.NS",
      "name": "Praxis Home Retail Limited",
-     "marketCap": 91
+     "marketCap": 93
     },
     {
      "symbol": "ARCHIES.NS",
@@ -1882,52 +1857,52 @@
     {
      "symbol": "KPRMILL.NS",
      "name": "K.P.R. Mill Limited",
-     "marketCap": 41593
+     "marketCap": 41521
     },
     {
      "symbol": "WELSPUNLIV.NS",
      "name": "Welspun Living Limited",
-     "marketCap": 26999
+     "marketCap": 26826
     },
     {
      "symbol": "VTL.NS",
      "name": "Vardhman Textiles Limited",
-     "marketCap": 15301
+     "marketCap": 15304
     },
     {
      "symbol": "ARVIND.NS",
      "name": "Arvind Limited",
-     "marketCap": 13609
+     "marketCap": 13157
     },
     {
      "symbol": "ICIL.NS",
      "name": "Indo Count Industries Limited",
-     "marketCap": 12707
+     "marketCap": 13632
     },
     {
      "symbol": "TRIDENT.NS",
      "name": "Trident Limited",
-     "marketCap": 12082
+     "marketCap": 12275
     },
     {
      "symbol": "GARFIBRES.NS",
      "name": "Garware Technical Fibres Limited",
-     "marketCap": 7089
+     "marketCap": 6894
     },
     {
      "symbol": "FILATEX.NS",
      "name": "Filatex India Limited",
-     "marketCap": 5007
+     "marketCap": 5191
     },
     {
      "symbol": "SANATHAN.NS",
      "name": "Sanathan Textiles Limited",
-     "marketCap": 4777
+     "marketCap": 5066
     },
     {
      "symbol": "NITINSPIN.NS",
      "name": "Nitin Spinners Limited",
-     "marketCap": 4050
+     "marketCap": 4208
     }
    ]
   },
@@ -1940,32 +1915,32 @@
     {
      "symbol": "IRCTC.NS",
      "name": "Indian Railway Catering & Tourism Corporation Limited",
-     "marketCap": 36636
+     "marketCap": 35652
     },
     {
      "symbol": "TBOTEK.NS",
      "name": "TBO Tek Limited",
-     "marketCap": 16403
+     "marketCap": 16257
     },
     {
      "symbol": "IXIGO.NS",
      "name": "Le Travenues Technology Limited",
-     "marketCap": 7344
+     "marketCap": 7014
     },
     {
      "symbol": "THOMASCOOK.NS",
      "name": "Thomas Cook (India) Limited",
-     "marketCap": 5852
+     "marketCap": 6218
     },
     {
      "symbol": "EASEMYTRIP.NS",
      "name": "Easy Trip Planners Limited",
-     "marketCap": 2407
+     "marketCap": 2379
     },
     {
      "symbol": "YATRA.NS",
      "name": "Yatra Online Limited",
-     "marketCap": 1329
+     "marketCap": 1423
     }
    ]
   },
@@ -1978,52 +1953,52 @@
     {
      "symbol": "HINDUNILVR.NS",
      "name": "Hindustan Unilever Limited",
-     "marketCap": 504387
+     "marketCap": 523465
     },
     {
      "symbol": "ITC.NS",
      "name": "ITC Limited",
-     "marketCap": 389203
+     "marketCap": 381621
     },
     {
      "symbol": "NESTLEIND.NS",
      "name": "Nestlé India Limited",
-     "marketCap": 255270
+     "marketCap": 252609
     },
     {
      "symbol": "DMART.NS",
      "name": "Avenue Supermarts Limited",
-     "marketCap": 235797
+     "marketCap": 229100
     },
     {
      "symbol": "VBL.NS",
      "name": "Varun Beverages Limited",
-     "marketCap": 148866
-    },
-    {
-     "symbol": "BRITANNIA.NS",
-     "name": "Britannia Industries Limited",
-     "marketCap": 120309
+     "marketCap": 147276
     },
     {
      "symbol": "MARICO.NS",
      "name": "Marico Limited",
-     "marketCap": 118862
+     "marketCap": 122244
+    },
+    {
+     "symbol": "BRITANNIA.NS",
+     "name": "Britannia Industries Limited",
+     "marketCap": 119085
     },
     {
      "symbol": "TATACONSUM.NS",
      "name": "Tata Consumer Products Limited",
-     "marketCap": 110076
+     "marketCap": 112570
     },
     {
      "symbol": "UNITDSPR.NS",
      "name": "United Spirits Limited",
-     "marketCap": 104733
+     "marketCap": 104875
     },
     {
      "symbol": "GODREJCP.NS",
      "name": "Godrej Consumer Products Limited",
-     "marketCap": 93800
+     "marketCap": 94670
     }
    ]
   },
@@ -2036,12 +2011,12 @@
     {
      "symbol": "UBL.NS",
      "name": "United Breweries Limited",
-     "marketCap": 34077
+     "marketCap": 33804
     },
     {
      "symbol": "SDBL.NS",
      "name": "Som Distilleries & Breweries Limited",
-     "marketCap": 1540
+     "marketCap": 1482
     }
    ]
   },
@@ -2054,17 +2029,17 @@
     {
      "symbol": "VBL.NS",
      "name": "Varun Beverages Limited",
-     "marketCap": 148866
+     "marketCap": 147276
     },
     {
      "symbol": "VINCOFE.NS",
      "name": "Vintage Coffee and Beverages Limited",
-     "marketCap": 2195
+     "marketCap": 2179
     },
     {
      "symbol": "RAMANEWS.NS",
      "name": "Shree Rama Newsprint Limited",
-     "marketCap": 402
+     "marketCap": 409
     }
    ]
   },
@@ -2077,52 +2052,52 @@
     {
      "symbol": "UNITDSPR.NS",
      "name": "United Spirits Limited",
-     "marketCap": 104733
+     "marketCap": 104875
     },
     {
      "symbol": "RADICO.NS",
      "name": "Radico Khaitan Limited",
-     "marketCap": 64430
+     "marketCap": 62332
     },
     {
      "symbol": "ABDL.NS",
      "name": "Allied Blenders and Distillers Limited",
-     "marketCap": 24175
+     "marketCap": 24041
     },
     {
      "symbol": "TI.NS",
      "name": "Tilaknagar Industries Ltd.",
-     "marketCap": 13773
-    },
-    {
-     "symbol": "PICCADIL.NS",
-     "name": "Piccadily Agro Industries Limited",
-     "marketCap": 5081
+     "marketCap": 14159
     },
     {
      "symbol": "IGLSPIRITS.NS",
      "name": "IGL Spirits Limited",
-     "marketCap": 4837
+     "marketCap": 5039
+    },
+    {
+     "symbol": "PICCADIL.NS",
+     "name": "Piccadily Agro Industries Limited",
+     "marketCap": 4803
     },
     {
      "symbol": "GLOBUSSPR.NS",
      "name": "Globus Spirits Limited",
-     "marketCap": 2324
+     "marketCap": 2300
     },
     {
      "symbol": "GMBREW.NS",
      "name": "G.M. Breweries Limited",
-     "marketCap": 1928
+     "marketCap": 1987
     },
     {
      "symbol": "SULA.NS",
      "name": "Sula Vineyards Limited",
-     "marketCap": 1137
+     "marketCap": 1167
     },
     {
      "symbol": "ASALCBR.NS",
      "name": "Associated Alcohols & Breweries Limited",
-     "marketCap": 1024
+     "marketCap": 1018
     }
    ]
   },
@@ -2135,52 +2110,52 @@
     {
      "symbol": "BALRAMCHIN.NS",
      "name": "Balrampur Chini Mills Limited",
-     "marketCap": 14161
+     "marketCap": 14615
     },
     {
      "symbol": "TRIVENI.NS",
      "name": "Triveni Engineering & Industries Limited",
-     "marketCap": 5144
+     "marketCap": 5965
     },
     {
      "symbol": "BAJAJHIND.NS",
      "name": "Bajaj Hindusthan Sugar Limited",
-     "marketCap": 4130
-    },
-    {
-     "symbol": "DALMIASUG.NS",
-     "name": "Dalmia Bharat Sugar and Industries Limited",
-     "marketCap": 3939
+     "marketCap": 4412
     },
     {
      "symbol": "RENUKA.NS",
      "name": "Shree Renuka Sugars Limited",
-     "marketCap": 3931
+     "marketCap": 4310
+    },
+    {
+     "symbol": "DALMIASUG.NS",
+     "name": "Dalmia Bharat Sugar and Industries Limited",
+     "marketCap": 4291
     },
     {
      "symbol": "BANARISUG.NS",
      "name": "Bannari Amman Sugars Limited",
-     "marketCap": 3918
+     "marketCap": 3901
     },
     {
      "symbol": "AVADHSUGAR.NS",
      "name": "Avadh Sugar & Energy Limited",
-     "marketCap": 1751
+     "marketCap": 1935
     },
     {
      "symbol": "UTTAMSUGAR.NS",
      "name": "Uttam Sugar Mills Limited",
-     "marketCap": 1437
+     "marketCap": 1559
     },
     {
      "symbol": "DHAMPURSUG.NS",
      "name": "Dhampur Sugar Mills Limited",
-     "marketCap": 1238
+     "marketCap": 1264
     },
     {
      "symbol": "DWARKESH.NS",
      "name": "Dwarikesh Sugar Industries Limited",
-     "marketCap": 874
+     "marketCap": 939
     }
    ]
   },
@@ -2193,7 +2168,7 @@
     {
      "symbol": "DMART.NS",
      "name": "Avenue Supermarts Limited",
-     "marketCap": 235797
+     "marketCap": 229100
     }
    ]
   },
@@ -2206,52 +2181,52 @@
     {
      "symbol": "PWL.NS",
      "name": "Physicswallah Limited",
-     "marketCap": 40145
+     "marketCap": 40244
     },
     {
      "symbol": "SEIL.NS",
      "name": "Shanti Educational Initiatives Limited",
-     "marketCap": 3118
+     "marketCap": 3065
     },
     {
      "symbol": "CRIZAC.NS",
      "name": "Crizac Limited",
-     "marketCap": 2521
+     "marketCap": 2502
     },
     {
      "symbol": "NIITMTS.NS",
      "name": "NIIT Learning Systems Limited",
-     "marketCap": 2318
+     "marketCap": 2408
     },
     {
      "symbol": "JKSHAH.NS",
      "name": "J.K. Shah Commerce Education Limited",
-     "marketCap": 1788
+     "marketCap": 1735
     },
     {
      "symbol": "NIITLTD.NS",
      "name": "NIIT Limited",
-     "marketCap": 929
+     "marketCap": 931
     },
     {
      "symbol": "JARO.NS",
      "name": "Jaro Institute of Technology Management and Research Limited",
-     "marketCap": 871
+     "marketCap": 869
     },
     {
      "symbol": "GLOBAL.NS",
      "name": "Global Education Limited",
-     "marketCap": 736
+     "marketCap": 746
     },
     {
      "symbol": "APTECHT.NS",
      "name": "Aptech Limited",
-     "marketCap": 473
+     "marketCap": 469
     },
     {
      "symbol": "CPEDU.NS",
      "name": "Career Point Edutech Ltd.",
-     "marketCap": 341
+     "marketCap": 339
     }
    ]
   },
@@ -2259,57 +2234,57 @@
    "kind": "industry",
    "name": "Farm Products",
    "sector": "Consumer Defensive",
-   "total": 29,
+   "total": 28,
    "stocks": [
     {
      "symbol": "AEROPLANE.NS",
      "name": "Amir Chand Jagdish Kumar (Exports) Limited",
-     "marketCap": 2510
-    },
-    {
-     "symbol": "VENKEYS.NS",
-     "name": "Venky's (India) Limited",
-     "marketCap": 1909
+     "marketCap": 2696
     },
     {
      "symbol": "ANDREWYU.NS",
      "name": "Andrew Yule & Company Limited",
-     "marketCap": 1156
+     "marketCap": 1111
     },
     {
      "symbol": "DBOL.NS",
      "name": "Dhampur Bio Organics Limited",
-     "marketCap": 1009
+     "marketCap": 1056
     },
     {
      "symbol": "APEX.NS",
      "name": "Apex Frozen Foods Limited",
-     "marketCap": 873
+     "marketCap": 1012
     },
     {
      "symbol": "MGEL.NS",
      "name": "Mangalam Global Enterprise Limited",
-     "marketCap": 617
+     "marketCap": 633
     },
     {
      "symbol": "SHINDL.NS",
      "name": "Sharat Industries Limited",
-     "marketCap": 602
+     "marketCap": 611
     },
     {
      "symbol": "KNAGRI.NS",
      "name": "KN Agri Resources Limited",
-     "marketCap": 600
+     "marketCap": 606
     },
     {
      "symbol": "HALDER.NS",
      "name": "Halder Venture Limited",
-     "marketCap": 434
+     "marketCap": 455
     },
     {
      "symbol": "SAKUMA.NS",
      "name": "Sakuma Exports Limited",
-     "marketCap": 288
+     "marketCap": 274
+    },
+    {
+     "symbol": "HARRMALAYA.NS",
+     "name": "Harrisons Malayalam Limited",
+     "marketCap": 273
     }
    ]
   },
@@ -2322,22 +2297,22 @@
     {
      "symbol": "DODLA.NS",
      "name": "Dodla Dairy Limited",
-     "marketCap": 6404
+     "marketCap": 6778
     },
     {
      "symbol": "VADILENT.NS",
      "name": "Vadilal Enterprises Limited",
-     "marketCap": 751
+     "marketCap": 734
     },
     {
      "symbol": "ESSENTIA.NS",
      "name": "Integra Essentia Limited",
-     "marketCap": 158
+     "marketCap": 153
     },
     {
      "symbol": "ANIKINDS.NS",
      "name": "Anik Industries Limited",
-     "marketCap": 107
+     "marketCap": 109
     },
     {
      "symbol": "ASIANTNE.NS",
@@ -2355,7 +2330,7 @@
     {
      "symbol": "RETAIL.NS",
      "name": "JHS Svendgaard Retail Ventures Limited",
-     "marketCap": 24
+     "marketCap": 26
     }
    ]
   },
@@ -2368,52 +2343,52 @@
     {
      "symbol": "HINDUNILVR.NS",
      "name": "Hindustan Unilever Limited",
-     "marketCap": 504387
+     "marketCap": 523465
     },
     {
      "symbol": "MARICO.NS",
      "name": "Marico Limited",
-     "marketCap": 118862
+     "marketCap": 122244
     },
     {
      "symbol": "GODREJCP.NS",
      "name": "Godrej Consumer Products Limited",
-     "marketCap": 93800
+     "marketCap": 94670
     },
     {
      "symbol": "DABUR.NS",
      "name": "Dabur India Limited",
-     "marketCap": 71992
+     "marketCap": 72382
     },
     {
      "symbol": "CUPID.NS",
      "name": "Cupid Limited",
-     "marketCap": 56469
+     "marketCap": 61014
     },
     {
      "symbol": "COLPAL.NS",
      "name": "Colgate-Palmolive (India) Limited",
-     "marketCap": 49482
+     "marketCap": 47054
     },
     {
      "symbol": "GILLETTE.NS",
      "name": "Gillette India Limited",
-     "marketCap": 23621
+     "marketCap": 24931
     },
     {
      "symbol": "PGHH.NS",
      "name": "Procter & Gamble Hygiene and Health Care Limited",
-     "marketCap": 23287
+     "marketCap": 22919
     },
     {
      "symbol": "EMAMILTD.NS",
      "name": "Emami Limited",
-     "marketCap": 18035
+     "marketCap": 18026
     },
     {
      "symbol": "HONASA.NS",
      "name": "Honasa Consumer Limited",
-     "marketCap": 17355
+     "marketCap": 17697
     }
    ]
   },
@@ -2421,57 +2396,57 @@
    "kind": "industry",
    "name": "Packaged Foods",
    "sector": "Consumer Defensive",
-   "total": 62,
+   "total": 63,
    "stocks": [
     {
      "symbol": "NESTLEIND.NS",
      "name": "Nestlé India Limited",
-     "marketCap": 255270
+     "marketCap": 252609
     },
     {
      "symbol": "BRITANNIA.NS",
      "name": "Britannia Industries Limited",
-     "marketCap": 120309
+     "marketCap": 119085
     },
     {
      "symbol": "TATACONSUM.NS",
      "name": "Tata Consumer Products Limited",
-     "marketCap": 110076
+     "marketCap": 112570
     },
     {
      "symbol": "PATANJALI.NS",
      "name": "Patanjali Foods Limited",
-     "marketCap": 42817
-    },
-    {
-     "symbol": "MILKYMIST.NS",
-     "name": "Milky Mist Dairy Food Limited",
-     "marketCap": 27803
+     "marketCap": 43611
     },
     {
      "symbol": "HATSUN.NS",
      "name": "Hatsun Agro Product Limited",
-     "marketCap": 24170
+     "marketCap": 26567
+    },
+    {
+     "symbol": "MILKYMIST.NS",
+     "name": "Milky Mist Dairy Food Limited",
+     "marketCap": 25359
     },
     {
      "symbol": "AWL.NS",
      "name": "AWL Agri Business Limited",
-     "marketCap": 22040
+     "marketCap": 21359
     },
     {
      "symbol": "ZYDUSWELL.NS",
      "name": "Zydus Wellness Limited",
-     "marketCap": 14411
+     "marketCap": 14316
     },
     {
      "symbol": "LTFOODS.NS",
      "name": "LT Foods Limited",
-     "marketCap": 14144
+     "marketCap": 14192
     },
     {
-     "symbol": "BIKAJI.NS",
-     "name": "Bikaji Foods International Limited",
-     "marketCap": 13314
+     "symbol": "CCL.NS",
+     "name": "CCL Products (India) Limited",
+     "marketCap": 13262
     }
    ]
   },
@@ -2484,22 +2459,22 @@
     {
      "symbol": "ITC.NS",
      "name": "ITC Limited",
-     "marketCap": 389203
+     "marketCap": 381621
     },
     {
      "symbol": "GODFRYPHLP.NS",
      "name": "Godfrey Phillips India Limited",
-     "marketCap": 30103
+     "marketCap": 27639
     },
     {
      "symbol": "VSTIND.NS",
      "name": "VST Industries Limited",
-     "marketCap": 3331
+     "marketCap": 3251
     },
     {
      "symbol": "ELITECON.NS",
      "name": "Elitecon International Limited",
-     "marketCap": 620
+     "marketCap": 531
     },
     {
      "symbol": "NTCIND.NS",
@@ -2522,52 +2497,37 @@
     {
      "symbol": "ADANIENT.NS",
      "name": "Adani Enterprises Limited",
-     "marketCap": 357261
+     "marketCap": 353850
     },
     {
      "symbol": "ONGC.NS",
      "name": "Oil and Natural Gas Corporation Limited",
-     "marketCap": 281043
+     "marketCap": 284289
     },
     {
      "symbol": "COALINDIA.NS",
      "name": "Coal India Limited",
-     "marketCap": 240932
+     "marketCap": 240655
     },
     {
      "symbol": "BPCL.NS",
      "name": "Bharat Petroleum Corporation Limited",
-     "marketCap": 135144
+     "marketCap": 127379
     },
     {
      "symbol": "HINDPETRO.NS",
      "name": "Hindustan Petroleum Corporation Limited",
-     "marketCap": 82134
+     "marketCap": 81176
     },
     {
      "symbol": "OIL.NS",
      "name": "Oil India Limited",
-     "marketCap": 73051
-    },
-    {
-     "symbol": "PETRONET.NS",
-     "name": "Petronet LNG Limited",
-     "marketCap": 50250
+     "marketCap": 70538
     },
     {
      "symbol": "AEGISLOG.NS",
      "name": "Aegis Logistics Limited",
-     "marketCap": 48877
-    },
-    {
-     "symbol": "AEGISVOPAK.NS",
-     "name": "Aegis Vopak Terminals Limited",
-     "marketCap": 31759
-    },
-    {
-     "symbol": "MRPL.NS",
-     "name": "Mangalore Refinery and Petrochemicals Limited",
-     "marketCap": 28900
+     "marketCap": 53516
     }
    ]
   },
@@ -2580,7 +2540,7 @@
     {
      "symbol": "ABAN.NS",
      "name": "Aban Offshore Limited",
-     "marketCap": 81
+     "marketCap": 84
     }
    ]
   },
@@ -2593,27 +2553,27 @@
     {
      "symbol": "DEEPINDS.NS",
      "name": "Deep Industries Limited",
-     "marketCap": 4019
-    },
-    {
-     "symbol": "HINDOILEXP.NS",
-     "name": "Hindustan Oil Exploration Company Limited",
-     "marketCap": 3093
+     "marketCap": 3996
     },
     {
      "symbol": "ANTELOPUS.NS",
      "name": "Antelopus Selan Energy Limited",
-     "marketCap": 2937
+     "marketCap": 2945
+    },
+    {
+     "symbol": "HINDOILEXP.NS",
+     "name": "Hindustan Oil Exploration Company Limited",
+     "marketCap": 2907
     },
     {
      "symbol": "PRABHA.NS",
      "name": "Prabha Energy Limited",
-     "marketCap": 2733
+     "marketCap": 2862
     },
     {
      "symbol": "GNRL.NS",
      "name": "Gujarat Natural Resources Limited",
-     "marketCap": 1687
+     "marketCap": 1684
     }
    ]
   },
@@ -2626,52 +2586,52 @@
     {
      "symbol": "AEGISVOPAK.NS",
      "name": "Aegis Vopak Terminals Limited",
-     "marketCap": 31759
+     "marketCap": 34021
     },
     {
      "symbol": "DOLPHIN.NS",
      "name": "Dolphin Offshore Enterprises (India) Limited",
-     "marketCap": 2634
+     "marketCap": 2538
     },
     {
      "symbol": "ASIANENE.NS",
      "name": "Asian Energy Services Limited",
-     "marketCap": 1665
+     "marketCap": 1568
     },
     {
      "symbol": "JINDRILL.NS",
      "name": "Jindal Drilling & Industries Limited",
-     "marketCap": 1577
+     "marketCap": 1480
     },
     {
      "symbol": "LIKHITHA.NS",
      "name": "Likhitha Infrastructure Limited",
-     "marketCap": 761
+     "marketCap": 746
     },
     {
      "symbol": "SOUTHWEST.NS",
      "name": "South West Pinnacle Exploration Limited",
-     "marketCap": 530
+     "marketCap": 518
     },
     {
      "symbol": "OILCOUNTUB.NS",
      "name": "Oil Country Tubular Limited",
-     "marketCap": 324
+     "marketCap": 352
     },
     {
      "symbol": "UNIDT.NS",
      "name": "United Drilling Tools Limited",
-     "marketCap": 303
+     "marketCap": 317
     },
     {
      "symbol": "ALPHAGEO.NS",
      "name": "Alphageo (India) Limited",
-     "marketCap": 147
+     "marketCap": 139
     },
     {
      "symbol": "AAKASH.NS",
      "name": "Aakash Exploration Services Limited",
-     "marketCap": 76
+     "marketCap": 73
     }
    ]
   },
@@ -2684,12 +2644,12 @@
     {
      "symbol": "ONGC.NS",
      "name": "Oil and Natural Gas Corporation Limited",
-     "marketCap": 281043
+     "marketCap": 284289
     },
     {
      "symbol": "OIL.NS",
      "name": "Oil India Limited",
-     "marketCap": 73051
+     "marketCap": 70538
     }
    ]
   },
@@ -2702,7 +2662,7 @@
     {
      "symbol": "GSPLTRANS.NS",
      "name": "GSPL Transmission Limited",
-     "marketCap": 3464
+     "marketCap": 3440
     }
    ]
   },
@@ -2715,52 +2675,42 @@
     {
      "symbol": "BPCL.NS",
      "name": "Bharat Petroleum Corporation Limited",
-     "marketCap": 135144
+     "marketCap": 127379
     },
     {
      "symbol": "HINDPETRO.NS",
      "name": "Hindustan Petroleum Corporation Limited",
-     "marketCap": 82134
-    },
-    {
-     "symbol": "PETRONET.NS",
-     "name": "Petronet LNG Limited",
-     "marketCap": 50250
+     "marketCap": 81176
     },
     {
      "symbol": "AEGISLOG.NS",
      "name": "Aegis Logistics Limited",
-     "marketCap": 48877
+     "marketCap": 53516
+    },
+    {
+     "symbol": "PETRONET.NS",
+     "name": "Petronet LNG Limited",
+     "marketCap": 50535
     },
     {
      "symbol": "MRPL.NS",
      "name": "Mangalore Refinery and Petrochemicals Limited",
-     "marketCap": 28900
-    },
-    {
-     "symbol": "CHENNPETRO.NS",
-     "name": "Chennai Petroleum Corporation Limited",
-     "marketCap": 19597
+     "marketCap": 28718
     },
     {
      "symbol": "CASTROLIND.NS",
      "name": "Castrol India Limited",
-     "marketCap": 18661
+     "marketCap": 18930
+    },
+    {
+     "symbol": "CHENNPETRO.NS",
+     "name": "Chennai Petroleum Corporation Limited",
+     "marketCap": 18477
     },
     {
      "symbol": "PANAMAPET.NS",
      "name": "Panama Petrochem Limited",
-     "marketCap": 2739
-    },
-    {
-     "symbol": "TRUALT.NS",
-     "name": "TruAlt Bioenergy Limited",
-     "marketCap": 2729
-    },
-    {
-     "symbol": "GANDHAR.NS",
-     "name": "Gandhar Oil Refinery (India) Limited",
-     "marketCap": 2369
+     "marketCap": 2619
     }
    ]
   },
@@ -2773,37 +2723,37 @@
     {
      "symbol": "ADANIENT.NS",
      "name": "Adani Enterprises Limited",
-     "marketCap": 357261
+     "marketCap": 353850
     },
     {
      "symbol": "COALINDIA.NS",
      "name": "Coal India Limited",
-     "marketCap": 240932
+     "marketCap": 240655
     },
     {
      "symbol": "GMDCLTD.NS",
      "name": "Gujarat Mineral Development Corporation Limited",
-     "marketCap": 14712
+     "marketCap": 14232
     },
     {
      "symbol": "GMRP&UI.NS",
      "name": "GMR Power And Urban Infra Limited",
-     "marketCap": 6862
+     "marketCap": 6917
     },
     {
      "symbol": "CMLL.NS",
      "name": "Caliber Mining and Logistics Limited",
-     "marketCap": 3442
+     "marketCap": 3620
     },
     {
      "symbol": "REFEX.NS",
      "name": "Refex Industries Limited",
-     "marketCap": 2785
+     "marketCap": 2872
     },
     {
      "symbol": "ANMOL.NS",
      "name": "Anmol India Limited",
-     "marketCap": 60
+     "marketCap": 62
     }
    ]
   },
@@ -2816,52 +2766,52 @@
     {
      "symbol": "HDFCBANK.NS",
      "name": "HDFC Bank Limited",
-     "marketCap": 1349369
+     "marketCap": 1341293
     },
     {
      "symbol": "ICICIBANK.NS",
      "name": "ICICI Bank Limited",
-     "marketCap": 1210834
+     "marketCap": 1187294
     },
     {
      "symbol": "SBIN.NS",
      "name": "State Bank of India",
-     "marketCap": 1074905
+     "marketCap": 1042875
     },
     {
      "symbol": "BAJFINANCE.NS",
      "name": "Bajaj Finance Limited",
-     "marketCap": 695569
-    },
-    {
-     "symbol": "LICI.NS",
-     "name": "Life Insurance Corporation of India",
-     "marketCap": 518650
+     "marketCap": 689516
     },
     {
      "symbol": "KOTAKBANK.NS",
      "name": "Kotak Mahindra Bank Limited",
-     "marketCap": 508936
+     "marketCap": 519731
     },
     {
      "symbol": "AXISBANK.NS",
      "name": "Axis Bank Limited",
-     "marketCap": 433310
+     "marketCap": 453008
     },
     {
      "symbol": "BAJAJFINSV.NS",
      "name": "Bajaj Finserv Ltd.",
-     "marketCap": 301502
+     "marketCap": 287916
+    },
+    {
+     "symbol": "LICI.NS",
+     "name": "Life Insurance Corporation of India",
+     "marketCap": 517258
     },
     {
      "symbol": "SHRIRAMFIN.NS",
      "name": "Shriram Finance Limited",
-     "marketCap": 221054
+     "marketCap": 211773
     },
     {
      "symbol": "SBILIFE.NS",
      "name": "SBI Life Insurance Company Limited",
-     "marketCap": 189352
+     "marketCap": 183833
     }
    ]
   },
@@ -2874,37 +2824,37 @@
     {
      "symbol": "JIOFIN.NS",
      "name": "Jio Financial Services Limited",
-     "marketCap": 153887
+     "marketCap": 148987
     },
     {
      "symbol": "ICICIAMC.NS",
      "name": "ICICI Prudential Asset Management Company Limited",
-     "marketCap": 144581
+     "marketCap": 141600
     },
     {
      "symbol": "BAJAJHLDNG.NS",
      "name": "Bajaj Holdings & Investment Limited",
-     "marketCap": 139762
+     "marketCap": 129134
     },
     {
      "symbol": "HDFCAMC.NS",
      "name": "HDFC Asset Management Company Limited",
-     "marketCap": 111276
+     "marketCap": 112894
     },
     {
      "symbol": "SBIFUNDS.NS",
      "name": "SBI Funds Management Limited",
-     "marketCap": 104530
+     "marketCap": 104856
     },
     {
      "symbol": "NAM-INDIA.NS",
      "name": "Nippon Life India Asset Management Limited",
-     "marketCap": 63388
+     "marketCap": 62582
     },
     {
      "symbol": "360ONE.NS",
      "name": "360 One Wam Limited",
-     "marketCap": 54026
+     "marketCap": 53287
     },
     {
      "symbol": "ANANDRATHI.NS",
@@ -2914,12 +2864,12 @@
     {
      "symbol": "NUVAMA.NS",
      "name": "Nuvama Wealth Management Limited",
-     "marketCap": 33466
+     "marketCap": 33202
     },
     {
      "symbol": "TATAINVEST.NS",
      "name": "Tata Investment Corporation Limited",
-     "marketCap": 30071
+     "marketCap": 31761
     }
    ]
   },
@@ -2932,52 +2882,52 @@
     {
      "symbol": "HDFCBANK.NS",
      "name": "HDFC Bank Limited",
-     "marketCap": 1349369
+     "marketCap": 1341293
     },
     {
      "symbol": "ICICIBANK.NS",
      "name": "ICICI Bank Limited",
-     "marketCap": 1210834
+     "marketCap": 1187294
     },
     {
      "symbol": "SBIN.NS",
      "name": "State Bank of India",
-     "marketCap": 1074905
+     "marketCap": 1042875
     },
     {
      "symbol": "KOTAKBANK.NS",
      "name": "Kotak Mahindra Bank Limited",
-     "marketCap": 508936
+     "marketCap": 519731
     },
     {
      "symbol": "AXISBANK.NS",
      "name": "Axis Bank Limited",
-     "marketCap": 433310
+     "marketCap": 453008
     },
     {
      "symbol": "PNB.NS",
      "name": "Punjab National Bank",
-     "marketCap": 171819
+     "marketCap": 174463
     },
     {
      "symbol": "UNIONBANK.NS",
      "name": "Union Bank of India",
-     "marketCap": 163245
+     "marketCap": 161985
     },
     {
      "symbol": "BANKBARODA.NS",
      "name": "Bank of Baroda Limited",
-     "marketCap": 146350
+     "marketCap": 151185
     },
     {
      "symbol": "INDIANB.NS",
      "name": "Indian Bank",
-     "marketCap": 129463
+     "marketCap": 124904
     },
     {
      "symbol": "CANBK.NS",
      "name": "Canara Bank",
-     "marketCap": 121538
+     "marketCap": 121547
     }
    ]
   },
@@ -2990,52 +2940,52 @@
     {
      "symbol": "GROWW.NS",
      "name": "Billionbrains Garage Ventures Limited",
-     "marketCap": 139399
+     "marketCap": 146790
     },
     {
      "symbol": "MOTILALOFS.NS",
      "name": "Motilal Oswal Financial Services Limited",
-     "marketCap": 73515
+     "marketCap": 73798
     },
     {
      "symbol": "AIIL.NS",
      "name": "Authum Investment & Infrastructure Limited",
-     "marketCap": 47845
+     "marketCap": 47905
     },
     {
      "symbol": "ANGELONE.NS",
      "name": "Angel One Limited",
-     "marketCap": 35287
+     "marketCap": 35195
     },
     {
      "symbol": "CDSL.NS",
      "name": "Central Depository Services (India) Limited",
-     "marketCap": 30890
+     "marketCap": 29594
     },
     {
      "symbol": "CHOICEIN.NS",
      "name": "Choice International Limited",
-     "marketCap": 17258
+     "marketCap": 17207
     },
     {
      "symbol": "IIFLCAPS.NS",
      "name": "IIFL Capital Services Limited",
-     "marketCap": 13031
+     "marketCap": 12661
     },
     {
      "symbol": "JMFINANCIL.NS",
      "name": "JM Financial Limited",
-     "marketCap": 10613
+     "marketCap": 10341
     },
     {
      "symbol": "IEX.NS",
      "name": "Indian Energy Exchange Limited",
-     "marketCap": 9722
+     "marketCap": 9723
     },
     {
      "symbol": "SGFIN.NS",
      "name": "SG Finserve Limited",
-     "marketCap": 4118
+     "marketCap": 4121
     }
    ]
   },
@@ -3048,52 +2998,47 @@
     {
      "symbol": "BAJFINANCE.NS",
      "name": "Bajaj Finance Limited",
-     "marketCap": 695569
+     "marketCap": 689516
     },
     {
      "symbol": "SHRIRAMFIN.NS",
      "name": "Shriram Finance Limited",
-     "marketCap": 221054
+     "marketCap": 211773
     },
     {
      "symbol": "CHOLAFIN.NS",
      "name": "Cholamandalam Investment and Finance Company Limited",
-     "marketCap": 154749
+     "marketCap": 147261
     },
     {
      "symbol": "TATACAP.NS",
      "name": "Tata Capital Limited",
-     "marketCap": 142883
+     "marketCap": 141175
     },
     {
      "symbol": "PFC.NS",
      "name": "Power Finance Corporation Limited",
-     "marketCap": 111989
+     "marketCap": 107220
     },
     {
      "symbol": "IRFC.NS",
      "name": "Indian Railway Finance Corporation Limited",
-     "marketCap": 108312
+     "marketCap": 104548
     },
     {
      "symbol": "MUTHOOTFIN.NS",
      "name": "Muthoot Finance Limited",
-     "marketCap": 101812
+     "marketCap": 102310
     },
     {
      "symbol": "LTF.NS",
      "name": "L&T Finance Limited",
-     "marketCap": 69524
+     "marketCap": 65887
     },
     {
      "symbol": "SBICARD.NS",
      "name": "SBI Cards and Payment Services Limited",
-     "marketCap": 54487
-    },
-    {
-     "symbol": "SUNDARMFIN.NS",
-     "name": "Sundaram Finance Limited",
-     "marketCap": 47452
+     "marketCap": 53540
     }
    ]
   },
@@ -3106,42 +3051,42 @@
     {
      "symbol": "BAJAJFINSV.NS",
      "name": "Bajaj Finserv Ltd.",
-     "marketCap": 301502
+     "marketCap": 287916
     },
     {
      "symbol": "ABCAPITAL.NS",
      "name": "Aditya Birla Capital Limited",
-     "marketCap": 117010
+     "marketCap": 113418
     },
     {
      "symbol": "EDELWEISS.NS",
      "name": "Edelweiss Financial Services Limited",
-     "marketCap": 11447
+     "marketCap": 11216
     },
     {
      "symbol": "ARSSBL.NS",
      "name": "Anand Rathi Share and Stock Brokers Limited",
-     "marketCap": 3176
+     "marketCap": 3109
     },
     {
      "symbol": "CENTRUM.NS",
      "name": "Centrum Capital Limited",
-     "marketCap": 984
+     "marketCap": 974
     },
     {
      "symbol": "CREST.NS",
      "name": "Crest Ventures Limited",
-     "marketCap": 982
+     "marketCap": 942
     },
     {
      "symbol": "DIGISPICE.NS",
      "name": "DiGiSPICE Technologies Limited",
-     "marketCap": 354
+     "marketCap": 359
     },
     {
      "symbol": "IVC.NS",
      "name": "IL&FS Investment Managers Limited",
-     "marketCap": 248
+     "marketCap": 242
     }
    ]
   },
@@ -3154,22 +3099,22 @@
     {
      "symbol": "BSE.NS",
      "name": "BSE Limited",
-     "marketCap": 164588
+     "marketCap": 165656
     },
     {
      "symbol": "CRISIL.NS",
      "name": "CRISIL Limited",
-     "marketCap": 28706
+     "marketCap": 28816
     },
     {
      "symbol": "CARERATING.NS",
      "name": "CARE Ratings Limited",
-     "marketCap": 4514
+     "marketCap": 4829
     },
     {
      "symbol": "ICRA.NS",
      "name": "ICRA Limited",
-     "marketCap": 4265
+     "marketCap": 4447
     }
    ]
   },
@@ -3182,7 +3127,7 @@
     {
      "symbol": "POLICYBZR.NS",
      "name": "PB Fintech Limited",
-     "marketCap": 53420
+     "marketCap": 56161
     }
    ]
   },
@@ -3195,12 +3140,12 @@
     {
      "symbol": "ICICIGI.NS",
      "name": "ICICI Lombard General Insurance Company Limited",
-     "marketCap": 87109
+     "marketCap": 84696
     },
     {
      "symbol": "NIACL.NS",
      "name": "The New India Assurance Company Limited",
-     "marketCap": 24489
+     "marketCap": 24005
     }
    ]
   },
@@ -3213,47 +3158,47 @@
     {
      "symbol": "LICI.NS",
      "name": "Life Insurance Corporation of India",
-     "marketCap": 518650
+     "marketCap": 517258
     },
     {
      "symbol": "SBILIFE.NS",
      "name": "SBI Life Insurance Company Limited",
-     "marketCap": 189352
+     "marketCap": 183833
     },
     {
      "symbol": "HDFCLIFE.NS",
      "name": "HDFC Life Insurance Company Limited",
-     "marketCap": 130233
+     "marketCap": 127322
     },
     {
      "symbol": "ICICILIFE.NS",
      "name": "ICICI Life Insurance Limited",
-     "marketCap": 71459
+     "marketCap": 68498
     },
     {
      "symbol": "MFSL.NS",
      "name": "Max Financial Services Limited",
-     "marketCap": 49324
+     "marketCap": 47867
     },
     {
      "symbol": "STARHEALTH.NS",
      "name": "Star Health and Allied Insurance Company Limited",
-     "marketCap": 33786
+     "marketCap": 35581
     },
     {
      "symbol": "NIVABUPA.NS",
      "name": "Niva Bupa Health Insurance Company Limited",
-     "marketCap": 13826
+     "marketCap": 13291
     },
     {
      "symbol": "CANHLIFE.NS",
      "name": "Canara HSBC Life Insurance Company Limited",
-     "marketCap": 12596
+     "marketCap": 12393
     },
     {
      "symbol": "RELIGARE.NS",
      "name": "Religare Enterprises Limited",
-     "marketCap": 8059
+     "marketCap": 7827
     }
    ]
   },
@@ -3266,7 +3211,7 @@
     {
      "symbol": "GODIGIT.NS",
      "name": "Go Digit General Insurance Limited",
-     "marketCap": 23291
+     "marketCap": 22032
     }
    ]
   },
@@ -3279,7 +3224,7 @@
     {
      "symbol": "GICRE.NS",
      "name": "General Insurance Corporation of India",
-     "marketCap": 60413
+     "marketCap": 58106
     }
    ]
   },
@@ -3292,52 +3237,52 @@
     {
      "symbol": "BAJAJHFL.NS",
      "name": "Bajaj Housing Finance Limited",
-     "marketCap": 66682
+     "marketCap": 66074
     },
     {
      "symbol": "LICHSGFIN.NS",
      "name": "LIC Housing Finance Limited",
-     "marketCap": 32616
+     "marketCap": 33694
     },
     {
      "symbol": "PNBHOUSING.NS",
      "name": "PNB Housing Finance Limited",
-     "marketCap": 30351
+     "marketCap": 29983
     },
     {
      "symbol": "AADHARHFC.NS",
      "name": "Aadhar Housing Finance Limited",
-     "marketCap": 18677
+     "marketCap": 18334
     },
     {
      "symbol": "SAMMAANCAP.NS",
      "name": "Sammaan Capital Limited",
-     "marketCap": 14824
+     "marketCap": 14784
     },
     {
      "symbol": "CANFINHOME.NS",
      "name": "Can Fin Homes Limited",
-     "marketCap": 10389
+     "marketCap": 10449
     },
     {
      "symbol": "HOMEFIRST.NS",
      "name": "Home First Finance Company India Limited",
-     "marketCap": 10261
+     "marketCap": 9939
     },
     {
      "symbol": "APTUS.NS",
      "name": "Aptus Value Housing Finance India Limited",
-     "marketCap": 9224
+     "marketCap": 8811
     },
     {
      "symbol": "AAVAS.NS",
      "name": "Aavas Financiers Limited",
-     "marketCap": 8735
+     "marketCap": 8465
     },
     {
      "symbol": "INDIASHLTR.NS",
      "name": "India Shelter Finance Corporation Limited",
-     "marketCap": 7074
+     "marketCap": 6676
     }
    ]
   },
@@ -3350,12 +3295,12 @@
     {
      "symbol": "BLAL.NS",
      "name": "BEML Land Assets Limited",
-     "marketCap": 682
+     "marketCap": 687
     },
     {
      "symbol": "MELSTAR.NS",
      "name": "Melstar Information Technologies Limited",
-     "marketCap": 123
+     "marketCap": 112
     },
     {
      "symbol": "INFOMEDIA.NS",
@@ -3365,16 +3310,16 @@
     {
      "symbol": "TECILCHEM.NS",
      "name": "Tecil Chemicals and Hydro Power Ltd.",
-     "marketCap": 17
-    },
-    {
-     "symbol": "UNIVAFOODS.NS",
-     "name": "Univa Foods Limited",
-     "marketCap": 14
+     "marketCap": 16
     },
     {
      "symbol": "GLFL.NS",
      "name": "Gujarat Lease Financing Limited",
+     "marketCap": 14
+    },
+    {
+     "symbol": "UNIVAFOODS.NS",
+     "name": "Univa Foods Limited",
      "marketCap": 14
     }
    ]
@@ -3388,52 +3333,52 @@
     {
      "symbol": "SUNPHARMA.NS",
      "name": "Sun Pharmaceutical Industries Limited",
-     "marketCap": 472669
+     "marketCap": 459473
     },
     {
      "symbol": "DIVISLAB.NS",
      "name": "Divi's Laboratories Limited",
-     "marketCap": 322770
+     "marketCap": 341791
     },
     {
      "symbol": "TORNTPHARM.NS",
      "name": "Torrent Pharmaceuticals Limited",
-     "marketCap": 196901
+     "marketCap": 190241
     },
     {
      "symbol": "LAURUSLABS.NS",
      "name": "Laurus Labs Limited",
-     "marketCap": 139060
+     "marketCap": 148694
     },
     {
      "symbol": "APOLLOHOSP.NS",
      "name": "Apollo Hospitals Enterprise Limited",
-     "marketCap": 130758
+     "marketCap": 134410
     },
     {
      "symbol": "LENSKART.NS",
      "name": "Lenskart Solutions Limited",
-     "marketCap": 127191
+     "marketCap": 124670
     },
     {
      "symbol": "CIPLA.NS",
      "name": "Cipla Limited",
-     "marketCap": 117572
+     "marketCap": 120214
     },
     {
      "symbol": "ZYDUSLIFE.NS",
      "name": "Zydus Lifesciences Limited",
-     "marketCap": 117446
+     "marketCap": 120199
     },
     {
      "symbol": "DRREDDY.NS",
      "name": "Dr. Reddy's Laboratories Limited",
-     "marketCap": 113955
+     "marketCap": 119799
     },
     {
      "symbol": "MANKIND.NS",
      "name": "Mankind Pharma Limited",
-     "marketCap": 112772
+     "marketCap": 113598
     }
    ]
   },
@@ -3446,52 +3391,52 @@
     {
      "symbol": "BIOCON.NS",
      "name": "Biocon Limited",
-     "marketCap": 59811
+     "marketCap": 62251
     },
     {
      "symbol": "ANTHEM.NS",
      "name": "Anthem Biosciences Limited",
-     "marketCap": 57516
+     "marketCap": 62078
     },
     {
      "symbol": "ONESOURCE.NS",
      "name": "OneSource Specialty Pharma Limited",
-     "marketCap": 17518
+     "marketCap": 16475
     },
     {
      "symbol": "CONCORDBIO.NS",
      "name": "Concord Biotech Limited",
-     "marketCap": 11455
+     "marketCap": 11656
     },
     {
      "symbol": "BLUEJET.NS",
      "name": "Blue Jet Healthcare Limited",
-     "marketCap": 8856
+     "marketCap": 8574
     },
     {
      "symbol": "SUPRIYA.NS",
      "name": "Supriya Lifescience Limited",
-     "marketCap": 5157
+     "marketCap": 5453
     },
     {
      "symbol": "ZOTA.NS",
      "name": "Zota Health Care Limited",
-     "marketCap": 4519
+     "marketCap": 4653
     },
     {
      "symbol": "PANACEABIO.NS",
      "name": "Panacea Biotec Limited",
-     "marketCap": 2127
+     "marketCap": 2275
     },
     {
      "symbol": "DCAL.NS",
      "name": "Dishman Carbogen Amcis Limited",
-     "marketCap": 1639
+     "marketCap": 1873
     },
     {
      "symbol": "3BBLACKBIO.NS",
      "name": "3B Blackbio Dx Limited",
-     "marketCap": 1124
+     "marketCap": 1094
     }
    ]
   },
@@ -3504,47 +3449,47 @@
     {
      "symbol": "SAILIFE.NS",
      "name": "Sai Life Sciences Limited",
-     "marketCap": 38832
+     "marketCap": 42118
     },
     {
      "symbol": "LALPATHLAB.NS",
      "name": "Dr. Lal PathLabs Limited",
-     "marketCap": 33546
+     "marketCap": 33553
     },
     {
      "symbol": "SYNGENE.NS",
      "name": "Syngene International Limited",
-     "marketCap": 18124
+     "marketCap": 18769
     },
     {
      "symbol": "VIJAYA.NS",
      "name": "Vijaya Diagnostic Centre Limited",
-     "marketCap": 16208
+     "marketCap": 16838
     },
     {
      "symbol": "METROPOLIS.NS",
      "name": "Metropolis Healthcare Limited",
-     "marketCap": 12260
+     "marketCap": 13099
     },
     {
      "symbol": "THYROCARE.NS",
      "name": "Thyrocare Technologies Limited",
-     "marketCap": 8252
+     "marketCap": 8372
     },
     {
      "symbol": "VIMTALABS.NS",
      "name": "Vimta Labs Limited",
-     "marketCap": 2147
-    },
-    {
-     "symbol": "SURAKSHA.NS",
-     "name": "Suraksha Diagnostic Limited",
-     "marketCap": 1687
+     "marketCap": 2196
     },
     {
      "symbol": "KRSNAA.NS",
      "name": "Krsnaa Diagnostics Limited",
-     "marketCap": 1641
+     "marketCap": 1724
+    },
+    {
+     "symbol": "SURAKSHA.NS",
+     "name": "Suraksha Diagnostic Limited",
+     "marketCap": 1513
     }
    ]
   },
@@ -3557,52 +3502,47 @@
     {
      "symbol": "GLAXO.NS",
      "name": "GlaxoSmithKline Pharmaceuticals Limited",
-     "marketCap": 47972
+     "marketCap": 50569
     },
     {
      "symbol": "RUBICON.NS",
      "name": "Rubicon Research Limited",
-     "marketCap": 30901
+     "marketCap": 32611
     },
     {
      "symbol": "PFIZER.NS",
      "name": "Pfizer Limited",
-     "marketCap": 17307
+     "marketCap": 17327
     },
     {
      "symbol": "MARKSANS.NS",
      "name": "Marksans Pharma Limited",
-     "marketCap": 12393
+     "marketCap": 12688
     },
     {
      "symbol": "SANOFICONR.NS",
      "name": "Sanofi Consumer Healthcare India Limited",
-     "marketCap": 8074
+     "marketCap": 8403
     },
     {
      "symbol": "SANOFI.NS",
      "name": "Sanofi India Limited",
-     "marketCap": 7498
+     "marketCap": 7652
     },
     {
      "symbol": "SENORES.NS",
      "name": "Senores Pharmaceuticals Limited",
-     "marketCap": 5119
+     "marketCap": 5415
     },
     {
      "symbol": "SMSPHARMA.NS",
      "name": "SMS Pharmaceuticals Limited",
-     "marketCap": 4514
+     "marketCap": 4714
     },
     {
      "symbol": "SAIPARENT.NS",
      "name": "Sai Parenteral's Limited",
-     "marketCap": 2083
-    },
-    {
-     "symbol": "NGLFINE.NS",
-     "name": "NGL Fine-Chem Limited",
-     "marketCap": 1725
+     "marketCap": 2057
     }
    ]
   },
@@ -3615,52 +3555,52 @@
     {
      "symbol": "SUNPHARMA.NS",
      "name": "Sun Pharmaceutical Industries Limited",
-     "marketCap": 472669
+     "marketCap": 459473
     },
     {
      "symbol": "DIVISLAB.NS",
      "name": "Divi's Laboratories Limited",
-     "marketCap": 322770
+     "marketCap": 341791
     },
     {
      "symbol": "TORNTPHARM.NS",
      "name": "Torrent Pharmaceuticals Limited",
-     "marketCap": 196901
+     "marketCap": 190241
     },
     {
      "symbol": "LAURUSLABS.NS",
      "name": "Laurus Labs Limited",
-     "marketCap": 139060
+     "marketCap": 148694
     },
     {
      "symbol": "CIPLA.NS",
      "name": "Cipla Limited",
-     "marketCap": 117572
+     "marketCap": 120214
     },
     {
      "symbol": "ZYDUSLIFE.NS",
      "name": "Zydus Lifesciences Limited",
-     "marketCap": 117446
+     "marketCap": 120199
     },
     {
      "symbol": "DRREDDY.NS",
      "name": "Dr. Reddy's Laboratories Limited",
-     "marketCap": 113955
+     "marketCap": 119799
     },
     {
      "symbol": "MANKIND.NS",
      "name": "Mankind Pharma Limited",
-     "marketCap": 112772
+     "marketCap": 113598
     },
     {
      "symbol": "AUROPHARMA.NS",
      "name": "Aurobindo Pharma Limited",
-     "marketCap": 106905
+     "marketCap": 110185
     },
     {
      "symbol": "LUPIN.NS",
      "name": "Lupin Limited",
-     "marketCap": 96535
+     "marketCap": 96036
     }
    ]
   },
@@ -3673,27 +3613,27 @@
     {
      "symbol": "IKS.NS",
      "name": "Inventurus Knowledge Solutions Limited",
-     "marketCap": 27157
+     "marketCap": 26670
     },
     {
      "symbol": "SAGILITY.NS",
      "name": "Sagility Limited",
-     "marketCap": 21417
+     "marketCap": 22049
     },
     {
      "symbol": "INDGN.NS",
      "name": "Indegene Limited",
-     "marketCap": 16095
+     "marketCap": 17042
     },
     {
      "symbol": "FABTECH.NS",
      "name": "Fabtech Technologies Limited",
-     "marketCap": 610
+     "marketCap": 590
     },
     {
      "symbol": "TAKE.NS",
      "name": "TAKE LIMITED",
-     "marketCap": 215
+     "marketCap": 199
     }
    ]
   },
@@ -3706,7 +3646,7 @@
     {
      "symbol": "MEDIASSIST.NS",
      "name": "Medi Assist Healthcare Services Limited",
-     "marketCap": 2061
+     "marketCap": 2020
     }
    ]
   },
@@ -3719,52 +3659,52 @@
     {
      "symbol": "APOLLOHOSP.NS",
      "name": "Apollo Hospitals Enterprise Limited",
-     "marketCap": 130758
+     "marketCap": 134410
     },
     {
      "symbol": "MAXHEALTH.NS",
      "name": "Max Healthcare Institute Limited",
-     "marketCap": 103262
+     "marketCap": 106008
     },
     {
      "symbol": "MANIPALHOS.NS",
      "name": "Manipal Health Enterprises Limited",
-     "marketCap": 92747
+     "marketCap": 102626
     },
     {
      "symbol": "ASTERDM.NS",
      "name": "Aster DM Quality Care Limited",
-     "marketCap": 66572
+     "marketCap": 66781
     },
     {
      "symbol": "FORTIS.NS",
      "name": "Fortis Healthcare Limited",
-     "marketCap": 63341
+     "marketCap": 65757
     },
     {
      "symbol": "NH.NS",
      "name": "Narayana Hrudayalaya Limited",
-     "marketCap": 40579
+     "marketCap": 41225
     },
     {
      "symbol": "MEDANTA.NS",
      "name": "Global Health Limited",
-     "marketCap": 38635
+     "marketCap": 40525
     },
     {
      "symbol": "KIMS.NS",
      "name": "Krishna Institute of Medical Sciences Limited",
-     "marketCap": 32740
+     "marketCap": 32042
     },
     {
      "symbol": "RAINBOW.NS",
      "name": "Rainbow Children's Medicare Limited",
-     "marketCap": 12761
+     "marketCap": 13467
     },
     {
-     "symbol": "JLHL.NS",
-     "name": "Jupiter Life Line Hospitals Limited",
-     "marketCap": 10887
+     "symbol": "YATHARTH.NS",
+     "name": "Yatharth Hospital & Trauma Care Services Limited",
+     "marketCap": 10575
     }
    ]
   },
@@ -3777,27 +3717,27 @@
     {
      "symbol": "MOLBIO.NS",
      "name": "Molbio Diagnostics Limited",
-     "marketCap": 16754
+     "marketCap": 16359
     },
     {
      "symbol": "SMT.NS",
      "name": "Sahajanand Medical Technologies Limited",
-     "marketCap": 5327
+     "marketCap": 5380
     },
     {
      "symbol": "FISCHER.NS",
      "name": "Fischer Medical Ventures Limited",
-     "marketCap": 1817
+     "marketCap": 1666
     },
     {
      "symbol": "UNIVPHOTO.NS",
      "name": "Universus Photo Imagings Limited",
-     "marketCap": 533
+     "marketCap": 575
     },
     {
      "symbol": "NURECA.NS",
      "name": "Nureca Limited",
-     "marketCap": 305
+     "marketCap": 306
     }
    ]
   },
@@ -3810,7 +3750,7 @@
     {
      "symbol": "ENTERO.NS",
      "name": "Entero Healthcare Solutions Limited",
-     "marketCap": 8011
+     "marketCap": 7725
     }
    ]
   },
@@ -3823,37 +3763,37 @@
     {
      "symbol": "LENSKART.NS",
      "name": "Lenskart Solutions Limited",
-     "marketCap": 127191
+     "marketCap": 124670
     },
     {
      "symbol": "AGARWALEYE.NS",
      "name": "Dr. Agarwal's Health Care Limited",
-     "marketCap": 20318
+     "marketCap": 18631
     },
     {
      "symbol": "POLYMED.NS",
      "name": "Poly Medicure Limited",
-     "marketCap": 16112
+     "marketCap": 16625
     },
     {
      "symbol": "TARSONS.NS",
      "name": "Tarsons Products Limited",
-     "marketCap": 1560
+     "marketCap": 1491
     },
     {
      "symbol": "LAXMIDENTL.NS",
      "name": "Laxmi Dental Limited",
-     "marketCap": 1041
+     "marketCap": 1031
     },
     {
      "symbol": "QMSMEDI.NS",
      "name": "QMS Medical Allied Services Limited",
-     "marketCap": 325
+     "marketCap": 293
     },
     {
      "symbol": "GKB.NS",
      "name": "GKB Ophthalmics Limited",
-     "marketCap": 27
+     "marketCap": 26
     }
    ]
   },
@@ -3866,17 +3806,17 @@
     {
      "symbol": "MEDPLUS.NS",
      "name": "MedPlus Health Services Limited",
-     "marketCap": 7297
+     "marketCap": 7136
     },
     {
      "symbol": "HEALTHX.NS",
      "name": "Health X Platform Limited",
-     "marketCap": 866
+     "marketCap": 852
     },
     {
      "symbol": "ONEGLOBAL.NS",
      "name": "One Global Service Provider Limited",
-     "marketCap": 765
+     "marketCap": 767
     }
    ]
   },
@@ -3884,57 +3824,57 @@
    "kind": "sector",
    "name": "Industrials",
    "sector": null,
-   "total": 552,
+   "total": 555,
    "stocks": [
     {
      "symbol": "LT.NS",
      "name": "Larsen & Toubro Limited",
-     "marketCap": 577873
+     "marketCap": 570993
     },
     {
      "symbol": "ADANIPORTS.NS",
      "name": "Adani Ports and Special Economic Zone Limited",
-     "marketCap": 427154
+     "marketCap": 442936
     },
     {
      "symbol": "HAL.NS",
      "name": "Hindustan Aeronautics Limited",
-     "marketCap": 352725
+     "marketCap": 364148
     },
     {
      "symbol": "BEL.NS",
      "name": "Bharat Electronics Limited",
-     "marketCap": 300176
+     "marketCap": 307669
     },
     {
      "symbol": "INDIGO.NS",
      "name": "InterGlobe Aviation Limited",
-     "marketCap": 218239
+     "marketCap": 215761
     },
     {
      "symbol": "ABB.NS",
      "name": "ABB India Limited",
-     "marketCap": 154969
+     "marketCap": 157554
     },
     {
      "symbol": "BHEL.NS",
      "name": "Bharat Heavy Electricals Limited",
-     "marketCap": 151296
+     "marketCap": 151104
     },
     {
      "symbol": "POWERINDIA.NS",
      "name": "Hitachi Energy India Limited",
-     "marketCap": 142788
+     "marketCap": 139289
     },
     {
      "symbol": "SIEMENS.NS",
      "name": "Siemens Limited",
-     "marketCap": 132833
+     "marketCap": 130767
     },
     {
      "symbol": "CGPOWER.NS",
      "name": "CG Power and Industrial Solutions Limited",
-     "marketCap": 128403
+     "marketCap": 127617
     }
    ]
   },
@@ -3947,52 +3887,52 @@
     {
      "symbol": "HAL.NS",
      "name": "Hindustan Aeronautics Limited",
-     "marketCap": 352725
+     "marketCap": 364148
     },
     {
      "symbol": "BEL.NS",
      "name": "Bharat Electronics Limited",
-     "marketCap": 300176
+     "marketCap": 307669
     },
     {
      "symbol": "MAZDOCK.NS",
      "name": "Mazagon Dock Shipbuilders Limited",
-     "marketCap": 77852
+     "marketCap": 78256
     },
     {
      "symbol": "BDL.NS",
      "name": "Bharat Dynamics Limited",
-     "marketCap": 41039
+     "marketCap": 41422
     },
     {
      "symbol": "COCHINSHIP.NS",
      "name": "Cochin Shipyard Limited",
-     "marketCap": 29991
+     "marketCap": 29873
     },
     {
      "symbol": "GRSE.NS",
      "name": "Garden Reach Shipbuilders & Engineers Limited",
-     "marketCap": 25111
+     "marketCap": 25263
     },
     {
      "symbol": "DATAPATTNS.NS",
      "name": "Data Patterns (India) Limited",
-     "marketCap": 24046
+     "marketCap": 24577
     },
     {
      "symbol": "SIGMAADV.NS",
      "name": "Sigma Advanced Systems Limited",
-     "marketCap": 18516
-    },
-    {
-     "symbol": "APOLLO.NS",
-     "name": "Apollo Micro Systems Limited",
-     "marketCap": 16352
+     "marketCap": 20080
     },
     {
      "symbol": "ZENTEC.NS",
      "name": "Zen Technologies Limited",
-     "marketCap": 16200
+     "marketCap": 17352
+    },
+    {
+     "symbol": "APOLLO.NS",
+     "name": "Apollo Micro Systems Limited",
+     "marketCap": 16415
     }
    ]
   },
@@ -4005,7 +3945,7 @@
     {
      "symbol": "INDIGO.NS",
      "name": "InterGlobe Aviation Limited",
-     "marketCap": 218239
+     "marketCap": 215761
     }
    ]
   },
@@ -4018,22 +3958,22 @@
     {
      "symbol": "GMRAIRPORT.NS",
      "name": "GMR Airports Limited",
-     "marketCap": 109755
+     "marketCap": 105160
     },
     {
      "symbol": "TAALTECH.NS",
      "name": "TAAL Tech Limited",
-     "marketCap": 1293
+     "marketCap": 1373
     },
     {
      "symbol": "DREAMFOLKS.NS",
      "name": "Dreamfolks Services Limited",
-     "marketCap": 310
+     "marketCap": 329
     },
     {
      "symbol": "GLOBALVECT.NS",
      "name": "Global Vectra Helicorp Limited",
-     "marketCap": 178
+     "marketCap": 170
     }
    ]
   },
@@ -4046,52 +3986,52 @@
     {
      "symbol": "CPPLUS.NS",
      "name": "Aditya Infotech Limited",
-     "marketCap": 52897
+     "marketCap": 51838
     },
     {
      "symbol": "SUPREMEIND.NS",
      "name": "The Supreme Industries Limited",
-     "marketCap": 42551
+     "marketCap": 40160
     },
     {
      "symbol": "BLUESTARCO.NS",
      "name": "Blue Star Limited",
-     "marketCap": 36102
+     "marketCap": 36168
     },
     {
      "symbol": "ASTRAL.NS",
      "name": "Astral Limited",
-     "marketCap": 34344
+     "marketCap": 32969
     },
     {
      "symbol": "GRINDWELL.NS",
      "name": "Grindwell Norton Limited",
-     "marketCap": 19666
+     "marketCap": 19327
     },
     {
      "symbol": "KAJARIACER.NS",
      "name": "Kajaria Ceramics Limited",
-     "marketCap": 19138
+     "marketCap": 18904
     },
     {
      "symbol": "FINPIPE.NS",
      "name": "Finolex Industries Limited",
-     "marketCap": 8827
+     "marketCap": 8866
     },
     {
      "symbol": "CERA.NS",
      "name": "Cera Sanitaryware Limited",
-     "marketCap": 6593
+     "marketCap": 6439
     },
     {
      "symbol": "ELECTCAST.NS",
      "name": "Electrosteel Castings Limited",
-     "marketCap": 3900
+     "marketCap": 3863
     },
     {
      "symbol": "PRINCEPIPE.NS",
      "name": "Prince Pipes and Fittings Limited",
-     "marketCap": 3138
+     "marketCap": 3084
     }
    ]
   },
@@ -4104,32 +4044,32 @@
     {
      "symbol": "DOMS.NS",
      "name": "DOMS Industries Limited",
-     "marketCap": 14112
+     "marketCap": 14259
     },
     {
      "symbol": "FLAIR.NS",
      "name": "Flair Writing Industries Limited",
-     "marketCap": 2636
+     "marketCap": 2539
     },
     {
      "symbol": "CONTROLPR.NS",
      "name": "Control Print Limited",
-     "marketCap": 994
+     "marketCap": 1004
     },
     {
      "symbol": "KOKUYOCMLN.NS",
      "name": "Kokuyo Camlin Limited",
-     "marketCap": 682
+     "marketCap": 681
     },
     {
      "symbol": "LINC.NS",
      "name": "Linc Limited",
-     "marketCap": 517
+     "marketCap": 515
     },
     {
      "symbol": "KSHITIJPOL.NS",
      "name": "Kshitij Polyline Limited",
-     "marketCap": 68
+     "marketCap": 58
     }
    ]
   },
@@ -4142,52 +4082,52 @@
     {
      "symbol": "SRF.NS",
      "name": "SRF Limited",
-     "marketCap": 77709
+     "marketCap": 77735
     },
     {
      "symbol": "TIINDIA.NS",
      "name": "Tube Investments of India Limited",
-     "marketCap": 45460
+     "marketCap": 43548
     },
     {
      "symbol": "GODREJIND.NS",
      "name": "Godrej Industries Limited",
-     "marketCap": 36355
+     "marketCap": 34854
     },
     {
      "symbol": "3MINDIA.NS",
      "name": "3M India Limited",
-     "marketCap": 31593
+     "marketCap": 31261
     },
     {
      "symbol": "THERMAX.NS",
      "name": "Thermax Limited",
-     "marketCap": 30886
+     "marketCap": 30930
     },
     {
      "symbol": "BEML.NS",
      "name": "BEML Limited",
-     "marketCap": 19746
+     "marketCap": 20284
     },
     {
      "symbol": "NAVA.NS",
      "name": "Nava Limited",
-     "marketCap": 14967
-    },
-    {
-     "symbol": "DCMSHRIRAM.NS",
-     "name": "DCM Shriram Limited",
-     "marketCap": 13668
+     "marketCap": 15178
     },
     {
      "symbol": "CYIENT.NS",
      "name": "Cyient Limited",
-     "marketCap": 12602
+     "marketCap": 14437
     },
     {
-     "symbol": "MMTC.NS",
-     "name": "MMTC Limited",
-     "marketCap": 7660
+     "symbol": "DCMSHRIRAM.NS",
+     "name": "DCM Shriram Limited",
+     "marketCap": 13775
+    },
+    {
+     "symbol": "SWANCORP.NS",
+     "name": "Swan Corp Limited",
+     "marketCap": 8028
     }
    ]
   },
@@ -4200,12 +4140,12 @@
     {
      "symbol": "LATENTVIEW.NS",
      "name": "Latent View Analytics Limited",
-     "marketCap": 4108
+     "marketCap": 4141
     },
     {
      "symbol": "EKI.NS",
      "name": "EKI Energy Services Limited",
-     "marketCap": 196
+     "marketCap": 213
     },
     {
      "symbol": "SECMARK.NS",
@@ -4215,7 +4155,7 @@
     {
      "symbol": "REPL.NS",
      "name": "Rudrabhishek Enterprises Limited",
-     "marketCap": 96
+     "marketCap": 89
     }
    ]
   },
@@ -4223,57 +4163,57 @@
    "kind": "industry",
    "name": "Electrical Equipment & Parts",
    "sector": "Industrials",
-   "total": 63,
+   "total": 65,
    "stocks": [
+    {
+     "symbol": "ABB.NS",
+     "name": "ABB India Limited",
+     "marketCap": 157554
+    },
     {
      "symbol": "POWERINDIA.NS",
      "name": "Hitachi Energy India Limited",
-     "marketCap": 142788
+     "marketCap": 139289
     },
     {
      "symbol": "CGPOWER.NS",
      "name": "CG Power and Industrial Solutions Limited",
-     "marketCap": 128403
+     "marketCap": 127617
+    },
+    {
+     "symbol": "ENRIN.NS",
+     "name": "Siemens Energy India Limited",
+     "marketCap": 116986
     },
     {
      "symbol": "POLYCAB.NS",
      "name": "Polycab India Limited",
-     "marketCap": 114394
+     "marketCap": 110144
     },
     {
      "symbol": "HAVELLS.NS",
      "name": "Havells India Limited",
-     "marketCap": 69666
+     "marketCap": 69647
     },
     {
      "symbol": "APARINDS.NS",
      "name": "APAR Industries Limited",
-     "marketCap": 58625
+     "marketCap": 64584
     },
     {
      "symbol": "KEI.NS",
      "name": "KEI Industries Limited",
-     "marketCap": 36058
-    },
-    {
-     "symbol": "HONAUT.NS",
-     "name": "Honeywell Automation India Limited",
-     "marketCap": 26352
+     "marketCap": 35548
     },
     {
      "symbol": "SCHNEIDER.NS",
      "name": "Schneider Electric Infrastructure Limited",
-     "marketCap": 26024
+     "marketCap": 26873
     },
     {
-     "symbol": "HBLENGINE.NS",
-     "name": "HBL Engineering Limited",
-     "marketCap": 20464
-    },
-    {
-     "symbol": "RRKABEL.NS",
-     "name": "R R Kabel Limited",
-     "marketCap": 20304
+     "symbol": "HONAUT.NS",
+     "name": "Honeywell Automation India Limited",
+     "marketCap": 25825
     }
    ]
   },
@@ -4286,52 +4226,52 @@
     {
      "symbol": "LT.NS",
      "name": "Larsen & Toubro Limited",
-     "marketCap": 577873
+     "marketCap": 570993
     },
     {
      "symbol": "RVNL.NS",
      "name": "Rail Vikas Nigam Limited",
-     "marketCap": 39699
+     "marketCap": 38802
     },
     {
      "symbol": "CEMPRO.NS",
      "name": "Cemindia Projects Limited",
-     "marketCap": 24368
+     "marketCap": 22857
     },
     {
      "symbol": "KPIL.NS",
      "name": "Kalpataru Projects International Limited",
-     "marketCap": 22733
+     "marketCap": 22670
     },
     {
      "symbol": "NBCC.NS",
      "name": "NBCC (India) Limited",
-     "marketCap": 20655
+     "marketCap": 19926
     },
     {
      "symbol": "ENGINERSIN.NS",
      "name": "Engineers India Limited",
-     "marketCap": 16870
+     "marketCap": 16979
     },
     {
      "symbol": "WABAG.NS",
      "name": "VA Tech Wabag Limited",
-     "marketCap": 11216
+     "marketCap": 11538
     },
     {
      "symbol": "LOTUSDEV.NS",
      "name": "Sri Lotus Developers and Realty Limited",
-     "marketCap": 10709
+     "marketCap": 11253
     },
     {
      "symbol": "TECHNOE.NS",
      "name": "Techno Electric & Engineering Company Limited",
-     "marketCap": 10409
+     "marketCap": 11218
     },
     {
      "symbol": "IRCON.NS",
      "name": "Ircon International Limited",
-     "marketCap": 10254
+     "marketCap": 10057
     }
    ]
   },
@@ -4344,52 +4284,52 @@
     {
      "symbol": "ESCORTS.NS",
      "name": "Escorts Kubota Limited",
-     "marketCap": 28635
+     "marketCap": 28108
     },
     {
      "symbol": "ACE.NS",
      "name": "Action Construction Equipment Limited",
-     "marketCap": 15991
+     "marketCap": 15990
     },
     {
      "symbol": "OLECTRA.NS",
      "name": "Olectra Greentech Limited",
-     "marketCap": 8082
+     "marketCap": 8477
     },
     {
      "symbol": "AJAXENGG.NS",
      "name": "Ajax Engineering Limited",
-     "marketCap": 6738
+     "marketCap": 6837
     },
     {
      "symbol": "SWARAJENG.NS",
      "name": "Swaraj Engines Limited",
-     "marketCap": 4188
+     "marketCap": 4276
     },
     {
      "symbol": "UNIPARTS.NS",
      "name": "Uniparts India Limited",
-     "marketCap": 3167
+     "marketCap": 3305
     },
     {
      "symbol": "VSTTILLERS.NS",
      "name": "V.S.T. Tillers Tractors Limited",
-     "marketCap": 2913
-    },
-    {
-     "symbol": "HMT.NS",
-     "name": "HMT Limited",
-     "marketCap": 1868
+     "marketCap": 2901
     },
     {
      "symbol": "TIL.NS",
      "name": "TIL Limited",
-     "marketCap": 1839
+     "marketCap": 1893
+    },
+    {
+     "symbol": "HMT.NS",
+     "name": "HMT Limited",
+     "marketCap": 1835
     },
     {
      "symbol": "EIMCOELECO.NS",
      "name": "Eimco Elecon (India) Limited",
-     "marketCap": 1669
+     "marketCap": 1679
     }
    ]
   },
@@ -4402,32 +4342,32 @@
     {
      "symbol": "SGMART.NS",
      "name": "SG Mart Limited",
-     "marketCap": 11122
+     "marketCap": 10150
     },
     {
      "symbol": "YOGI.NS",
      "name": "Yogi Limited",
-     "marketCap": 706
+     "marketCap": 726
     },
     {
      "symbol": "DCMSIL.NS",
      "name": "DCM Shriram International Limited",
-     "marketCap": 499
+     "marketCap": 505
     },
     {
      "symbol": "JKIPL.NS",
      "name": "Jinkushal Industries Limited",
-     "marketCap": 406
+     "marketCap": 402
     },
     {
      "symbol": "WHBRADY.NS",
      "name": "W. H. Brady & Company Limited",
-     "marketCap": 133
+     "marketCap": 125
     },
     {
      "symbol": "KHAITANLTD.NS",
      "name": "Khaitan (India) Limited",
-     "marketCap": 71
+     "marketCap": 66
     },
     {
      "symbol": "AKG.NS",
@@ -4445,52 +4385,52 @@
     {
      "symbol": "IRB.NS",
      "name": "IRB Infrastructure Developers Limited",
-     "marketCap": 20690
+     "marketCap": 20170
     },
     {
      "symbol": "LCCPROJECT.NS",
      "name": "LCC PROJECTS LIMITED",
-     "marketCap": 3566
+     "marketCap": 3482
     },
     {
      "symbol": "TECHNOCRAF.NS",
      "name": "Technocraft Ventures Limited",
-     "marketCap": 2013
+     "marketCap": 2249
     },
     {
      "symbol": "BFUTILITIE.NS",
      "name": "BF Utilities Limited",
-     "marketCap": 1717
+     "marketCap": 1714
     },
     {
      "symbol": "HILINFRA.NS",
      "name": "Highway Infrastructure Limited",
-     "marketCap": 628
+     "marketCap": 636
     },
     {
      "symbol": "MARKOLINES.NS",
      "name": "Markolines Pavement Technologies Limited",
-     "marketCap": 357
+     "marketCap": 366
     },
     {
      "symbol": "ATLANTAA.NS",
      "name": "Atlantaa Limited",
-     "marketCap": 288
+     "marketCap": 272
     },
     {
      "symbol": "ANNU.NS",
      "name": "ANNU PROJECTS LIMITED",
-     "marketCap": 261
+     "marketCap": 270
     },
     {
      "symbol": "BRNL.NS",
      "name": "Bharat Road Network Limited",
-     "marketCap": 125
+     "marketCap": 119
     },
     {
      "symbol": "BCPL.NS",
      "name": "BCPL Railway Infrastructure Limited",
-     "marketCap": 109
+     "marketCap": 106
     }
    ]
   },
@@ -4503,52 +4443,52 @@
     {
      "symbol": "DELHIVERY.NS",
      "name": "Delhivery Limited",
-     "marketCap": 34838
+     "marketCap": 34770
     },
     {
      "symbol": "SHADOWFAX.NS",
      "name": "Shadowfax Technologies Limited",
-     "marketCap": 18299
+     "marketCap": 18697
     },
     {
      "symbol": "BLUEDART.NS",
      "name": "Blue Dart Express Limited",
-     "marketCap": 11118
+     "marketCap": 10850
     },
     {
      "symbol": "LEAPIND.NS",
      "name": "LEAP India Limited",
-     "marketCap": 5717
-    },
-    {
-     "symbol": "TVSSCS.NS",
-     "name": "TVS Supply Chain Solutions Limited",
-     "marketCap": 5526
+     "marketCap": 6635
     },
     {
      "symbol": "TCI.NS",
      "name": "Transport Corporation of India Limited",
-     "marketCap": 5461
+     "marketCap": 5927
+    },
+    {
+     "symbol": "TVSSCS.NS",
+     "name": "TVS Supply Chain Solutions Limited",
+     "marketCap": 5501
     },
     {
      "symbol": "MAHLOG.NS",
      "name": "Mahindra Logistics Limited",
-     "marketCap": 3544
+     "marketCap": 3575
     },
     {
      "symbol": "GATEWAY.NS",
      "name": "Gateway Distriparks Limited",
-     "marketCap": 2655
+     "marketCap": 2814
     },
     {
      "symbol": "SKYWAYS.NS",
      "name": "SKYWAYS AIR SERVICES LTD",
-     "marketCap": 1671
+     "marketCap": 1730
     },
     {
      "symbol": "TCIEXP.NS",
      "name": "TCI Express Limited",
-     "marketCap": 1461
+     "marketCap": 1484
     }
    ]
   },
@@ -4561,52 +4501,52 @@
     {
      "symbol": "ADANIPORTS.NS",
      "name": "Adani Ports and Special Economic Zone Limited",
-     "marketCap": 427154
+     "marketCap": 442936
     },
     {
      "symbol": "JSWINFRA.NS",
      "name": "JSW Infrastructure Limited",
-     "marketCap": 82926
+     "marketCap": 80263
     },
     {
      "symbol": "GESHIP.NS",
      "name": "The Great Eastern Shipping Company Limited",
-     "marketCap": 20889
+     "marketCap": 23069
     },
     {
      "symbol": "SHREEJISPG.NS",
      "name": "Shreeji Shipping Global Limited",
-     "marketCap": 15030
+     "marketCap": 15150
     },
     {
      "symbol": "SCI.NS",
      "name": "The Shipping Corporation of India Limited",
-     "marketCap": 11609
+     "marketCap": 11574
     },
     {
      "symbol": "KMEW.NS",
      "name": "Knowledge Marine & Engineering Works Limited",
-     "marketCap": 8946
+     "marketCap": 8997
     },
     {
      "symbol": "GPPL.NS",
      "name": "Gujarat Pipavav Port Limited",
-     "marketCap": 8258
+     "marketCap": 7996
     },
     {
      "symbol": "CORDELIA.NS",
      "name": "Waterways Leisure Tourism Limited",
-     "marketCap": 5916
+     "marketCap": 6862
     },
     {
      "symbol": "SEAMECLTD.NS",
      "name": "Seamec Limited",
-     "marketCap": 3830
+     "marketCap": 3606
     },
     {
      "symbol": "TRANSWORLD.NS",
      "name": "Transworld Shipping Lines Limited",
-     "marketCap": 434
+     "marketCap": 409
     }
    ]
   },
@@ -4619,52 +4559,52 @@
     {
      "symbol": "BHARATFORG.NS",
      "name": "Bharat Forge Limited",
-     "marketCap": 89539
+     "marketCap": 90013
     },
     {
      "symbol": "INDOMIM.NS",
      "name": "INDO-MIM Limited",
-     "marketCap": 69237
+     "marketCap": 70810
     },
     {
      "symbol": "PTCIL.NS",
      "name": "PTC Industries Limited",
-     "marketCap": 40284
+     "marketCap": 42186
     },
     {
      "symbol": "ZETWERK.NS",
      "name": "Zetwerk Manufacturing Businesses Limited",
-     "marketCap": 32914
+     "marketCap": 32991
     },
     {
      "symbol": "HAPPYFORGE.NS",
      "name": "Happy Forgings Limited",
-     "marketCap": 17716
+     "marketCap": 18261
     },
     {
      "symbol": "RKFORGE.NS",
      "name": "Ramkrishna Forgings Limited",
-     "marketCap": 14525
+     "marketCap": 15221
     },
     {
      "symbol": "GRAVITA.NS",
      "name": "Gravita India Limited",
-     "marketCap": 10743
+     "marketCap": 10558
     },
     {
      "symbol": "RHIM.NS",
      "name": "RHI Magnesita India Limited",
-     "marketCap": 7195
+     "marketCap": 7275
+    },
+    {
+     "symbol": "SBCL.NS",
+     "name": "Shivalik Bimetal Controls Limited",
+     "marketCap": 7159
     },
     {
      "symbol": "AEROFLEX.NS",
      "name": "Aeroflex Industries Limited",
-     "marketCap": 6480
-    },
-    {
-     "symbol": "BALUFORGE.NS",
-     "name": "Balu Forge Industries Limited",
-     "marketCap": 6462
+     "marketCap": 6466
     }
    ]
   },
@@ -4677,12 +4617,12 @@
     {
      "symbol": "SFCTECH.NS",
      "name": "SFC Environmental Technologies Limited",
-     "marketCap": 4164
+     "marketCap": 4443
     },
     {
      "symbol": "BANKA.NS",
      "name": "Banka BioLoo Limited",
-     "marketCap": 81
+     "marketCap": 77
     }
    ]
   },
@@ -4695,32 +4635,32 @@
     {
      "symbol": "CONCOR.NS",
      "name": "Container Corporation of India Limited",
-     "marketCap": 32239
+     "marketCap": 31302
     },
     {
      "symbol": "TITAGARH.NS",
      "name": "Titagarh Rail Systems Limited",
-     "marketCap": 10096
+     "marketCap": 9839
     },
     {
      "symbol": "JWL.NS",
      "name": "Jupiter Wagons Limited",
-     "marketCap": 9108
+     "marketCap": 8916
     },
     {
      "symbol": "TEXRAIL.NS",
      "name": "Texmaco Rail & Engineering Limited",
-     "marketCap": 4957
+     "marketCap": 4843
     },
     {
      "symbol": "QUADFUTURE.NS",
      "name": "Quadrant Future Tek Limited",
-     "marketCap": 1628
+     "marketCap": 1613
     },
     {
      "symbol": "ORIRAIL.NS",
      "name": "Oriental Rail Infrastructure Limited",
-     "marketCap": 806
+     "marketCap": 790
     }
    ]
   },
@@ -4733,22 +4673,22 @@
     {
      "symbol": "SANGHVIMOV.NS",
      "name": "Sanghvi Movers Limited",
-     "marketCap": 3382
+     "marketCap": 3350
     },
     {
      "symbol": "AWFIS.NS",
      "name": "Awfis Space Solutions Limited",
-     "marketCap": 1861
+     "marketCap": 1948
     },
     {
      "symbol": "ECOSMOBLTY.NS",
      "name": "Ecos (India) Mobility & Hospitality Limited",
-     "marketCap": 704
+     "marketCap": 661
     },
     {
      "symbol": "CROWN.NS",
      "name": "Crown Lifters Limited",
-     "marketCap": 107
+     "marketCap": 106
     }
    ]
   },
@@ -4761,12 +4701,12 @@
     {
      "symbol": "SIS.NS",
      "name": "SIS Limited",
-     "marketCap": 5076
+     "marketCap": 5095
     },
     {
      "symbol": "MALLCOM.NS",
      "name": "Mallcom (India) Limited",
-     "marketCap": 480
+     "marketCap": 494
     }
    ]
   },
@@ -4774,17 +4714,17 @@
    "kind": "industry",
    "name": "Specialty Business Services",
    "sector": "Industrials",
-   "total": 21,
+   "total": 22,
    "stocks": [
     {
      "symbol": "BLS.NS",
      "name": "BLS International Services Limited",
-     "marketCap": 9104
+     "marketCap": 9544
     },
     {
      "symbol": "PDSL.NS",
      "name": "PDS Limited",
-     "marketCap": 6751
+     "marketCap": 6907
     },
     {
      "symbol": "FUSIONCX.NS",
@@ -4794,37 +4734,37 @@
     {
      "symbol": "CMSINFO.NS",
      "name": "CMS Info Systems Limited",
-     "marketCap": 3331
+     "marketCap": 3442
     },
     {
      "symbol": "JAYKAY.NS",
      "name": "Jaykay Enterprises Limited",
-     "marketCap": 2787
+     "marketCap": 2785
     },
     {
      "symbol": "BLSE.NS",
      "name": "BLS E-Services Limited",
-     "marketCap": 2762
+     "marketCap": 2685
     },
     {
      "symbol": "BLUSPRING.NS",
      "name": "Bluspring Enterprises Limited",
-     "marketCap": 2059
+     "marketCap": 2209
     },
     {
      "symbol": "ONEPOINT.NS",
      "name": "One Point One Solutions Limited",
-     "marketCap": 1974
+     "marketCap": 2170
     },
     {
      "symbol": "KAPSTON.NS",
      "name": "Kapston Services Limited",
-     "marketCap": 1691
+     "marketCap": 2120
     },
     {
      "symbol": "GYFTR.NS",
      "name": "Gyftr Limited",
-     "marketCap": 1657
+     "marketCap": 1625
     }
    ]
   },
@@ -4832,57 +4772,52 @@
    "kind": "industry",
    "name": "Specialty Industrial Machinery",
    "sector": "Industrials",
-   "total": 89,
+   "total": 88,
    "stocks": [
-    {
-     "symbol": "ABB.NS",
-     "name": "ABB India Limited",
-     "marketCap": 154969
-    },
     {
      "symbol": "BHEL.NS",
      "name": "Bharat Heavy Electricals Limited",
-     "marketCap": 151296
+     "marketCap": 151104
     },
     {
      "symbol": "SIEMENS.NS",
      "name": "Siemens Limited",
-     "marketCap": 132833
+     "marketCap": 130767
     },
     {
      "symbol": "CUMMINSIND.NS",
      "name": "Cummins India Limited",
-     "marketCap": 118747
+     "marketCap": 119750
     },
     {
      "symbol": "GVT&D.NS",
      "name": "GE Vernova T&D India Limited",
-     "marketCap": 113454
+     "marketCap": 106131
     },
     {
      "symbol": "SUZLON.NS",
      "name": "Suzlon Energy Limited",
-     "marketCap": 50381
-    },
-    {
-     "symbol": "KIRLOSENG.NS",
-     "name": "Kirloskar Oil Engines Limited",
-     "marketCap": 25112
+     "marketCap": 47909
     },
     {
      "symbol": "JYOTICNC.NS",
      "name": "Jyoti CNC Automation Limited",
-     "marketCap": 24848
+     "marketCap": 26916
+    },
+    {
+     "symbol": "KIRLOSENG.NS",
+     "name": "Kirloskar Oil Engines Limited",
+     "marketCap": 24949
     },
     {
      "symbol": "DIACABS.NS",
      "name": "Diamond Power Infrastructure Limited",
-     "marketCap": 21270
+     "marketCap": 22341
     },
     {
      "symbol": "TDPOWERSYS.NS",
      "name": "TD Power Systems Limited",
-     "marketCap": 20950
+     "marketCap": 21931
     }
    ]
   },
@@ -4890,12 +4825,12 @@
    "kind": "industry",
    "name": "Staffing & Employment Services",
    "sector": "Industrials",
-   "total": 5,
+   "total": 6,
    "stocks": [
     {
      "symbol": "QUESS.NS",
      "name": "Quess Corp Limited",
-     "marketCap": 4777
+     "marketCap": 5054
     },
     {
      "symbol": "TEAMLEASE.NS",
@@ -4905,12 +4840,17 @@
     {
      "symbol": "INNOVISION.NS",
      "name": "Innovision Limited",
-     "marketCap": 553
+     "marketCap": 527
     },
     {
      "symbol": "AARVI.NS",
      "name": "Aarvi Encon Limited",
-     "marketCap": 183
+     "marketCap": 175
+    },
+    {
+     "symbol": "SPECTSTM.NS",
+     "name": "Spectrum Talent Management Limited",
+     "marketCap": 126
     },
     {
      "symbol": "ACEINTEG.NS",
@@ -4928,52 +4868,52 @@
     {
      "symbol": "TIMKEN.NS",
      "name": "Timken India Limited",
-     "marketCap": 23434
+     "marketCap": 22428
     },
     {
      "symbol": "CARBORUNIV.NS",
      "name": "Carborundum Universal Limited",
-     "marketCap": 19653
+     "marketCap": 19371
     },
     {
      "symbol": "SKFINDUS.NS",
      "name": "SKF India (Industrial) Limited",
-     "marketCap": 12398
+     "marketCap": 13416
     },
     {
      "symbol": "ESABINDIA.NS",
      "name": "ESAB India Limited",
-     "marketCap": 8015
+     "marketCap": 8144
     },
     {
      "symbol": "KENNAMET.NS",
      "name": "Kennametal India Limited",
-     "marketCap": 7788
+     "marketCap": 7690
     },
     {
      "symbol": "SKFINDIA.NS",
      "name": "SKF India Limited",
-     "marketCap": 7044
+     "marketCap": 7039
     },
     {
      "symbol": "TIIL.NS",
      "name": "Technocraft Industries (India) Limited",
-     "marketCap": 6294
+     "marketCap": 6134
     },
     {
      "symbol": "HARSHA.NS",
      "name": "Harsha Engineers International Limited",
-     "marketCap": 3926
+     "marketCap": 3886
     },
     {
      "symbol": "WENDT.NS",
      "name": "Wendt (India) Limited",
-     "marketCap": 1393
+     "marketCap": 1357
     },
     {
      "symbol": "STERTOOLS.NS",
      "name": "Sterling Tools Limited",
-     "marketCap": 801
+     "marketCap": 778
     }
    ]
   },
@@ -4986,22 +4926,22 @@
     {
      "symbol": "VRLLOG.NS",
      "name": "VRL Logistics Limited",
-     "marketCap": 5227
+     "marketCap": 5591
     },
     {
      "symbol": "SVLL.NS",
      "name": "Shree Vasu Logistics Limited",
-     "marketCap": 863
+     "marketCap": 856
     },
     {
      "symbol": "NECCLTD.NS",
      "name": "North Eastern Carrying Corporation Limited",
-     "marketCap": 280
+     "marketCap": 283
     },
     {
      "symbol": "OBCL.NS",
      "name": "OBCL Limited",
-     "marketCap": 126
+     "marketCap": 125
     }
    ]
   },
@@ -5014,32 +4954,32 @@
     {
      "symbol": "NRL.NS",
      "name": "Nupur Recyclers Limited",
-     "marketCap": 1266
+     "marketCap": 1276
     },
     {
      "symbol": "AWHCL.NS",
      "name": "Antony Waste Handling Cell Limited",
-     "marketCap": 858
-    },
-    {
-     "symbol": "ECORECO.NS",
-     "name": "Eco Recycling Limited",
-     "marketCap": 769
+     "marketCap": 917
     },
     {
      "symbol": "RACE.NS",
      "name": "Race Eco Chain Limited",
-     "marketCap": 177
+     "marketCap": 173
     },
     {
      "symbol": "HRYNSHP.NS",
      "name": "Hariyana Ship Breakers Limited",
-     "marketCap": 53
+     "marketCap": 52
     },
     {
      "symbol": "CEREBRAINT.NS",
      "name": "Cerebra Integrated Technologies Limited",
-     "marketCap": 21
+     "marketCap": 20
+    },
+    {
+     "symbol": "ECORECO.NS",
+     "name": "Eco Recycling Limited",
+     "marketCap": 758
     }
    ]
   },
@@ -5052,52 +4992,52 @@
     {
      "symbol": "DLF.NS",
      "name": "DLF Limited",
-     "marketCap": 200500
+     "marketCap": 194559
     },
     {
      "symbol": "LODHA.NS",
      "name": "Lodha Developers Limited",
-     "marketCap": 129083
+     "marketCap": 119930
     },
     {
      "symbol": "PHOENIXLTD.NS",
      "name": "The Phoenix Mills Limited",
-     "marketCap": 83402
+     "marketCap": 78694
     },
     {
      "symbol": "PRESTIGE.NS",
      "name": "Prestige Estates Projects Limited",
-     "marketCap": 81490
+     "marketCap": 75498
     },
     {
      "symbol": "OBEROIRLTY.NS",
      "name": "Oberoi Realty Limited",
-     "marketCap": 72208
+     "marketCap": 69448
     },
     {
      "symbol": "GODREJPROP.NS",
      "name": "Godrej Properties Limited",
-     "marketCap": 58113
+     "marketCap": 53950
     },
     {
      "symbol": "BRIGADE.NS",
      "name": "Brigade Enterprises Limited",
-     "marketCap": 20439
+     "marketCap": 19744
     },
     {
      "symbol": "ANANTRAJ.NS",
      "name": "Anant Raj Limited",
-     "marketCap": 16092
-    },
-    {
-     "symbol": "SOBHA.NS",
-     "name": "Sobha Limited",
-     "marketCap": 14515
+     "marketCap": 16360
     },
     {
      "symbol": "ABREL.NS",
      "name": "Aditya Birla Real Estate Limited",
-     "marketCap": 14364
+     "marketCap": 13960
+    },
+    {
+     "symbol": "SOBHA.NS",
+     "name": "Sobha Limited",
+     "marketCap": 13940
     }
    ]
   },
@@ -5110,52 +5050,52 @@
     {
      "symbol": "ABREL.NS",
      "name": "Aditya Birla Real Estate Limited",
-     "marketCap": 14364
+     "marketCap": 13960
     },
     {
      "symbol": "WEWORK.NS",
      "name": "WeWork India Management Limited",
-     "marketCap": 9840
-    },
-    {
-     "symbol": "SMARTWORKS.NS",
-     "name": "Smartworks Coworking Spaces Limited",
-     "marketCap": 5818
+     "marketCap": 9924
     },
     {
      "symbol": "NIRLON.NS",
      "name": "Nirlon Limited",
-     "marketCap": 5772
+     "marketCap": 5781
+    },
+    {
+     "symbol": "SMARTWORKS.NS",
+     "name": "Smartworks Coworking Spaces Limited",
+     "marketCap": 5613
     },
     {
      "symbol": "INDIQUBE.NS",
      "name": "IndiQube Spaces Limited",
-     "marketCap": 3987
+     "marketCap": 3907
     },
     {
      "symbol": "EFCIL.NS",
      "name": "EFC (I) Limited",
-     "marketCap": 2545
+     "marketCap": 2561
     },
     {
      "symbol": "AURUM.NS",
      "name": "Aurum PropTech Limited",
-     "marketCap": 2122
+     "marketCap": 2129
     },
     {
      "symbol": "SCILAL.NS",
      "name": "Shipping Corporation of India Land and Assets Limited",
-     "marketCap": 1639
+     "marketCap": 1677
     },
     {
      "symbol": "TEXINFRA.NS",
      "name": "Texmaco Infrastructure & Holdings Limited",
-     "marketCap": 1589
+     "marketCap": 1605
     },
     {
      "symbol": "ELDEHSG.NS",
      "name": "Eldeco Housing and Industries Limited",
-     "marketCap": 787
+     "marketCap": 764
     }
    ]
   },
@@ -5168,52 +5108,52 @@
     {
      "symbol": "DLF.NS",
      "name": "DLF Limited",
-     "marketCap": 200500
+     "marketCap": 194559
     },
     {
      "symbol": "LODHA.NS",
      "name": "Lodha Developers Limited",
-     "marketCap": 129083
+     "marketCap": 119930
     },
     {
      "symbol": "OBEROIRLTY.NS",
      "name": "Oberoi Realty Limited",
-     "marketCap": 72208
+     "marketCap": 69448
     },
     {
      "symbol": "GODREJPROP.NS",
      "name": "Godrej Properties Limited",
-     "marketCap": 58113
+     "marketCap": 53950
     },
     {
      "symbol": "BRIGADE.NS",
      "name": "Brigade Enterprises Limited",
-     "marketCap": 20439
+     "marketCap": 19744
     },
     {
      "symbol": "ANANTRAJ.NS",
      "name": "Anant Raj Limited",
-     "marketCap": 16092
+     "marketCap": 16360
     },
     {
      "symbol": "SOBHA.NS",
      "name": "Sobha Limited",
-     "marketCap": 14515
+     "marketCap": 13940
     },
     {
      "symbol": "HORIZONIND.NS",
      "name": "Horizon Industrial Parks Limited",
-     "marketCap": 13812
+     "marketCap": 13875
     },
     {
      "symbol": "SIGNATURE.NS",
      "name": "Signatureglobal (India) Limited",
-     "marketCap": 12051
+     "marketCap": 12096
     },
     {
      "symbol": "MAXESTATES.NS",
      "name": "Max Estates Limited",
-     "marketCap": 10116
+     "marketCap": 10028
     }
    ]
   },
@@ -5226,37 +5166,37 @@
     {
      "symbol": "PHOENIXLTD.NS",
      "name": "The Phoenix Mills Limited",
-     "marketCap": 83402
+     "marketCap": 78694
     },
     {
      "symbol": "PRESTIGE.NS",
      "name": "Prestige Estates Projects Limited",
-     "marketCap": 81490
+     "marketCap": 75498
     },
     {
      "symbol": "EMBDL.NS",
      "name": "Embassy Developments Limited",
-     "marketCap": 7266
+     "marketCap": 7064
     },
     {
      "symbol": "HEMIPROP.NS",
      "name": "Hemisphere Properties India Limited",
-     "marketCap": 3058
+     "marketCap": 3118
     },
     {
      "symbol": "PROZONER.NS",
      "name": "Prozone Realty Limited",
-     "marketCap": 870
+     "marketCap": 916
     },
     {
      "symbol": "VIPULLTD.NS",
      "name": "Vipul Limited",
-     "marketCap": 120
+     "marketCap": 112
     },
     {
      "symbol": "HDIL.NS",
      "name": "Housing Development and Infrastructure Limited",
-     "marketCap": 73
+     "marketCap": 84
     },
     {
      "symbol": "MEDICAPQ.NS",
@@ -5269,57 +5209,52 @@
    "kind": "sector",
    "name": "Technology",
    "sector": null,
-   "total": 211,
+   "total": 210,
    "stocks": [
     {
      "symbol": "JPL.NS",
      "name": "Jio Platforms Limited",
-     "marketCap": 1295711
+     "marketCap": 1291198
     },
     {
      "symbol": "INFY.NS",
      "name": "Infosys Limited",
-     "marketCap": 479727
+     "marketCap": 494950
     },
     {
      "symbol": "HCLTECH.NS",
      "name": "HCL Technologies Limited",
-     "marketCap": 388347
+     "marketCap": 409242
     },
     {
      "symbol": "WIPRO.NS",
      "name": "Wipro Limited",
-     "marketCap": 191511
+     "marketCap": 198778
     },
     {
      "symbol": "TECHM.NS",
      "name": "Tech Mahindra Limited",
-     "marketCap": 168508
+     "marketCap": 179809
     },
     {
      "symbol": "LTM.NS",
      "name": "LTM Limited",
-     "marketCap": 129836
+     "marketCap": 132549
     },
     {
      "symbol": "LGEINDIA.NS",
      "name": "LG Electronics India Limited",
-     "marketCap": 119498
+     "marketCap": 117645
     },
     {
      "symbol": "PAYTM.NS",
      "name": "One97 Communications Limited",
-     "marketCap": 118114
+     "marketCap": 111486
     },
     {
      "symbol": "PERSISTENT.NS",
      "name": "Persistent Systems Limited",
-     "marketCap": 106022
-    },
-    {
-     "symbol": "COFORGE.NS",
-     "name": "Coforge Limited",
-     "marketCap": 93049
+     "marketCap": 105356
     }
    ]
   },
@@ -5327,57 +5262,57 @@
    "kind": "industry",
    "name": "Communication Equipment",
    "sector": "Technology",
-   "total": 20,
+   "total": 19,
    "stocks": [
     {
      "symbol": "STLTECH.NS",
      "name": "Sterlite Technologies Limited",
-     "marketCap": 33064
+     "marketCap": 31130
     },
     {
      "symbol": "HFCL.NS",
      "name": "HFCL Limited",
-     "marketCap": 27658
+     "marketCap": 26653
     },
     {
      "symbol": "ITI.NS",
      "name": "ITI Limited",
-     "marketCap": 24571
+     "marketCap": 25337
     },
     {
      "symbol": "ASTRAMICRO.NS",
      "name": "Astra Microwave Products Limited",
-     "marketCap": 16542
+     "marketCap": 15957
     },
     {
      "symbol": "TEJASNET.NS",
      "name": "Tejas Networks Limited",
-     "marketCap": 7132
+     "marketCap": 7318
     },
     {
      "symbol": "AVANTEL.NS",
      "name": "Avantel Limited",
-     "marketCap": 3990
+     "marketCap": 4140
     },
     {
      "symbol": "PACEDIGITK.NS",
      "name": "Pace Digitek Limited",
-     "marketCap": 3690
+     "marketCap": 3547
     },
     {
      "symbol": "PARACABLES.NS",
      "name": "Paramount Communications Limited",
-     "marketCap": 1987
+     "marketCap": 1937
     },
     {
      "symbol": "NELCO.NS",
      "name": "Nelco Limited",
-     "marketCap": 1686
+     "marketCap": 1647
     },
     {
-     "symbol": "DLINKINDIA.NS",
-     "name": "D-Link (India) Limited",
-     "marketCap": 1423
+     "symbol": "PANACHE.NS",
+     "name": "Panache Digilife Limited",
+     "marketCap": 1506
     }
    ]
   },
@@ -5390,17 +5325,17 @@
     {
      "symbol": "NETWEB.NS",
      "name": "Netweb Technologies India Limited",
-     "marketCap": 25133
+     "marketCap": 25891
     },
     {
      "symbol": "EBGNG.NS",
      "name": "GNG Electronics Limited",
-     "marketCap": 6059
+     "marketCap": 5863
     },
     {
      "symbol": "TVSELECT.NS",
      "name": "TVS Electronics Limited",
-     "marketCap": 680
+     "marketCap": 699
     }
    ]
   },
@@ -5413,27 +5348,27 @@
     {
      "symbol": "LGEINDIA.NS",
      "name": "LG Electronics India Limited",
-     "marketCap": 119498
+     "marketCap": 117645
     },
     {
      "symbol": "DIXON.NS",
      "name": "Dixon Technologies (India) Limited",
-     "marketCap": 79821
+     "marketCap": 82440
     },
     {
      "symbol": "VOEPL.NS",
      "name": "Virtuoso Optoelectronics Limited",
-     "marketCap": 1792
+     "marketCap": 1803
     },
     {
      "symbol": "BPL.NS",
      "name": "BPL Limited",
-     "marketCap": 195
+     "marketCap": 194
     },
     {
      "symbol": "PALREDTEC.NS",
      "name": "Palred Technologies Limited",
-     "marketCap": 49
+     "marketCap": 46
     }
    ]
   },
@@ -5446,42 +5381,42 @@
     {
      "symbol": "SYRMA.NS",
      "name": "Syrma SGS Technology Limited",
-     "marketCap": 31030
+     "marketCap": 31976
     },
     {
      "symbol": "KAYNES.NS",
      "name": "Kaynes Technology India Limited",
-     "marketCap": 18395
+     "marketCap": 18305
     },
     {
      "symbol": "PGEL.NS",
      "name": "PG Electroplast Limited",
-     "marketCap": 16316
+     "marketCap": 16164
     },
     {
      "symbol": "AVALON.NS",
      "name": "Avalon Technologies Limited",
-     "marketCap": 13255
+     "marketCap": 13688
     },
     {
      "symbol": "KRN.NS",
      "name": "KRN Heat Exchanger and Refrigeration Limited",
-     "marketCap": 6356
+     "marketCap": 6755
     },
     {
      "symbol": "CENTUM.NS",
      "name": "Centum Electronics Limited",
-     "marketCap": 5934
+     "marketCap": 6122
     },
     {
      "symbol": "IKIO.NS",
      "name": "IKIO Technologies Limited",
-     "marketCap": 1455
+     "marketCap": 1452
     },
     {
      "symbol": "MICEL.NS",
      "name": "MIC Electronics Limited",
-     "marketCap": 1055
+     "marketCap": 1064
     }
    ]
   },
@@ -5494,32 +5429,32 @@
     {
      "symbol": "OPTIEMUS.NS",
      "name": "Optiemus Infracom Limited",
-     "marketCap": 6814
+     "marketCap": 7053
     },
     {
      "symbol": "RPTECH.NS",
      "name": "Rashi Peripherals Limited",
-     "marketCap": 4314
+     "marketCap": 4643
     },
     {
      "symbol": "CNL.NS",
      "name": "Creative Newtech Limited",
-     "marketCap": 1950
+     "marketCap": 2042
     },
     {
      "symbol": "DCI.NS",
      "name": "DC Infotech and Communication Limited",
-     "marketCap": 558
+     "marketCap": 535
     },
     {
      "symbol": "HCL-INSYS.NS",
      "name": "HCL Infosystems Limited",
-     "marketCap": 365
+     "marketCap": 352
     },
     {
      "symbol": "EMPOWER.NS",
      "name": "Empower India Limited",
-     "marketCap": 115
+     "marketCap": 114
     }
    ]
   },
@@ -5532,52 +5467,47 @@
     {
      "symbol": "INFY.NS",
      "name": "Infosys Limited",
-     "marketCap": 479727
+     "marketCap": 494950
     },
     {
      "symbol": "HCLTECH.NS",
      "name": "HCL Technologies Limited",
-     "marketCap": 388347
+     "marketCap": 409242
     },
     {
      "symbol": "WIPRO.NS",
      "name": "Wipro Limited",
-     "marketCap": 191511
+     "marketCap": 198778
     },
     {
      "symbol": "TECHM.NS",
      "name": "Tech Mahindra Limited",
-     "marketCap": 168508
+     "marketCap": 179809
     },
     {
      "symbol": "LTM.NS",
      "name": "LTM Limited",
-     "marketCap": 129836
+     "marketCap": 132549
     },
     {
      "symbol": "PERSISTENT.NS",
      "name": "Persistent Systems Limited",
-     "marketCap": 106022
+     "marketCap": 105356
     },
     {
      "symbol": "COFORGE.NS",
      "name": "Coforge Limited",
-     "marketCap": 93049
+     "marketCap": 99789
     },
     {
      "symbol": "LTTS.NS",
      "name": "L&T Technology Services Limited",
-     "marketCap": 46881
+     "marketCap": 47784
     },
     {
      "symbol": "MPHASIS.NS",
      "name": "Mphasis Limited",
-     "marketCap": 46690
-    },
-    {
-     "symbol": "HEXT.NS",
-     "name": "Hexaware Technologies Limited",
-     "marketCap": 29298
+     "marketCap": 47374
     }
    ]
   },
@@ -5590,12 +5520,12 @@
     {
      "symbol": "RISHABH.NS",
      "name": "Rishabh Instruments Limited",
-     "marketCap": 2309
+     "marketCap": 2155
     },
     {
      "symbol": "NITIRAJ.NS",
      "name": "Nitiraj Engineers Limited",
-     "marketCap": 189
+     "marketCap": 193
     }
    ]
   },
@@ -5608,7 +5538,7 @@
     {
      "symbol": "MOSCHIP.NS",
      "name": "MosChip Technologies Limited",
-     "marketCap": 3145
+     "marketCap": 3251
     }
    ]
   },
@@ -5621,12 +5551,12 @@
     {
      "symbol": "RIR.NS",
      "name": "Rir Power Electronics Limited",
-     "marketCap": 1091
+     "marketCap": 1066
     },
     {
      "symbol": "SPELS.NS",
      "name": "SPEL Semiconductor Limited",
-     "marketCap": 373
+     "marketCap": 356
     }
    ]
   },
@@ -5639,52 +5569,52 @@
     {
      "symbol": "URBANCO.NS",
      "name": "Urban Company Limited",
-     "marketCap": 30866
+     "marketCap": 31095
     },
     {
      "symbol": "TATAELXSI.NS",
      "name": "Tata Elxsi Limited",
-     "marketCap": 24332
-    },
-    {
-     "symbol": "KFINTECH.NS",
-     "name": "KFin Technologies Limited",
-     "marketCap": 16945
+     "marketCap": 25365
     },
     {
      "symbol": "BBOX.NS",
      "name": "Black Box Limited",
-     "marketCap": 15607
+     "marketCap": 18588
+    },
+    {
+     "symbol": "KFINTECH.NS",
+     "name": "KFin Technologies Limited",
+     "marketCap": 16807
     },
     {
      "symbol": "KPITTECH.NS",
      "name": "KPIT Technologies Limited",
-     "marketCap": 14424
+     "marketCap": 14915
     },
     {
      "symbol": "AMAGI.NS",
      "name": "Amagi Media Labs Limited",
-     "marketCap": 12923
+     "marketCap": 12312
     },
     {
      "symbol": "MONEYVIEW.NS",
      "name": "Moneyview Limited",
-     "marketCap": 9875
+     "marketCap": 9384
     },
     {
      "symbol": "BLACKBUCK.NS",
      "name": "BlackBuck Limited",
-     "marketCap": 9349
+     "marketCap": 9111
     },
     {
      "symbol": "TANLA.NS",
      "name": "Tanla Platforms Limited",
-     "marketCap": 8144
+     "marketCap": 8914
     },
     {
      "symbol": "SHIPROCKET.NS",
      "name": "Shiprocket Limited",
-     "marketCap": 8039
+     "marketCap": 8810
     }
    ]
   },
@@ -5697,52 +5627,52 @@
     {
      "symbol": "JPL.NS",
      "name": "Jio Platforms Limited",
-     "marketCap": 1295711
+     "marketCap": 1291198
     },
     {
      "symbol": "PAYTM.NS",
      "name": "One97 Communications Limited",
-     "marketCap": 118114
+     "marketCap": 111486
     },
     {
      "symbol": "OFSS.NS",
      "name": "Oracle Financial Services Software Limited",
-     "marketCap": 83964
+     "marketCap": 84927
     },
     {
      "symbol": "PINELABS.NS",
      "name": "Pine Labs Limited",
-     "marketCap": 19350
+     "marketCap": 20037
     },
     {
      "symbol": "FRACTAL.NS",
      "name": "Fractal Analytics Limited",
-     "marketCap": 14173
+     "marketCap": 14895
     },
     {
      "symbol": "E2E.NS",
      "name": "E2E Networks Limited",
-     "marketCap": 10766
+     "marketCap": 10124
     },
     {
      "symbol": "NEWGEN.NS",
      "name": "Newgen Software Technologies Limited",
-     "marketCap": 5860
+     "marketCap": 6104
     },
     {
      "symbol": "STYL.NS",
      "name": "Seshaasai Technologies Limited",
-     "marketCap": 4692
-    },
-    {
-     "symbol": "MAPMYINDIA.NS",
-     "name": "C. E. Info Systems Limited",
-     "marketCap": 4492
+     "marketCap": 4623
     },
     {
      "symbol": "CCAVENUE.NS",
      "name": "AvenuesAI Limited",
-     "marketCap": 4145
+     "marketCap": 4375
+    },
+    {
+     "symbol": "MAPMYINDIA.NS",
+     "name": "C. E. Info Systems Limited",
+     "marketCap": 4335
     }
    ]
   },
@@ -5755,52 +5685,52 @@
     {
      "symbol": "WAAREEENER.NS",
      "name": "Waaree Energies Limited",
-     "marketCap": 69963
+     "marketCap": 67425
     },
     {
      "symbol": "PREMIERENE.NS",
      "name": "Premier Energies Limited",
-     "marketCap": 37746
+     "marketCap": 37032
     },
     {
      "symbol": "EMMVEE.NS",
      "name": "Emmvee Photovoltaic Power Limited",
-     "marketCap": 18865
+     "marketCap": 18330
     },
     {
      "symbol": "UTLSOLAR.NS",
      "name": "Fujiyama Power Systems Limited",
-     "marketCap": 9123
+     "marketCap": 9687
     },
     {
      "symbol": "BORORENEW.NS",
      "name": "Borosil Renewables Limited",
-     "marketCap": 5447
+     "marketCap": 5934
     },
     {
      "symbol": "SAATVIKGL.NS",
      "name": "Saatvik Green Energy Limited",
-     "marketCap": 5267
+     "marketCap": 5461
     },
     {
      "symbol": "VIKRAMSOLR.NS",
      "name": "Vikram Solar Limited",
-     "marketCap": 5085
+     "marketCap": 5276
     },
     {
      "symbol": "SWSOLAR.NS",
      "name": "Sterling and Wilson Renewable Energy Limited",
-     "marketCap": 3859
+     "marketCap": 3850
     },
     {
      "symbol": "WEBELSOLAR.NS",
      "name": "Websol Energy System Limited",
-     "marketCap": 2717
+     "marketCap": 3156
     },
     {
      "symbol": "RELTD.NS",
      "name": "Ravindra Energy Limited",
-     "marketCap": 2691
+     "marketCap": 2632
     }
    ]
   },
@@ -5808,57 +5738,57 @@
    "kind": "sector",
    "name": "Utilities",
    "sector": null,
-   "total": 44,
+   "total": 43,
    "stocks": [
     {
      "symbol": "ADANIPOWER.NS",
      "name": "Adani Power Limited",
-     "marketCap": 388008
+     "marketCap": 381374
     },
     {
      "symbol": "NTPC.NS",
      "name": "NTPC Limited",
-     "marketCap": 325178
+     "marketCap": 318778
     },
     {
      "symbol": "POWERGRID.NS",
      "name": "Power Grid Corporation of India Limited",
-     "marketCap": 260184
+     "marketCap": 246745
     },
     {
      "symbol": "ADANIGREEN.NS",
      "name": "Adani Green Energy Limited",
-     "marketCap": 209982
+     "marketCap": 198485
     },
     {
      "symbol": "ADANIENSOL.NS",
      "name": "Adani Energy Solutions Limited",
-     "marketCap": 162518
+     "marketCap": 163264
     },
     {
      "symbol": "GAIL.NS",
      "name": "GAIL (India) Limited",
-     "marketCap": 125341
-    },
-    {
-     "symbol": "ENRIN.NS",
-     "name": "Siemens Energy India Limited",
-     "marketCap": 118663
+     "marketCap": 129141
     },
     {
      "symbol": "TATAPOWER.NS",
      "name": "The Tata Power Company Limited",
-     "marketCap": 103225
+     "marketCap": 105127
     },
     {
      "symbol": "JSWENERGY.NS",
      "name": "JSW Energy Limited",
-     "marketCap": 87655
+     "marketCap": 89818
     },
     {
      "symbol": "NHPC.NS",
      "name": "NHPC Limited",
-     "marketCap": 79828
+     "marketCap": 79346
+    },
+    {
+     "symbol": "NTPCGREEN.NS",
+     "name": "NTPC Green Energy Limited",
+     "marketCap": 68548
     }
    ]
   },
@@ -5871,52 +5801,47 @@
     {
      "symbol": "ADANIPOWER.NS",
      "name": "Adani Power Limited",
-     "marketCap": 388008
+     "marketCap": 381374
     },
     {
      "symbol": "ADANIENSOL.NS",
      "name": "Adani Energy Solutions Limited",
-     "marketCap": 162518
+     "marketCap": 163264
     },
     {
      "symbol": "TATAPOWER.NS",
      "name": "The Tata Power Company Limited",
-     "marketCap": 103225
+     "marketCap": 105127
     },
     {
      "symbol": "JSWENERGY.NS",
      "name": "JSW Energy Limited",
-     "marketCap": 87655
+     "marketCap": 89818
     },
     {
      "symbol": "TORNTPOWER.NS",
      "name": "Torrent Power Limited",
-     "marketCap": 59063
+     "marketCap": 59022
     },
     {
      "symbol": "VEDPOWER.NS",
      "name": "Vedanta Power Limited",
-     "marketCap": 13255
+     "marketCap": 13672
     },
     {
      "symbol": "JPPOWER.NS",
      "name": "Jaiprakash Power Ventures Limited",
-     "marketCap": 8971
+     "marketCap": 8903
     },
     {
      "symbol": "PTC.NS",
      "name": "PTC India Limited",
-     "marketCap": 4017
+     "marketCap": 4029
     },
     {
      "symbol": "RTNPOWER.NS",
      "name": "RattanIndia Power Limited",
-     "marketCap": 3448
-    },
-    {
-     "symbol": "GREENPOWER.NS",
-     "name": "Orient Green Power Company Limited",
-     "marketCap": 1026
+     "marketCap": 3431
     }
    ]
   },
@@ -5929,42 +5854,42 @@
     {
      "symbol": "NTPC.NS",
      "name": "NTPC Limited",
-     "marketCap": 325178
+     "marketCap": 318778
     },
     {
      "symbol": "POWERGRID.NS",
      "name": "Power Grid Corporation of India Limited",
-     "marketCap": 260184
+     "marketCap": 246745
     },
     {
      "symbol": "NLCINDIA.NS",
      "name": "NLC India Limited",
-     "marketCap": 32471
+     "marketCap": 31556
     },
     {
      "symbol": "CESC.NS",
      "name": "CESC Limited",
-     "marketCap": 16791
+     "marketCap": 16696
     },
     {
      "symbol": "GIPCL.NS",
      "name": "Gujarat Industries Power Company Limited",
-     "marketCap": 2333
+     "marketCap": 2361
     },
     {
      "symbol": "BAJEL.NS",
      "name": "Bajel Projects Limited",
-     "marketCap": 1751
+     "marketCap": 1704
     },
     {
      "symbol": "DPSCLTD.NS",
      "name": "India Power Corporation Limited",
-     "marketCap": 801
+     "marketCap": 764
     },
     {
      "symbol": "ENERGYDEV.NS",
      "name": "Energy Development Company Limited",
-     "marketCap": 67
+     "marketCap": 64
     }
    ]
   },
@@ -5977,37 +5902,37 @@
     {
      "symbol": "GAIL.NS",
      "name": "GAIL (India) Limited",
-     "marketCap": 125341
+     "marketCap": 129141
     },
     {
      "symbol": "ATGL.NS",
      "name": "Adani Total Gas Limited",
-     "marketCap": 61006
+     "marketCap": 60061
     },
     {
      "symbol": "GUJENERGY.NS",
      "name": "Gujarat Energy Limited",
-     "marketCap": 23078
+     "marketCap": 21828
     },
     {
      "symbol": "IGL.NS",
      "name": "Indraprastha Gas Limited",
-     "marketCap": 20632
+     "marketCap": 20455
     },
     {
      "symbol": "MGL.NS",
      "name": "Mahanagar Gas Limited",
-     "marketCap": 10635
+     "marketCap": 10560
     },
     {
      "symbol": "IRMENERGY.NS",
      "name": "IRM Energy Limited",
-     "marketCap": 1017
+     "marketCap": 997
     },
     {
      "symbol": "CFEL.NS",
      "name": "Confidence Futuristic Energetech Limited",
-     "marketCap": 80
+     "marketCap": 79
     }
    ]
   },
@@ -6020,7 +5945,7 @@
     {
      "symbol": "CEWATER.NS",
      "name": "Concord Enviro Systems Limited",
-     "marketCap": 440
+     "marketCap": 431
     }
    ]
   },
@@ -6028,57 +5953,57 @@
    "kind": "industry",
    "name": "Utilities—Renewable",
    "sector": "Utilities",
-   "total": 13,
+   "total": 12,
    "stocks": [
     {
      "symbol": "ADANIGREEN.NS",
      "name": "Adani Green Energy Limited",
-     "marketCap": 209982
-    },
-    {
-     "symbol": "ENRIN.NS",
-     "name": "Siemens Energy India Limited",
-     "marketCap": 118663
+     "marketCap": 198485
     },
     {
      "symbol": "NHPC.NS",
      "name": "NHPC Limited",
-     "marketCap": 79828
+     "marketCap": 79346
     },
     {
      "symbol": "NTPCGREEN.NS",
      "name": "NTPC Green Energy Limited",
-     "marketCap": 69163
+     "marketCap": 68548
     },
     {
      "symbol": "ACMESOLAR.NS",
      "name": "ACME Solar Holdings Limited",
-     "marketCap": 30626
+     "marketCap": 28391
     },
     {
      "symbol": "SJVN.NS",
      "name": "SJVN Limited",
-     "marketCap": 21366
+     "marketCap": 21378
     },
     {
      "symbol": "CLEANMAX.NS",
      "name": "Clean Max Enviro Energy Solutions Limited",
-     "marketCap": 15345
+     "marketCap": 15163
     },
     {
      "symbol": "JNPR.NS",
      "name": "Juniper Green Energy Limited",
-     "marketCap": 13602
+     "marketCap": 13492
     },
     {
      "symbol": "KPIGREEN.NS",
      "name": "KPI Green Energy Limited",
-     "marketCap": 6045
+     "marketCap": 6479
     },
     {
      "symbol": "INOXGREEN.NS",
      "name": "Inox Green Energy Services Limited",
-     "marketCap": 4631
+     "marketCap": 4666
+    },
+    {
+     "symbol": "GKENERGY.NS",
+     "name": "GK Energy Limited",
+     "marketCap": 1820
     }
    ]
   }
