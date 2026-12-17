@@ -29,6 +29,7 @@ import UndoBar from "./UndoBar";
 import type { AddProps } from "./AddToDashboard";
 import { addMine as apiAdd, listMine as apiList, removeMine as apiRemove } from "./myStocksApi";
 import { placeAdded, takeResume, type Mine, type Resume } from "@/lib/mine";
+import LookupEntry from "./LookupEntry";
 import SectorBuilder from "./SectorBuilder";
 import BuiltBanner from "./BuiltBanner";
 import { firstPerSymbol, tally } from "@/lib/overview";
@@ -606,6 +607,7 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
           {/* The builder stays mounted on every page (hidden away from the Overview), so a build in progress carries on while the person looks at another sector. */}
           <div hidden={tab !== OVERVIEW}>
             <SectorBuilder taken={listedList} onBuilt={onBuilt} onExisting={onExisting} />
+            <LookupEntry />
           </div>
 
           {tab === OVERVIEW && <SectorCards sectors={summary} onOpen={(name) => go(name)} />}
