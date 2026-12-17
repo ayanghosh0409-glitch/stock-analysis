@@ -5,6 +5,7 @@ import { applyEntered, validateEntry, type Field } from "@/lib/figures";
 import { BORDERLINE_BAND, explain, isBorderline, profitTrend, roeMargin, verdict, type Benchmarks } from "@/lib/screen";
 import { completeness, type Preview } from "@/lib/yahoo";
 import { useAuth } from "./AuthProvider";
+import AddToDashboard, { type AddProps } from "./AddToDashboard";
 import { ConsistencyBadge, NearCutoffBadge, VerdictBadge } from "./Badges";
 import { eyebrow } from "./SectorCards";
 import type { Shared } from "./LookupPanel";
@@ -12,7 +13,8 @@ import { fmtCr, fmtPct, fmtPrice, fmtX } from "./format";
 
 /**
  * What the screen makes of a company that is not on the list: its figures from Yahoo Finance, a verdict against the sector
- * the person picks, and a checklist of which needed figures Yahoo did and did not supply. Nothing here is saved.
+ * the person picks, and a checklist of which needed figures Yahoo did and did not supply. Nothing is added to the shared list;
+ * a signed-in person can put the company on their own dashboard (AddToDashboard), where only they see it.
  */
 export default function PreviewCard({
   preview: yahoo,
@@ -21,11 +23,15 @@ export default function PreviewCard({
   sectors,
   benchFor,
   onBack,
+  add,
 }: {
   preview: Preview;
   shared?: Shared;
   onSave?: (field: Field, percent: number) => Promise<string | null>;
+  /** The names offered to compare against. */
   sectors: string[];
+  /** What putting the company on the person's dashboard needs. Left out, the card is a preview only. */
+  add?: AddProps;
   benchFor: (sector: string) => Benchmarks | null;
   onBack?: () => void;
 }) {
@@ -41,12 +47,16 @@ export default function PreviewCard({
   const { have, total } = completeness(yahoo); // Yahoo's own count; visitors' figures are listed separately
   const f = preview.figures;
   const peers = bench?.peers ?? 0;
+  const symbol = preview.stock.symbol;
+  const held = add?.holders.get(symbol);
+  const addedHere = add?.mine.some((m) => m.stock.symbol === symbol);
+  const eyebrowText = held ? "Already on the list" : addedHere ? "Added · only you can see it" : "Preview · from Yahoo Finance · not saved";
 
   return (
     <section aria-label={`${preview.name} preview`} className="rounded-xl border border-line bg-surface p-5 shadow-sm">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
-          <span className={eyebrow}>Preview · from Yahoo Finance · not saved</span>
+          <span className={eyebrow}>{eyebrowText}</span>
           <h3 className="mt-1 text-xl font-semibold tracking-tight">{preview.name}</h3>
           <p className="text-xs text-muted">
             {preview.ticker}
@@ -103,6 +113,8 @@ export default function PreviewCard({
         )}
       </div>
 
+      {add && <AddToDashboard preview={yahoo} add={add} onPlace={setSector} />}
+
       <dl className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
         <Fig label="ROE" value={f.roe === null ? "Not available" : fmtPct(f.roe)} note={entered.includes("roe") ? "entered by visitors" : undefined} />
         <Fig label="ROCE" value={f.roce === null ? "Not available" : fmtPct(f.roce)} note={entered.includes("roce") ? "entered by visitors" : undefined} />
@@ -142,7 +154,11 @@ export default function PreviewCard({
         {preview.notes.map((n) => (
           <li key={n}>{n}</li>
         ))}
-        <li>A preview only: nothing here is saved to the list, and it is a screening aid, not investment advice.</li>
+        <li>
+          {add
+            ? "Nothing here is added to the shared list. If you add it to your dashboard, only you will see it. It is a screening aid, not investment advice."
+            : "A preview only: nothing here is saved to the list, and it is a screening aid, not investment advice."}
+        </li>
       </ul>
     </section>
   );

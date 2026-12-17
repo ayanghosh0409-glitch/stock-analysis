@@ -22,7 +22,7 @@ type Auth = {
   signOut: () => Promise<void>;
   refresh: () => Promise<void>;
   /** Shows the "sign in to …" prompt beside `anchor`, for a guest who tried something that needs an account. */
-  ask: (anchor: HTMLElement, what: string) => void;
+  ask: (anchor: HTMLElement, what: string, detail?: string) => void;
 };
 
 const here = () => `${window.location.pathname}${window.location.search}${window.location.hash}`;
@@ -53,7 +53,7 @@ async function readSession(): Promise<Session> {
   }
 }
 
-type Prompt = { what: string; anchor: HTMLElement; top: number; left: number };
+type Prompt = { what: string; detail?: string; anchor: HTMLElement; top: number; left: number };
 const WIDTH = 288;
 
 export default function AuthProvider({ children }: { children: React.ReactNode }) {
@@ -88,9 +88,9 @@ export default function AuthProvider({ children }: { children: React.ReactNode }
         }
       },
       refresh,
-      ask: (anchor, what) => {
+      ask: (anchor, what, detail) => {
         const r = anchor.getBoundingClientRect();
-        setPrompt({ what, anchor, top: r.bottom + 8, left: Math.max(8, Math.min(r.left, window.innerWidth - WIDTH - 8)) });
+        setPrompt({ what, detail, anchor, top: r.bottom + 8, left: Math.max(8, Math.min(r.left, window.innerWidth - WIDTH - 8)) });
       },
     }),
     [state, refresh],
@@ -143,7 +143,7 @@ function SignInPrompt({ prompt, auth, onClose }: { prompt: Prompt; auth: Auth; o
     >
       <p className="text-sm font-semibold">Sign in to {prompt.what}</p>
       <p className="mt-1 text-xs text-muted">
-        {unavailable ? "Sign-in is not set up on this site yet, so this is not available right now." : "A watchlist belongs to your account, so it follows you to any device. Browsing needs no account."}
+        {unavailable ? "Sign-in is not set up on this site yet, so this is not available right now." : (prompt.detail ?? "A watchlist belongs to your account, so it follows you to any device. Browsing needs no account.")}
       </p>
       <div className="mt-3 flex items-center gap-2">
         {!unavailable && (

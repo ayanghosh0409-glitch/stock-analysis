@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import type { EnteredMap, Field } from "@/lib/figures";
 import type { Benchmarks } from "@/lib/screen";
 import type { Candidate, Preview } from "@/lib/yahoo";
+import type { AddProps } from "./AddToDashboard";
 import { useAuth } from "./AuthProvider";
 import PreviewCard from "./PreviewCard";
 
@@ -39,6 +40,8 @@ export default function LookupPanel({
   sectors,
   benchFor,
   onShowExisting,
+  add,
+  resume,
 }: {
   query: string;
   known: Set<string>;
@@ -46,6 +49,10 @@ export default function LookupPanel({
   sectors: string[];
   benchFor: (sector: string) => Benchmarks | null;
   onShowExisting: (symbol: string) => void;
+  /** What adding a company to the person's own dashboard needs. Left out, a looked-up company can only be previewed. */
+  add?: AddProps;
+  /** A company the person was about to add when they went to sign in: its preview opens straight away, ready to add. */
+  resume?: { ticker: string; name: string } | null;
 }) {
   const auth = useAuth();
   const [st, setSt] = useState<State>({ s: "idle" });
@@ -85,6 +92,16 @@ export default function LookupPanel({
     }
   };
 
+  // Back from signing in: show the company they were about to add, so they only have to press Add.
+  const resumed = useRef(false);
+  /* eslint-disable react-hooks/exhaustive-deps */
+  useEffect(() => {
+    if (!resume || resumed.current) return;
+    resumed.current = true;
+    void open({ ticker: resume.ticker, name: resume.name, exchange: resume.ticker.endsWith(".BO") ? "BSE" : "NSE" }, []);
+  }, [resume]);
+  /* eslint-enable react-hooks/exhaustive-deps */
+
   /** Sends one figure to the shared database. Resolves to an error message, or null when it was saved. */
   const saveFigure = async (field: Field, percent: number): Promise<string | null> => {
     if (st.s !== "preview") return "Something went wrong. Try again.";
@@ -116,6 +133,7 @@ export default function LookupPanel({
         onSave={saveFigure}
         sectors={sectors}
         benchFor={benchFor}
+        add={add}
         onBack={st.results.length > 1 ? () => setSt({ s: "choose", results: st.results }) : undefined}
       />
     );
@@ -125,7 +143,7 @@ export default function LookupPanel({
     <section aria-label="Look up a company" className="rounded-xl border border-line bg-surface p-5 shadow-sm">
       <h3 className="text-base font-semibold tracking-tight">“{query}” is not on the list</h3>
       <p className="mt-1 text-sm text-muted">
-        The list holds {total} hand-picked stocks. You can look a company up on Yahoo Finance (NSE and BSE) and see what the screen makes of it. Nothing is saved.
+        The list holds {total} hand-picked stocks. You can look a company up on Yahoo Finance (NSE and BSE) and see what the screen makes of it. Nothing is added to the list unless you add it to your own dashboard.
       </p>
 
       <div className="mt-4" role="status" aria-live="polite">
@@ -154,6 +172,7 @@ export default function LookupPanel({
               {st.results.map((c) => {
                 const base = c.ticker.replace(/\.(NS|BO)$/, "");
                 const listed = known.has(base);
+                const mineHere = add?.mine.find((m) => m.stock.symbol === base);
                 return (
                   <li key={c.ticker} className="flex flex-wrap items-center justify-between gap-2 px-3 py-2">
                     <span className="min-w-0">
@@ -165,6 +184,10 @@ export default function LookupPanel({
                     {listed ? (
                       <button type="button" onClick={() => onShowExisting(base)} className={btn}>
                         Already on the list · show it
+                      </button>
+                    ) : mineHere ? (
+                      <button type="button" onClick={() => add!.onView(mineHere.sector, base)} className={btn}>
+                        Already on your dashboard · show it
                       </button>
                     ) : (
                       <button type="button" onClick={() => open(c, st.results)} className={btn}>

@@ -50,3 +50,14 @@ create table if not exists sessions (
 );
 
 create index if not exists sessions_user on sessions (user_id);
+
+-- Stocks a signed-in person added to their own dashboard (src/lib/myStocks.ts). Private: every read and write is scoped to the
+-- account. Only the ticker and the sector it sits in are kept; the figures are read again from preview_cache each time.
+-- At most 25 rows per account. Deleting an account deletes its rows.
+create table if not exists user_stocks (
+  user_id  text not null references users(id) on delete cascade,
+  ticker   text not null,
+  sector   text not null,                                               -- a listed sector's name, or a shared sector's name
+  added_at timestamptz not null default now(),
+  primary key (user_id, ticker)
+);

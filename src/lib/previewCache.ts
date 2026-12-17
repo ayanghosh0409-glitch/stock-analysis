@@ -29,12 +29,12 @@ export async function ensureSchema(db: Db): Promise<void> {
 
 const isPreview = (x: unknown): x is Preview => !!x && typeof x === "object" && typeof (x as Preview).ticker === "string" && !!(x as Preview).stock && !!(x as Preview).figures;
 
-/** The stored preview if it is less than MAX_AGE_DAYS old, with when it was fetched. */
-export async function readPreview(db: Db, ticker: string): Promise<{ preview: Preview; fetchedAt: string } | null> {
+/** The stored preview if it is less than `maxDays` (default MAX_AGE_DAYS) old, with when it was fetched. */
+export async function readPreview(db: Db, ticker: string, maxDays: number = MAX_AGE_DAYS): Promise<{ preview: Preview; fetchedAt: string } | null> {
   await ensureSchema(db);
   const { rows } = await db.query<{ payload: unknown; fetched_at: Date | string }>(
     `select payload, fetched_at from preview_cache where ticker = $1 and fetched_at > now() - make_interval(days => $2)`,
-    [ticker, MAX_AGE_DAYS],
+    [ticker, maxDays],
   );
   const row = rows[0];
   if (!row || !isPreview(row.payload)) return null;
