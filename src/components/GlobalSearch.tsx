@@ -195,6 +195,7 @@ export default function GlobalSearch({
         </svg>
         <input
           ref={input}
+          id="site-search"
           type="search"
           role="combobox"
           aria-label="Search stocks and sectors"

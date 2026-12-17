@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { Dataset, Sector } from "@/lib/types";
 import {
   BORDERLINE_BAND,
@@ -25,6 +25,10 @@ import SectorCards, { OverviewStats, type SectorSummary } from "./SectorCards";
 import AccountMenu from "./AccountMenu";
 import { useAuth } from "./AuthProvider";
 import LookupPanel from "./LookupPanel";
+import UndoBar from "./UndoBar";
+import type { AddProps } from "./AddToDashboard";
+import { addMine as apiAdd, listMine as apiList, removeMine as apiRemove } from "./myStocksApi";
+import { placeAdded, takeResume, type Mine, type Resume } from "@/lib/mine";
 import SectorBuilder from "./SectorBuilder";
 import BuiltBanner from "./BuiltBanner";
 import { firstPerSymbol, tally } from "@/lib/overview";
@@ -70,6 +74,16 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
   const menuButton = useRef<HTMLButtonElement>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
   const [overrides, setOverrides] = useState<Overrides>({});
+  // The stocks this person added to their own dashboard, kept by the server against the account. The list is tagged with whose it is,
+  // so one account's stocks are never shown to the next person who signs in on this browser.
+  const [mineFor, setMineFor] = useState<{ email: string; list: Mine[] } | null>(null);
+  const email = auth.user?.email ?? null;
+  const mineList = useMemo(() => (signedIn && email && mineFor?.email === email ? mineFor.list : []), [signedIn, email, mineFor]);
+  const changeMine = (fn: (l: Mine[]) => Mine[]) => email && setMineFor((c) => ({ email, list: fn(c?.email === email ? c.list : []) }));
+  const [undo, setUndo] = useState<{ message: string; mine?: Mine; error?: boolean } | null>(null);
+  const [onlyMine, setOnlyMine] = useState(false);
+  // A company the person was about to add when they went to sign in: its card opens again, ready to add.
+  const [resume, setResume] = useState<Resume | null>(null);
   const [verdictFilter, setVerdictFilter] = useState<"all" | "consider" | "strong">("all");
   const [trendFilter, setTrendFilter] = useState<"all" | "good">("all");
   const [query, setQuery] = useState("");
@@ -152,6 +166,32 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
     go(OVERVIEW);
   };
 
+  // ---- the stocks this person added ----------------------------------------------------------------------------------------
+  const onAdded = (m: Mine) => changeMine((l) => [...l.filter((x) => x.ticker !== m.ticker), m]);
+  // Takes it off at once and offers ten seconds to change their mind; if the server refuses, it comes back with the reason.
+  const removeAdded = async (m: Mine) => {
+    changeMine((l) => l.filter((x) => x.ticker !== m.ticker));
+    setSelected((cur) => (cur === m.stock.symbol ? null : cur));
+    setUndo({ message: `${m.stock.name} removed from your dashboard.`, mine: m });
+    const r = await apiRemove(m.ticker);
+    if (r.ok) return;
+    changeMine((l) => (l.some((x) => x.ticker === m.ticker) ? l : [...l, m]));
+    if (r.status === 401) void auth.refresh();
+    setUndo({ message: `${m.stock.name} could not be removed. ${r.status === 401 ? "Your session has ended. Sign in and try again." : r.error}`, error: true });
+  };
+  const undoRemove = async () => {
+    const m = undo?.mine;
+    if (!m) return;
+    setUndo(null);
+    changeMine((l) => (l.some((x) => x.ticker === m.ticker) ? l : [...l, m]));
+    const r = await apiAdd(m.ticker, m.sector);
+    if (r.ok) return onAdded(r.mine); // the server's figures replace the earlier ones
+    changeMine((l) => l.filter((x) => x.ticker !== m.ticker));
+    if (r.status === 401) void auth.refresh();
+    setUndo({ message: `${m.stock.name} could not be put back. ${r.status === 401 ? "Your session has ended. Sign in and add it again." : r.error}`, error: true });
+  };
+  const closeUndo = useCallback(() => setUndo(null), []);
+
   // Per-viewer conveniences only; the page works without storage. Read once after
   // mount so server and client render the same first paint.
   /* eslint-disable react-hooks/set-state-in-effect */
@@ -194,6 +234,27 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
       });
     return () => ctl.abort();
   }, []);
+  // The stocks this person added: asked for when they are signed in, and shown only while that account is the one signed in.
+  useEffect(() => {
+    if (!signedIn || !email) return;
+    const ctl = new AbortController();
+    void apiList(ctl.signal).then((r) => {
+      if (!ctl.signal.aborted && r.ok) setMineFor({ email, list: r.stocks });
+    });
+    return () => ctl.abort();
+  }, [signedIn, email]);
+  // Back from signing in to add a stock: put the search and the company's card back, so the person only has to press Add.
+  /* eslint-disable react-hooks/set-state-in-effect */
+  useEffect(() => {
+    if (!signedIn) return;
+    const r = takeResume(window.sessionStorage);
+    if (!r) return;
+    setResume(r);
+    setQuery(r.query);
+    setTab(ALL_STOCKS);
+    window.location.hash = hashForTab(ALL_STOCKS);
+  }, [signedIn]);
+  /* eslint-enable react-hooks/set-state-in-effect */
   // The phone menu: Escape closes it, and focus goes in when it opens and back to its button when it closes.
   useEffect(() => {
     if (!menuOpen) return;
@@ -223,7 +284,7 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
 
   // Each stock is judged against its sector peers without itself (benchmarkFor), while the
   // sector-wide figures below are the reference shown in summaries and on the chart.
-  const allRows: Row[] = useMemo(() => {
+  const baseRows: Row[] = useMemo(() => {
     const out: Row[] = [];
     for (const sec of sectors) {
       const ov = toOverride(overrides[sec.name]);
@@ -245,6 +306,20 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
     return out;
   }, [sectors, overrides]);
 
+  // The stocks this person added sit beside their sector's own stocks, judged against the sector without being part of it.
+  const addedRows: Row[] = useMemo(
+    () =>
+      placeAdded(mineList, sectors).map((p) => {
+        const sec = sectors.find((x) => x.name === p.sector)!;
+        const bench = benchmarkFor(p.stock, sec.stocks, toOverride(overrides[sec.name]));
+        const t = profitTrend(p.stock);
+        return { stock: p.stock, sector: sec.name, verdict: verdict(p.stock, bench), consistency: t.consistency, cagr: t.cagr, bench, margin: roeMargin(p.stock, bench), borderline: isBorderline(p.stock, bench), added: true };
+      }),
+    [mineList, sectors, overrides],
+  );
+  // Everything the sector pages and the search show. The Overview, the Sectors page and the totals count the shared stocks only (baseRows).
+  const allRows = useMemo(() => [...baseRows, ...addedRows], [baseRows, addedRows]);
+
   const sectorInfo = useMemo(
     () =>
       Object.fromEntries(
@@ -254,11 +329,14 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
   );
 
   // The overview covers every sector on the page, listed or built, with each company counted once.
-  const overviewRows = useMemo(() => firstPerSymbol(allRows), [allRows]);
+  const overviewRows = useMemo(() => firstPerSymbol(baseRows), [baseRows]);
+  // The All stocks page also lists what this person added.
+  const pageRows = useMemo(() => [...overviewRows, ...addedRows], [overviewRows, addedRows]);
 
   const rows = useMemo(() => {
     const q = query.trim().toLowerCase();
-    const list = (tab === ALL_STOCKS ? overviewRows : allRows.filter((r) => r.sector === tab)).filter((r) => {
+    const list = (tab === ALL_STOCKS ? pageRows : allRows.filter((r) => r.sector === tab)).filter((r) => {
+      if (tab === ALL_STOCKS && onlyMine && addedRows.length > 0 && !r.added) return false;
       if (q && !(r.stock.name.toLowerCase().includes(q) || r.stock.symbol.toLowerCase().includes(q))) return false;
       if (verdictFilter === "consider" && !r.verdict.startsWith("CONSIDER")) return false;
       if (verdictFilter === "strong" && r.verdict !== "CONSIDER – Strong") return false;
@@ -275,13 +353,13 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
       const c = typeof x === "string" ? x.localeCompare(String(y)) : (x as number) - (y as number);
       return c * dirn || a.stock.name.localeCompare(b.stock.name);
     });
-  }, [allRows, overviewRows, tab, query, verdictFilter, trendFilter, sort]);
+  }, [allRows, pageRows, addedRows, onlyMine, tab, query, verdictFilter, trendFilter, sort]);
 
   const onSort = (key: SortKey) =>
     setSort((s) => (s.key === key ? { key, asc: !s.asc } : { key, asc: key === "name" || key === "verdict" || key === "consistency" }));
 
   // A company can be in a listed sector and a built one, so the row in front of the person wins.
-  const selectedRow = selected ? (tab === ALL_STOCKS ? overviewRows : allRows.filter((r) => r.sector === tab)).find((r) => r.stock.symbol === selected) ?? null : null;
+  const selectedRow = selected ? (tab === ALL_STOCKS ? pageRows : allRows.filter((r) => r.sector === tab)).find((r) => r.stock.symbol === selected) ?? null : null;
   const sector = sectors.find((s) => s.name === tab);
   const sectorRows = sector ? allRows.filter((r) => r.sector === sector.name) : [];
   const o = sector ? overrides[sector.name] ?? { roe: "", roce: "", floor: "" } : null;
@@ -293,16 +371,41 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
     built: !!sec.built,
     bench: sectorInfo[sec.name].bench,
     health: sectorInfo[sec.name].health,
-    t: tally(allRows.filter((r) => r.sector === sec.name)),
+    t: tally(baseRows.filter((r) => r.sector === sec.name)),
   }));
   const total = useMemo(() => tally(overviewRows), [overviewRows]);
   const nearCount = overviewRows.filter((r) => r.borderline).length;
 
   // A search that matches no stock anywhere on the list (not merely none under the current tab or filters) offers a Yahoo lookup.
   const q = query.trim();
-  const inList = allRows.some((r) => r.stock.name.toLowerCase().includes(q.toLowerCase()) || r.stock.symbol.toLowerCase().includes(q.toLowerCase()));
+  // "On the list" means for everyone: a stock this person added does not end the look-up, so its card stays up after they press Add.
+  const inList = baseRows.some((r) => r.stock.name.toLowerCase().includes(q.toLowerCase()) || r.stock.symbol.toLowerCase().includes(q.toLowerCase()));
   const showLookup = q.length >= 2 && !inList;
-  const knownSymbols = useMemo(() => new Set(allRows.map((r) => r.stock.symbol)), [allRows]);
+  const knownSymbols = useMemo(() => new Set(baseRows.map((r) => r.stock.symbol)), [baseRows]);
+  const holders = useMemo(() => new Map(baseRows.map((r) => [r.stock.symbol, r.sector])), [baseRows]);
+
+  // What putting a looked-up company on the person's dashboard needs.
+  const addProps: AddProps = {
+    sectors,
+    mine: mineList,
+    holders,
+    query: query.trim(),
+    onAdded,
+    onRemove: (m) => void removeAdded(m),
+    onSector: (sec) => {
+      setShared((l) => upsert(l, sec));
+      setBuilt((b) => b.filter((x) => x.built?.yahooName !== sec.built?.yahooName));
+    },
+    onView: (sectorName, symbol) => {
+      setQuery("");
+      go(sectorName, symbol);
+    },
+    onShowMine: () => {
+      setQuery("");
+      setOnlyMine(true);
+      go(ALL_STOCKS);
+    },
+  };
 
   const chip = (active: boolean) =>
     `rounded-full border px-3 py-1 text-xs ${active ? "border-primary bg-primary text-on-primary font-semibold" : "border-line bg-surface hover:bg-surface2"}`;
@@ -324,17 +427,17 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
     const next = togglePin(pinsStored ?? defaultPins(siteSectors), name, sectorNames, sharedLoaded);
     if (next) setPinsStored(next);
   };
-  const sectorTable = useMemo(() => buildSectorRows(sectors, allRows, sectorInfo), [sectors, allRows, sectorInfo]);
+  const sectorTable = useMemo(() => buildSectorRows(sectors, baseRows, sectorInfo), [sectors, baseRows, sectorInfo]);
 
   // What the bell and the star need: who is watched, what the page knows about each, and how to open one.
   const watchedSet = useMemo(() => new Set(watch.map((w) => w.symbol)), [watch]);
   const watchFull = isFull(watch);
   const watchInfo: WatchInfo = useMemo(
-    () => Object.fromEntries(overviewRows.map((r) => [r.stock.symbol, { name: r.stock.name, sector: r.sector, verdict: r.verdict }])),
-    [overviewRows],
+    () => Object.fromEntries(pageRows.map((r) => [r.stock.symbol, { name: r.stock.name, sector: r.sector, verdict: r.verdict }])),
+    [pageRows],
   );
   const openWatched = (symbol: string) => {
-    const r = overviewRows.find((x) => x.stock.symbol === symbol);
+    const r = pageRows.find((x) => x.stock.symbol === symbol);
     if (r) go(r.sector, symbol);
   };
   const bell = (
@@ -375,6 +478,14 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
             <button key={k} type="button" onClick={() => setTrendFilter(k)} aria-pressed={trendFilter === k} className={chip(trendFilter === k)}>{l}</button>
           ))}
         </div>
+        {addedRows.length > 0 && (
+          <div className="flex items-center gap-1.5 text-sm" role="group" aria-label="Your added stocks">
+            <button type="button" onClick={() => setOnlyMine((v) => !v)} aria-pressed={onlyMine} className={`${chip(onlyMine)} inline-flex items-center gap-1.5`}>
+              <svg aria-hidden="true" width="9" height="9" viewBox="0 0 10 10"><path d="M5 0.5 9.5 5 5 9.5 0.5 5z" fill="currentColor" /></svg>
+              Added by me · {addedRows.length}
+            </button>
+          </div>
+        )}
       </section>
 
       {showLookup ? (
@@ -382,9 +493,11 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
           key={q.toLowerCase()}
           query={q}
           known={knownSymbols}
-          total={allRows.length}
-          sectors={data.sectors.map((s) => s.name)}
+          total={baseRows.length}
+          sectors={sectors.map((s) => s.name)}
           benchFor={(name) => sectorInfo[name]?.bench ?? null}
+          add={addProps}
+          resume={resume && resume.query.toLowerCase() === q.toLowerCase() ? resume : null}
           onShowExisting={(symbol) => {
             setQuery(symbol);
             setSelected(symbol);
@@ -392,7 +505,9 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
         />
       ) : (
         <>
-          <div className="mb-2 text-xs text-muted">{rows.length} stock{rows.length === 1 ? "" : "s"} shown</div>
+          <div className="mb-2 text-xs text-muted">
+            {onlyMine && addedRows.length > 0 ? `${rows.length} of ${pageRows.length} stocks` : `${rows.length} stock${rows.length === 1 ? "" : "s"} shown`}
+          </div>
           <StockTable
             rows={rows}
             sort={sort}
@@ -529,6 +644,18 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
                     {pins.includes(sector.name) ? "Pinned to sidebar" : "Pin to sidebar"}
                   </button>
                 )}
+                {sector && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      window.scrollTo({ top: 0 });
+                      document.getElementById("site-search")?.focus();
+                    }}
+                    className="inline-flex min-h-11 items-center text-sm font-medium text-accent hover:underline focus-visible:outline-2 focus-visible:outline-accent lg:min-h-9"
+                  >
+                    Not here? Look up a company →
+                  </button>
+                )}
               </div>
               {sector && o && info ? (
                 <>
@@ -537,7 +664,8 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
                     name={sector.name}
                     bench={info.bench}
                     health={info.health}
-                    count={sectorRows.length}
+                    count={sectorRows.filter((r) => !r.added).length}
+                    added={sectorRows.filter((r) => r.added).length}
                     override={o}
                     onOverride={(k, v) => setOverrides((p) => ({ ...p, [sector.name]: { ...o, [k]: v } }))}
                   />
@@ -550,6 +678,10 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
                     watchFull={watchFull}
                     onPick={setSelected}
                     onToggleWatch={toggleWatch}
+                    onRemoveAdded={(r) => {
+                      const m = mineList.find((x) => x.stock.symbol === r.stock.symbol);
+                      if (m) void removeAdded(m);
+                    }}
                   />
                   {!sector.built && (
                     <div className="mt-6">
@@ -594,6 +726,8 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
           </footer>
         </div>
       </div>
+
+      {undo && <UndoBar message={undo.message} error={undo.error} onUndo={undo.mine ? () => void undoRemove() : undefined} onClose={closeUndo} />}
 
       {selectedRow && (
         <StockDetail

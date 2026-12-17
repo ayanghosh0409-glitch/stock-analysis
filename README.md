@@ -136,6 +136,17 @@ How it works (all in `src/lib/oidc.ts`, `src/lib/auth.ts`, `src/lib/authServer.t
 
 **Until the per-account watchlist lands,** stars and notifications still live in the browser (as before), shown only while signed in. Anyone sharing a browser profile shares those stars.
 
+## Add a stock to your own dashboard
+
+A signed-in person can add a company from the lookup preview to their own dashboard and sector, to analyse it beside the listed stocks. An added stock is **private to the account** and is never part of a sector's benchmark, so nobody else's numbers move and neither do the Overview or the Sectors page. It shows on its sector's page and on All stocks, tagged "Added by you", ranked like any other stock. Adding does not star it.
+
+- **Where it goes.** The preview works out the placement from Yahoo's industry and sector (`src/lib/placement.ts`): one matching sector (the listed one first, else a sector someone built), several (the person chooses, the listed one is suggested), or none. With none, the card asks to add a sector built from Yahoo's ten largest companies in it. That sector is shared with everyone, the stock stays private, and the site holds at most 40 shared sectors (if full, the stock goes into an existing sector instead).
+- **Limits.** 25 added stocks per account. A company the site already lists is not added again.
+- **Remove.** The "⋯" menu on its row (a bottom sheet on a phone) removes it, with a 10 second Undo.
+- **Guests.** The Add button stays; pressing it opens the sign-in prompt, and after signing in the person is back at the same card to press Add.
+- **Storage and checks** (`src/lib/myStocks.ts`, `src/lib/myStocksServer.ts`, `src/app/api/my-stocks/`). The `user_stocks` table keeps only the ticker and sector (`db/schema.sql`); figures are read again from the Yahoo cache, so nothing the browser sends becomes a figure. `GET`, `POST` and `DELETE /api/my-stocks` answer a guest with `401 {"reason":"sign-in"}`, are limited per caller, and only ever touch the signed-in account's rows. A full account or a company already on the list answers `409`.
+- **Needs** the same database and sign-in setup as accounts above. Preview deployments cannot sign in, so try it locally or on the live site.
+
 ## Build a sector from Yahoo Finance
 
 Signed-in people can type a sector or industry (banks, pharma, real estate) into the box at the top of the page (guests see a Sign in button there instead). The site checks the name against

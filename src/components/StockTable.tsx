@@ -5,6 +5,7 @@ import { BORDERLINE_BAND, type Benchmarks, type Consistency, type Verdict } from
 import { ConsistencyBadge, NearCutoffBadge, VerdictBadge } from "./Badges";
 import Sparkline from "./Sparkline";
 import { fmtCr, fmtPct, fmtPrice, fmtX } from "./format";
+import AddedTag from "./AddedTag";
 import WatchButton from "./WatchButton";
 
 export type Row = {
@@ -18,6 +19,8 @@ export type Row = {
   /** ROE minus the ROE cut-off, as a fraction; positive means the stock clears it. */
   margin: number | null;
   borderline: boolean;
+  /** A stock this person added to their own dashboard: it is judged against the sector but never part of its benchmark. */
+  added?: boolean;
 };
 
 export type SortKey =
@@ -142,7 +145,7 @@ export default function StockTable({
           {rows.map((r) => {
             const s = r.stock;
             return (
-              <tr key={s.symbol} className={`border-t border-line ${selected === s.symbol ? "bg-surface2" : "hover:bg-surface2"}`}>
+              <tr key={s.symbol} className={`border-t border-line ${selected === s.symbol || r.added ? "bg-surface2" : "hover:bg-surface2"}`}>
                 <td className="px-1 py-1 text-center">
                   <WatchButton name={s.name} watching={watched.has(s.symbol)} full={watchFull} onToggle={() => onToggleWatch(s)} />
                 </td>
@@ -156,6 +159,7 @@ export default function StockTable({
                     {s.notes.length > 0 ? " · has notes" : ""}
                     {watched.has(s.symbol) ? " · Watching" : ""}
                   </div>
+                  {r.added && <AddedTag className="mt-1" />}
                 </td>
                 <td className="num px-3 py-2 text-right">{fmtPrice(s.price)}</td>
                 <td className="px-3 py-2"><RangeBar s={s} /></td>

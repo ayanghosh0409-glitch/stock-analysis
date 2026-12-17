@@ -26,19 +26,23 @@ export default function SectorView({
   bench,
   health,
   count,
+  added = 0,
   override,
   onOverride,
 }: {
   name: string;
   bench: Benchmarks;
   health: PeerHealth;
+  /** The sector's own stocks. */
   count: number;
+  /** Stocks this person added to the sector: shown beside the count, and never part of the benchmark. */
+  added?: number;
   override: OverrideInput;
   onOverride: (key: "roe" | "roce" | "floor", value: string) => void;
 }) {
   const isSet = (v: string | undefined) => !!v && v.trim() !== "" && Number.isFinite(Number(v));
   const floorApplies = bench.roe != null && bench.threshold != null && bench.threshold > bench.roe;
-  const peerNote = health.reasons.length ? health.reasons.join(" · ") : `${health.peers} profitable stocks, compact ROE range`;
+  const peerNote = (health.reasons.length ? health.reasons.join(" · ") : `${health.peers} profitable stocks, compact ROE range`) + (added > 0 ? ", your added stocks not counted" : "");
   const rows: [string, string, boolean][] = [
     ["Median ROE (profitable stocks)", fmtPct(bench.medianRoe), false],
     ["Median ROCE", fmtPct(bench.medianRoce), false],
@@ -50,7 +54,7 @@ export default function SectorView({
   return (
     <div className="mb-2 space-y-4">
       <section aria-label={`${name} at a glance`} className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
-        <Card label="Stocks in this sector" sub="every stock listed here is screened">
+        <Card label="Stocks in this sector" sub={added > 0 ? `+ ${added} added by you` : "every stock listed here is screened"}>
           {count}
         </Card>
         <Card

@@ -27,6 +27,8 @@ import {
   type VerdictFilter,
 } from "@/lib/sectorPage";
 import { paginate } from "@/lib/sectorsPage";
+import AddedRowMenu from "./AddedRowMenu";
+import AddedTag from "./AddedTag";
 import { ConsistencyBadge } from "./Badges";
 import GroupMark from "./GroupMark";
 import Pager from "./Pager";
@@ -69,6 +71,7 @@ export default function SectorStocks({
   watchFull,
   onPick,
   onToggleWatch,
+  onRemoveAdded,
 }: {
   name: string;
   rows: Row[];
@@ -77,6 +80,8 @@ export default function SectorStocks({
   watchFull: boolean;
   onPick: (symbol: string) => void;
   onToggleWatch: (stock: Stock) => void;
+  /** Takes a stock the person added off their dashboard. */
+  onRemoveAdded?: (row: Row) => void;
 }) {
   const ids = { trend: useId(), sort: useId() };
   const [filters, setFilters] = useState<Filters>(NO_FILTERS);
@@ -89,6 +94,7 @@ export default function SectorStocks({
   const pg = paginate(grouped.length, pageAsked, PAGE_SIZE);
   const sections = sectionsForPage(grouped, pg.start, pg.end);
   const filtered = isFiltered(filters);
+  const addedCount = rows.filter((r) => r.added).length;
 
   const change = (f: Partial<Filters>) => {
     setFilters((p) => ({ ...p, ...f }));
@@ -102,6 +108,14 @@ export default function SectorStocks({
   return (
     <section aria-label={`${name} stocks`} className="mt-6">
       <h2 className="mb-3 text-xl font-semibold tracking-tight">{name} stocks</h2>
+      {addedCount > 0 && (
+        <p className="mb-3 flex items-start gap-2 rounded-lg border border-line bg-surface2 px-3 py-2 text-sm">
+          <AddedTag className="shrink-0" />
+          <span>
+            Includes {addedCount} stock{addedCount === 1 ? "" : "s"} you added. {addedCount === 1 ? "It is" : "They are"} ranked below like any other stock but {addedCount === 1 ? "does" : "do"} not change the benchmark. Only you can see {addedCount === 1 ? "it" : "them"}.
+          </span>
+        </p>
+      )}
 
       <div className="mb-3 flex flex-wrap items-center gap-x-2 gap-y-2.5">
         <div role="group" aria-label="Screen result" className="flex flex-wrap gap-2">
@@ -199,18 +213,24 @@ export default function SectorStocks({
                         onClick={(e) => {
                           if (!(e.target as HTMLElement).closest("a, button")) onPick(s.symbol);
                         }}
-                        className={`cursor-pointer border-t border-line first:border-t-0 ${selected === s.symbol ? "bg-surface2" : "hover:bg-surface2"}`}
+                        className={`cursor-pointer border-t border-line first:border-t-0 ${selected === s.symbol || r.added ? "bg-surface2" : "hover:bg-surface2"}`}
                       >
                         <td className="px-2 py-1 text-center">
                           <WatchButton name={s.name} watching={watched.has(s.symbol)} full={watchFull} onToggle={() => onToggleWatch(s)} />
                         </td>
                         <td className="px-4 py-2.5">
-                          <button type="button" onClick={() => onPick(s.symbol)} className="min-h-11 text-left font-semibold text-accent hover:underline focus-visible:outline-2 focus-visible:outline-accent lg:min-h-0">
-                            {s.name}
-                          </button>
-                          <div className="text-[11px] text-muted">
-                            {s.symbol}
-                            {watched.has(s.symbol) ? " · Watching" : ""}
+                          <div className="flex items-start justify-between gap-2">
+                            <div>
+                              <button type="button" onClick={() => onPick(s.symbol)} className="min-h-11 text-left font-semibold text-accent hover:underline focus-visible:outline-2 focus-visible:outline-accent lg:min-h-0">
+                                {s.name}
+                              </button>
+                              <div className="text-[11px] text-muted">
+                                {s.symbol}
+                                {watched.has(s.symbol) ? " · Watching" : ""}
+                              </div>
+                              {r.added && <AddedTag className="mt-1" />}
+                            </div>
+                            {r.added && onRemoveAdded && <AddedRowMenu name={s.name} onRemove={() => onRemoveAdded(r)} onOpen={() => onPick(s.symbol)} />}
                           </div>
                         </td>
                         <td className="num px-4 py-2.5">{s.roe == null ? <span className="text-muted">–</span> : fmtPct(s.roe)}</td>
