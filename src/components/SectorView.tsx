@@ -27,6 +27,7 @@ export default function SectorView({
   health,
   count,
   added = 0,
+  signedIn = false,
   override,
   onOverride,
 }: {
@@ -37,6 +38,8 @@ export default function SectorView({
   count: number;
   /** Stocks this person added to the sector: shown beside the count, and never part of the benchmark. */
   added?: number;
+  /** An account can add stocks, so it is told when none are here yet; a guest cannot, so it sees no such line. */
+  signedIn?: boolean;
   override: OverrideInput;
   onOverride: (key: "roe" | "roce" | "floor", value: string) => void;
 }) {
@@ -61,8 +64,16 @@ export default function SectorView({
           </span>
         </p>
       )}
+      {added === 0 && signedIn && (
+        <p className="flex items-start gap-2 rounded-xl border border-ink bg-surface px-4 py-3 text-sm">
+          <AddedTag className="shrink-0" />
+          <span>
+            <b>Nothing added here yet.</b> Stocks you add do not change the benchmark. Only you can see them.
+          </span>
+        </p>
+      )}
       <section aria-label={`${name} at a glance`} className="grid grid-cols-2 gap-3 sm:gap-3.5 lg:grid-cols-4">
-        <Card label="Stocks in this sector" sub={added > 0 ? `+ ${added} added by you` : "every stock listed here is screened"}>
+        <Card label="Stocks in this sector" sub={added > 0 || signedIn ? `+ ${added} added by you` : "every stock listed here is screened"}>
           {count}
         </Card>
         <Card

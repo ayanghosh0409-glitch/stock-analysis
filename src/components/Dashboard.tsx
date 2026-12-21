@@ -35,6 +35,7 @@ import BuiltBanner from "./BuiltBanner";
 import { firstPerSymbol, tally } from "@/lib/overview";
 import { isFresh } from "@/lib/sharedSectors";
 import { fmtPct } from "./format";
+import SectorBanner from "./SectorBanner";
 import Sidebar, { LogoMark } from "./Sidebar";
 import GlobalSearch from "./GlobalSearch";
 import NotificationCenter, { type WatchInfo } from "./NotificationCenter";
@@ -630,10 +631,8 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
 
           {tab !== OVERVIEW && tab !== ALL_STOCKS && tab !== SECTORS && (
             <>
-              <p className="text-[13px] text-muted">{sector?.built ? "Built from Yahoo" : sector ? "Listed sectors" : "Sectors"} / {tab}</p>
-              <div className="mb-3 mt-1 flex flex-wrap items-center gap-x-4 gap-y-2">
-                <h1 className="text-[28px] sm:text-[34px]">{tab}</h1>
-                {sector && (
+              {sector ? (
+                <SectorBanner name={sector.name} built={!!sector.built} crumb={`${sector.built ? "Built from Yahoo" : "Listed sectors"} / ${tab}`}>
                   <button
                     type="button"
                     aria-pressed={pins.includes(sector.name)}
@@ -648,8 +647,6 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
                     </svg>
                     {pins.includes(sector.name) ? "Pinned to sidebar" : "Pin to sidebar"}
                   </button>
-                )}
-                {sector && (
                   <button
                     type="button"
                     onClick={() => {
@@ -660,8 +657,13 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
                   >
                     Not here? Look up a company →
                   </button>
-                )}
-              </div>
+                </SectorBanner>
+              ) : (
+                <>
+                  <p className="text-[13px] text-muted">Sectors / {tab}</p>
+                  <h1 className="mb-3 mt-1 text-[28px] sm:text-[34px]">{tab}</h1>
+                </>
+              )}
               {sector && o && info ? (
                 <>
                   {sector.built && <BuiltBanner sector={sector} share={shareState[sector.built!.yahooName]} onRemove={() => removeBuilt(sector.name)} />}
@@ -671,6 +673,7 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
                     health={info.health}
                     count={sectorRows.filter((r) => !r.added).length}
                     added={sectorRows.filter((r) => r.added).length}
+                    signedIn={signedIn}
                     override={o}
                     onOverride={(k, v) => setOverrides((p) => ({ ...p, [sector.name]: { ...o, [k]: v } }))}
                   />
