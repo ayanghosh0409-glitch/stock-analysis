@@ -24,7 +24,7 @@ export default function Pager({ pg, label, onPage }: { pg: Page; label: string; 
             aria-label={`Page ${n}`}
             aria-current={n === pg.page ? "page" : undefined}
             onClick={() => onPage(n)}
-            className={`${btn} num min-w-11 lg:min-w-9 ${n === pg.page ? "border-primary bg-primary font-semibold text-on-primary" : "border-line bg-surface hover:bg-surface2"}`}
+            className={`${btn} num min-w-11 lg:min-w-9 ${n === pg.page ? "border-ink bg-ink font-semibold text-on-ink" : "border-line-strong bg-surface hover:bg-surface2"}`}
           >
             {n}
           </button>

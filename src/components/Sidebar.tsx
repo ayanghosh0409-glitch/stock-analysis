@@ -6,11 +6,24 @@ import { norm } from "@/lib/sectorMatch";
 
 export type SidebarItem = { name: string; n: number };
 
+/** The mark from the design board: ink tile, a blue dot, two paper bars and a quarter disc. Drawn here so it follows the page in both themes. */
+export function LogoMark({ size = 32 }: { size?: number }) {
+  return (
+    <svg aria-hidden="true" width={size} height={size} viewBox="0 0 32 32" className="shrink-0">
+      <rect width="32" height="32" rx="6" fill="#1f1915" />
+      <circle cx="10" cy="10" r="5" fill="#2456e6" />
+      <path d="M16 16h12a12 12 0 0 1-12 12z" fill="#c5bcae" />
+      <rect x="18" y="5" width="3" height="9" fill="#f5f2eb" />
+      <rect x="23" y="5" width="3" height="9" fill="#f5f2eb" />
+    </svg>
+  );
+}
+
 const link = (active: boolean) =>
-  `flex min-h-11 items-center gap-2 rounded-lg border-l-[3px] px-2.5 py-1.5 text-sm hover:bg-surface2 focus-visible:outline-2 focus-visible:outline-accent lg:min-h-9 ${
-    active ? "border-accent bg-surface2 font-semibold" : "border-transparent"
+  `flex min-h-11 items-center gap-2 rounded-lg px-3 py-1.5 text-[15px] hover:bg-surface focus-visible:outline-2 focus-visible:outline-accent lg:min-h-10 ${
+    active ? "bg-surface font-bold shadow-[inset_3px_0_0_var(--accent)]" : ""
   }`;
-const group = "px-2.5 pb-1 pt-4 text-[11px] font-medium uppercase tracking-wider text-muted";
+const group = "px-3 pb-1 pt-5 text-[11px] font-bold uppercase tracking-[0.09em] text-muted";
 const MAX_MATCHES = 6;
 
 /**
@@ -54,7 +67,8 @@ export default function Sidebar({
 
   return (
     <nav aria-label={label} className="flex flex-col">
-      <a href={hashForTab(OVERVIEW)} onClick={onNavigate} className="mb-1 flex min-h-11 items-center rounded-lg px-2.5 text-[15px] font-bold tracking-tight focus-visible:outline-2 focus-visible:outline-accent lg:min-h-9">
+      <a href={hashForTab(OVERVIEW)} onClick={onNavigate} className="mb-3 flex min-h-11 items-center gap-2.5 rounded-lg px-1.5 font-display text-lg font-bold tracking-tight focus-visible:outline-2 focus-visible:outline-accent">
+        <LogoMark />
         Stock Analysis
       </a>
       <ul className="space-y-0.5">
@@ -75,16 +89,16 @@ export default function Sidebar({
           onChange={(e) => setFilter(e.target.value)}
           placeholder="Filter sectors"
           autoComplete="off"
-          className="min-h-11 w-full rounded-lg border border-line bg-surface px-2.5 py-1.5 text-sm placeholder:text-muted focus-visible:outline-2 focus-visible:outline-accent lg:min-h-0"
+          className="min-h-11 w-full rounded-lg border border-line-strong bg-surface px-3 py-1.5 text-sm placeholder:text-muted focus-visible:outline-2 focus-visible:outline-accent lg:min-h-0"
         />
       </div>
 
       {tokens.length ? (
         <>
           <ul className="space-y-0.5">{matches.slice(0, MAX_MATCHES).map((s) => item(s.name, s.n))}</ul>
-          {matches.length === 0 && <p className="px-2.5 py-1 text-xs text-muted">No sector matches.</p>}
+          {matches.length === 0 && <p className="px-3 py-1 text-xs text-muted">No sector matches.</p>}
           {matches.length > MAX_MATCHES && (
-            <p className="px-2.5 py-1 text-xs text-muted">
+            <p className="px-3 py-1 text-xs text-muted">
               {MAX_MATCHES} of {matches.length} shown. Narrow the words, or{" "}
               <a href={hashForTab(SECTORS)} onClick={onNavigate} className="font-medium text-accent hover:underline">
                 see all sectors
@@ -96,7 +110,7 @@ export default function Sidebar({
       ) : (
         <>
           <ul className="space-y-0.5">{pinned.map((s) => item(s.name, s.n))}</ul>
-          {pinned.length === 0 && <p className="px-2.5 py-1 text-xs text-muted">Pin a sector on the Sectors page to keep it here.</p>}
+          {pinned.length === 0 && <p className="px-3 py-1 text-xs text-muted">Pin a sector on the Sectors page to keep it here.</p>}
 
           {recent.length > 0 && (
             <>
@@ -110,7 +124,7 @@ export default function Sidebar({
       <a
         href={hashForTab(SECTORS)}
         onClick={onNavigate}
-        className="mt-2 flex min-h-11 items-center rounded-lg px-2.5 py-1.5 text-[13px] font-semibold underline underline-offset-2 hover:bg-surface2 focus-visible:outline-2 focus-visible:outline-accent lg:min-h-9"
+        className="mt-2 flex min-h-11 items-center rounded-lg px-3 py-1.5 text-[13px] font-bold text-accent underline underline-offset-2 hover:bg-surface focus-visible:outline-2 focus-visible:outline-accent lg:min-h-9"
       >
         All sectors ({all.length}) →
       </a>

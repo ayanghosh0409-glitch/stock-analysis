@@ -20,9 +20,9 @@ import { WATCH_MAX, type WatchEntry } from "@/lib/watchlist";
 export type WatchInfo = Record<string, { name: string; sector: string; verdict: Verdict }>;
 
 const MARK: Record<Verdict, { label: string; color: string }> = {
-  "CONSIDER – Strong": { label: "Strong", color: "var(--good)" },
-  "CONSIDER – Moderate": { label: "Moderate", color: "var(--warn)" },
-  SKIP: { label: "Skip", color: "var(--bad)" },
+  "CONSIDER – Strong": { label: "Strong", color: "var(--v-strong)" },
+  "CONSIDER – Moderate": { label: "Moderate", color: "var(--v-moderate)" },
+  SKIP: { label: "Skip", color: "var(--muted)" },
   "n/a": { label: "Not rated", color: "var(--muted)" },
 };
 
@@ -153,7 +153,7 @@ export default function NotificationCenter({
   };
 
   const chip = (on: boolean) =>
-    `inline-flex min-h-11 items-center rounded-full border px-3 text-xs lg:min-h-8 ${on ? "border-primary bg-primary text-on-primary font-semibold" : "border-line bg-surface hover:bg-surface2"}`;
+    `inline-flex min-h-11 items-center rounded-full border px-3 text-xs lg:min-h-8 ${on ? "border-ink bg-ink font-semibold text-on-ink" : "border-line-strong bg-surface hover:bg-surface2"}`;
 
   return (
     <div ref={wrap} className="relative">
@@ -165,7 +165,7 @@ export default function NotificationCenter({
         aria-expanded={open}
         aria-controls={open ? panelId : undefined}
         onClick={() => (open ? close(false) : setOpen(true))}
-        className="relative flex size-11 items-center justify-center rounded-full border border-line bg-surface shadow-sm hover:bg-surface2 focus-visible:outline-2 focus-visible:outline-accent lg:size-10"
+        className="relative flex size-11 items-center justify-center rounded-full border border-line-strong bg-surface hover:bg-surface2 focus-visible:outline-2 focus-visible:outline-accent lg:size-10"
       >
         <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20">
           <path

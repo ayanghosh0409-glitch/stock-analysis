@@ -11,7 +11,7 @@ type Option =
   | { kind: "stock"; stock: SiteStock }
   | { kind: "lookup"; query: string };
 
-const tag = "rounded-full border border-line px-1.5 py-px text-[10px] font-medium uppercase tracking-wider text-muted";
+const tag = "rounded-full border border-line-strong px-1.5 py-px text-[10px] font-medium uppercase tracking-wider text-muted";
 const heading = "px-4 pb-1 pt-3 text-[11px] font-medium uppercase tracking-wider text-muted";
 
 /**
@@ -188,7 +188,7 @@ export default function GlobalSearch({
         if (!wrap.current?.contains(e.relatedTarget as Node | null)) close();
       }}
     >
-      <div role="search" className="flex items-center gap-2.5 rounded-full border border-line bg-surface px-4 shadow-sm focus-within:outline-2 focus-within:outline-accent">
+      <div role="search" className="flex items-center gap-2.5 rounded-full border border-line-strong bg-surface px-4 focus-within:outline-2 focus-within:outline-accent">
         <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" className="shrink-0 text-muted">
           <circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" strokeWidth="1.8" fill="none" />
           <path d="M13 13l4 4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />

@@ -26,7 +26,7 @@ async function getJson<T>(url: string, signal: AbortSignal): Promise<T> {
   return body as T;
 }
 
-const btn = "rounded-full border border-line bg-surface px-3 py-1 text-xs hover:bg-surface2";
+const btn = "rounded-full border border-line-strong bg-surface px-3 py-1 text-xs hover:bg-surface2";
 
 /**
  * Shown when a search matches nothing on the list. It offers to look the company up on Yahoo Finance, lets the person
@@ -140,7 +140,7 @@ export default function LookupPanel({
   }
 
   return (
-    <section aria-label="Look up a company" className="rounded-xl border border-line bg-surface p-5 shadow-sm">
+    <section aria-label="Look up a company" className="rounded-xl border border-line bg-surface p-5">
       <h3 className="text-base font-semibold tracking-tight">“{query}” is not on the list</h3>
       <p className="mt-1 text-sm text-muted">
         The list holds {total} hand-picked stocks. You can look a company up on Yahoo Finance (NSE and BSE) and see what the screen makes of it. Nothing is added to the list unless you add it to your own dashboard.

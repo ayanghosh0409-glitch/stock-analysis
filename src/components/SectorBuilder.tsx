@@ -50,7 +50,7 @@ async function fetchOne(ticker: string, signal: AbortSignal): Promise<Fetched> {
   }
 }
 
-const chip = "rounded-full border border-line bg-surface px-3 py-1 text-xs hover:bg-surface2";
+const chip = "rounded-full border border-line-strong bg-surface px-3 py-1 text-xs hover:bg-surface2";
 
 /**
  * "Build a sector from Yahoo Finance": the person names a sector or industry, the site checks it against the stored
@@ -146,7 +146,7 @@ export default function SectorBuilder({
   // (The server refuses a guest's build as well. This only spares them typing something that cannot be kept.)
   if (auth.status === "ready" && !auth.user) {
     return (
-      <section aria-label="Build a sector" className="mb-5 rounded-xl border border-line bg-surface p-4 shadow-sm">
+      <section aria-label="Build a sector" className="mb-5 rounded-xl border border-line bg-surface p-4">
         <h2 className="text-base font-semibold tracking-tight">Build a sector from Yahoo Finance</h2>
         <p className="mt-1 max-w-3xl text-sm text-muted">
           {auth.configured
@@ -170,7 +170,7 @@ export default function SectorBuilder({
   }
 
   return (
-    <section aria-label="Build a sector" className="mb-5 rounded-xl border border-line bg-surface p-4 shadow-sm">
+    <section aria-label="Build a sector" className="mb-5 rounded-xl border border-line bg-surface p-4">
       <h2 className="text-base font-semibold tracking-tight">Build a sector from Yahoo Finance</h2>
       <p className="mt-1 max-w-3xl text-sm text-muted">
         Type a sector or industry, for example banks, pharma or real estate. The ten largest NSE companies in it are fetched and
@@ -193,7 +193,7 @@ export default function SectorBuilder({
           maxLength={40}
           placeholder="Sector or industry"
           autoComplete="off"
-          className="w-full max-w-xs rounded-full border border-line bg-surface px-4 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-primary sm:w-72"
+          className="w-full max-w-xs rounded-full border border-line-strong bg-surface px-4 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-primary sm:w-72"
         />
         <button type="submit" disabled={busy || auth.status === "loading"} className="rounded-full border border-primary bg-primary px-4 py-1.5 text-sm font-semibold text-on-primary disabled:opacity-60">
           {busy ? "Working…" : "Build sector"}

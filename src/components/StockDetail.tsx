@@ -53,14 +53,14 @@ export default function StockDetail({
         </div>
         <div className="flex shrink-0 items-center gap-2">
           <WatchButton name={s.name} watching={watching} full={watchFull} onToggle={onToggleWatch} label />
-          <button type="button" onClick={onClose} className="rounded-full border border-line px-3 py-1 text-xs hover:bg-surface2">Close (Esc)</button>
+          <button type="button" onClick={onClose} className="rounded-full border border-line-strong px-3 py-1 text-xs hover:bg-surface2">Close (Esc)</button>
         </div>
       </div>
 
       <div className="mt-4 space-y-3">
         <div className="flex flex-wrap items-center gap-2">
-          <VerdictBadge v={row.verdict} />
-          {row.borderline && <NearCutoffBadge points={Math.round(BORDERLINE_BAND * 100)} />}
+          <VerdictBadge v={row.verdict} borderline={row.borderline} />
+          {row.borderline && row.verdict !== "SKIP" && <NearCutoffBadge points={Math.round(BORDERLINE_BAND * 100)} />}
           <ConsistencyBadge c={row.consistency} />
         </div>
         <p className="text-sm">{explain(s, row.bench)}</p>

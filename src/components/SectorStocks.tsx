@@ -5,7 +5,6 @@ import type { Stock } from "@/lib/types";
 import {
   DEFAULT_SORT,
   GROUPS,
-  GROUP_LABEL,
   NO_FILTERS,
   PAGE_SIZE,
   SORT_LABELS,
@@ -29,7 +28,7 @@ import {
 import { paginate } from "@/lib/sectorsPage";
 import AddedRowMenu from "./AddedRowMenu";
 import AddedTag from "./AddedTag";
-import { ConsistencyBadge } from "./Badges";
+import { ConsistencyBadge, GroupPill } from "./Badges";
 import GroupMark from "./GroupMark";
 import Pager from "./Pager";
 import WatchButton from "./WatchButton";
@@ -37,11 +36,12 @@ import { fmtPct } from "./format";
 import type { Row } from "./StockTable";
 
 const COLS = 7;
-const control = "min-h-11 rounded-lg border border-line bg-surface px-3 text-sm text-ink focus-visible:outline-2 focus-visible:outline-accent lg:min-h-9";
+const control = "min-h-11 rounded-lg border border-line-strong bg-surface px-3 text-sm text-ink focus-visible:outline-2 focus-visible:outline-accent lg:min-h-9";
 const chip = (on: boolean) =>
-  `inline-flex min-h-11 items-center gap-1.5 rounded-full border px-3.5 text-sm focus-visible:outline-2 focus-visible:outline-accent lg:min-h-9 ${on ? "border-primary bg-primary font-semibold text-on-primary" : "border-line bg-surface hover:bg-surface2"}`;
-const th = "px-4 py-2.5 text-left text-xs font-medium text-muted";
-const STEP_COLOUR: Record<Step, string> = { up: "var(--good)", down: "var(--bad)", flat: "var(--muted)", none: "var(--muted)" };
+  `inline-flex min-h-11 items-center gap-1.5 rounded-full border px-4 text-[13px] font-bold focus-visible:outline-2 focus-visible:outline-accent lg:min-h-9 ${on ? "border-ink bg-ink text-on-ink" : "border-line-strong bg-surface hover:bg-surface2"}`;
+const th = "px-4 py-3 text-left text-[13px] font-bold text-ink";
+// Ink for every arrow: the direction is the arrow itself, and the words beside it say the rest.
+const STEP_COLOUR: Record<Step, string> = { up: "var(--text)", down: "var(--text)", flat: "var(--muted)", none: "var(--muted)" };
 
 /** Three arrows, one for each year's rise or fall, in the order the years happened. The words are given to screen readers. */
 function Arrows({ history }: { history: Stock["profitHistory"] }) {
@@ -94,7 +94,6 @@ export default function SectorStocks({
   const pg = paginate(grouped.length, pageAsked, PAGE_SIZE);
   const sections = sectionsForPage(grouped, pg.start, pg.end);
   const filtered = isFiltered(filters);
-  const addedCount = rows.filter((r) => r.added).length;
 
   const change = (f: Partial<Filters>) => {
     setFilters((p) => ({ ...p, ...f }));
@@ -107,16 +106,7 @@ export default function SectorStocks({
 
   return (
     <section aria-label={`${name} stocks`} className="mt-6">
-      <h2 className="mb-3 text-xl font-semibold tracking-tight">{name} stocks</h2>
-      {addedCount > 0 && (
-        <p className="mb-3 flex items-start gap-2 rounded-lg border border-line bg-surface2 px-3 py-2 text-sm">
-          <AddedTag className="shrink-0" />
-          <span>
-            Includes {addedCount} stock{addedCount === 1 ? "" : "s"} you added. {addedCount === 1 ? "It is" : "They are"} ranked below like any other stock but {addedCount === 1 ? "does" : "do"} not change the benchmark. Only you can see {addedCount === 1 ? "it" : "them"}.
-          </span>
-        </p>
-      )}
-
+      <h2 className="mb-3 text-[22px] tracking-tight">{name} stocks</h2>
       <div className="mb-3 flex flex-wrap items-center gap-x-2 gap-y-2.5">
         <div role="group" aria-label="Screen result" className="flex flex-wrap gap-2">
           {chips.map((c) => (
@@ -157,7 +147,7 @@ export default function SectorStocks({
         </div>
       </div>
 
-      <div className="overflow-hidden rounded-xl border border-line bg-surface shadow-sm">
+      <div className="overflow-hidden rounded-xl border border-line bg-surface">
         <div className="overflow-x-auto">
           <table className="w-full min-w-[900px] border-collapse text-sm">
             <caption className="sr-only">
@@ -193,20 +183,14 @@ export default function SectorStocks({
               return (
                 <tbody key={`${sec.key}-${sec.continued}`}>
                   <tr>
-                    <th scope="rowgroup" colSpan={COLS} className="border-y border-line bg-surface2 px-4 py-2 text-left text-[11px] font-medium uppercase tracking-wider text-muted">
-                      <span className="inline-flex items-center gap-2">
-                        <GroupMark group={sec.key} />
-                        <span>
-                          {g.label} · {sec.total}
-                          {sec.continued ? " (continued)" : ""} · {g.meaning}
-                        </span>
-                      </span>
+                    <th scope="rowgroup" colSpan={COLS} className="border-y border-line bg-surface2 px-4 py-2 text-left font-sans text-[11px] font-bold uppercase tracking-[0.09em] text-muted">
+                      {g.label} · {sec.total}
+                      {sec.continued ? " (continued)" : ""} · {g.meaning}
                     </th>
                   </tr>
                   {sec.rows.map((r) => {
                     const s = r.stock;
                     const text = against(r);
-                    const margin = r.margin ?? 0;
                     return (
                       <tr
                         key={s.symbol}
@@ -221,7 +205,7 @@ export default function SectorStocks({
                         <td className="px-4 py-2.5">
                           <div className="flex items-start justify-between gap-2">
                             <div>
-                              <button type="button" onClick={() => onPick(s.symbol)} className="min-h-11 text-left font-semibold text-accent hover:underline focus-visible:outline-2 focus-visible:outline-accent lg:min-h-0">
+                              <button type="button" onClick={() => onPick(s.symbol)} className="min-h-11 text-left font-bold hover:underline focus-visible:outline-2 focus-visible:outline-accent lg:min-h-0">
                                 {s.name}
                               </button>
                               <div className="text-[11px] text-muted">
@@ -234,7 +218,7 @@ export default function SectorStocks({
                           </div>
                         </td>
                         <td className="num px-4 py-2.5">{s.roe == null ? <span className="text-muted">–</span> : fmtPct(s.roe)}</td>
-                        <td className="num px-4 py-2.5" style={{ color: r.margin == null || text.startsWith("Below") ? "var(--muted)" : margin > 0 ? "var(--good)" : margin < 0 ? "var(--bad)" : "var(--muted)" }}>
+                        <td className="num px-4 py-2.5" style={{ color: r.margin == null || text.startsWith("Below") ? "var(--muted)" : "var(--text)" }}>
                           {text}
                         </td>
                         <td className="num px-4 py-2.5">{s.roceNa ? <span className="text-muted">Not used</span> : s.roce == null ? <span className="text-muted">–</span> : fmtPct(s.roce)}</td>
@@ -245,10 +229,7 @@ export default function SectorStocks({
                           </div>
                         </td>
                         <td className="px-4 py-2.5">
-                          <span className="inline-flex items-center gap-2">
-                            <GroupMark group={sec.key} />
-                            {GROUP_LABEL[sec.key]}
-                          </span>
+                          <GroupPill group={sec.key} />
                         </td>
                       </tr>
                     );
