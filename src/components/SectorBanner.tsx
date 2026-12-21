@@ -89,17 +89,25 @@ function Picture({ icon }: { icon: SectorIconKey }) {
   }
 }
 
+/** A sector's picture in its small tile: the banner shows it, and the sign-in page's sector chips do too. */
+export function SectorPicture({ name, built = false, size = 34, className = "" }: { name: string; built?: boolean; size?: number; className?: string }) {
+  const { icon } = sectorBlurb(name, built);
+  return (
+    <svg aria-hidden="true" width={size} height={size} viewBox="0 0 34 34" className={`box-content shrink-0 ${className}`} style={{ width: size, height: size }}>
+      <Picture icon={icon} />
+    </svg>
+  );
+}
+
 /**
  * The header band of a sector page (design board, US-22): a tinted band with a blue edge, the sector's picture, the breadcrumb, the
  * name and a one-line description. Whatever acts on the sector (pin it, look up a company) sits at the right.
  */
 export default function SectorBanner({ name, crumb, built, children }: { name: string; crumb: string; built: boolean; children?: React.ReactNode }) {
-  const { icon, line } = sectorBlurb(name, built);
+  const { line } = sectorBlurb(name, built);
   return (
     <header className="mb-4 flex flex-wrap items-center gap-x-4 gap-y-3 rounded-xl border border-line border-l-[6px] border-l-accent bg-banner px-4 py-4 sm:px-5">
-      <svg aria-hidden="true" width="34" height="34" viewBox="0 0 34 34" className="box-content shrink-0 rounded-[10px] bg-surface p-[5px]" style={{ width: 34, height: 34 }}>
-        <Picture icon={icon} />
-      </svg>
+      <SectorPicture name={name} built={built} className="rounded-[10px] bg-surface p-[5px]" />
       <div className="min-w-0 flex-1">
         <p className="text-[13px] text-muted">{crumb}</p>
         <h1 className="mt-0.5 text-[28px] sm:text-[34px]">{name}</h1>
