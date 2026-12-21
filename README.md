@@ -69,8 +69,10 @@ actions, DM Sans for text and Space Grotesk for headlines and big numbers. All c
 `src/app/globals.css`, in a light theme and a dark theme derived from the same palette, checked for WCAG AA contrast. Verdicts
 never rely on colour: Strong is a filled ink pill, Moderate an outlined pill, Near cut-off a dashed pill and Skip a pale pill, each
 with its own shape (`Badges.tsx`, `GroupMark.tsx`). Both fonts are self-hosted through `@fontsource-variable`, so the page makes no
-font requests to other sites. The redesign ships in three pull requests: the theme and shell on every page, then the Overview, then
-All stocks.
+font requests to other sites. The logo is a fixed-colour blue tile (`LogoMark` in `Sidebar.tsx`, also the tab icon in `src/app/icon.svg`).
+A sector page opens with a banner: a small picture, the breadcrumb, the name and a one-line description (`SectorBanner.tsx`,
+`lib/sectorBanner.ts`). The redesign ships in pull requests: the theme and shell on every page (merged), this logo and banner update,
+then the Overview, then All stocks.
 
 Screening aid only, not investment advice.
 

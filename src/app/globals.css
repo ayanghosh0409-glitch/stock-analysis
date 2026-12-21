@@ -29,6 +29,7 @@
   --info: #1d47c4;
   --info-bg: #e1e8fb;
   --grey-bg: #e9e4d9;
+  --banner: #e4ded2; /* the sector page's header band */
   /* The four verdict shapes: Strong is filled ink, Moderate outlined, Near cut-off dashed, Skip pale. */
   --v-strong: #1f1915;
   --v-on-strong: #f5f2eb;
@@ -42,6 +43,7 @@
     --bg: #1b1612;
     --surface: #26201b;
     --surface-2: #2f2822;
+    --banner: #2f2822;
     --line: #41372e;
     --line-strong: #5a4e42;
     --text: #f5f2eb;
@@ -70,6 +72,7 @@
   --color-bg: var(--bg);
   --color-surface: var(--surface);
   --color-surface2: var(--surface-2);
+  --color-banner: var(--banner);
   --color-line: var(--line);
   --color-line-strong: var(--line-strong);
   --color-ink: var(--text);

@@ -6,15 +6,45 @@ import { norm } from "@/lib/sectorMatch";
 
 export type SidebarItem = { name: string; n: number };
 
-/** The mark from the design board: ink tile, a blue dot, two paper bars and a quarter disc. Drawn here so it follows the page in both themes. */
+/**
+ * The logo from the design board: a blue tile with a magnifying glass over three bars and a dashed cut-off line, which is the
+ * screen in one picture. Its colours are fixed (it is a brand mark, so it looks the same in both themes). Each copy on a page
+ * needs its own clip-path ids, hence useId.
+ */
 export function LogoMark({ size = 32 }: { size?: number }) {
+  const id = useId().replace(/:/g, "");
   return (
-    <svg aria-hidden="true" width={size} height={size} viewBox="0 0 32 32" className="shrink-0">
-      <rect width="32" height="32" rx="6" fill="#1f1915" />
-      <circle cx="10" cy="10" r="5" fill="#2456e6" />
-      <path d="M16 16h12a12 12 0 0 1-12 12z" fill="#c5bcae" />
-      <rect x="18" y="5" width="3" height="9" fill="#f5f2eb" />
-      <rect x="23" y="5" width="3" height="9" fill="#f5f2eb" />
+    <svg aria-hidden="true" width={size} height={size} viewBox="0 0 64 64" className="shrink-0">
+      <defs>
+        <clipPath id={`${id}t`}>
+          <rect width="64" height="64" rx="14" />
+        </clipPath>
+        <clipPath id={`${id}l`}>
+          <circle cx="28" cy="27" r="14" />
+        </clipPath>
+      </defs>
+      <g clipPath={`url(#${id}t)`}>
+        <rect width="64" height="64" fill="#2456e6" />
+        <circle cx="52" cy="10" r="26" fill="#3466f0" />
+        <circle cx="8" cy="60" r="22" fill="#1d49c4" />
+        <g opacity=".2">
+          <circle cx="31" cy="31" r="18" fill="#10246b" />
+          <path d="M43 43l14 14" stroke="#10246b" strokeWidth="8" strokeLinecap="round" />
+        </g>
+        <path d="M40 40l14 14" stroke="#1f1915" strokeWidth="8" strokeLinecap="round" />
+        <path d="M44 38.5l12 12" stroke="#6f6151" strokeWidth="2" strokeLinecap="round" opacity=".9" />
+        <circle cx="28" cy="27" r="14" fill="#f5f2eb" />
+        <g clipPath={`url(#${id}l)`}>
+          <rect x="19" y="31" width="5.5" height="7" rx="1.5" fill="#c5bcae" />
+          <rect x="26" y="28" width="5.5" height="10" rx="1.5" fill="#c5bcae" />
+          <rect x="33" y="18" width="5.5" height="20" rx="1.5" fill="#2456e6" />
+          <path d="M12 24.5h32" stroke="#1f1915" strokeWidth="1.3" strokeDasharray="3 2.4" strokeLinecap="round" />
+        </g>
+        <circle cx="28" cy="27" r="14" fill="none" stroke="#1f1915" strokeWidth="3.4" />
+        <path d="M19.5 20a10.5 10.5 0 0 1 6-5" fill="none" stroke="#fff" strokeWidth="1.8" strokeLinecap="round" opacity=".85" />
+        <circle cx="47" cy="14" r="2" fill="#f5f2eb" />
+        <path d="M53 22v5M50.5 24.5h5" stroke="#f5f2eb" strokeWidth="1.4" strokeLinecap="round" opacity=".8" />
+      </g>
     </svg>
   );
 }
