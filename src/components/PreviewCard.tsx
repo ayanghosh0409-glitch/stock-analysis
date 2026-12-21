@@ -53,7 +53,7 @@ export default function PreviewCard({
   const eyebrowText = held ? "Already on the list" : addedHere ? "Added · only you can see it" : "Preview · from Yahoo Finance · not saved";
 
   return (
-    <section aria-label={`${preview.name} preview`} className="rounded-xl border border-line bg-surface p-5 shadow-sm">
+    <section aria-label={`${preview.name} preview`} className="rounded-xl border border-line bg-surface p-5">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <span className={eyebrow}>{eyebrowText}</span>
@@ -64,7 +64,7 @@ export default function PreviewCard({
           </p>
         </div>
         {onBack && (
-          <button type="button" onClick={onBack} className="rounded-full border border-line bg-surface px-3 py-1 text-xs hover:bg-surface2">
+          <button type="button" onClick={onBack} className="rounded-full border border-line-strong bg-surface px-3 py-1 text-xs hover:bg-surface2">
             Back to results
           </button>
         )}
@@ -76,7 +76,7 @@ export default function PreviewCard({
           <select
             value={sector}
             onChange={(e) => setSector(e.target.value)}
-            className="rounded-lg border border-line bg-surface px-2 py-1"
+            className="rounded-lg border border-line-strong bg-surface px-2 py-1"
           >
             <option value="">Pick a sector…</option>
             {sectors.map((s) => (
@@ -98,8 +98,8 @@ export default function PreviewCard({
         {bench && v ? (
           <div className="mt-3 space-y-2" aria-live="polite">
             <div className="flex flex-wrap items-center gap-2">
-              <VerdictBadge v={v} />
-              {isBorderline(preview.stock, bench) && <NearCutoffBadge points={Math.round(BORDERLINE_BAND * 100)} />}
+              <VerdictBadge v={v} borderline={isBorderline(preview.stock, bench)} />
+              {v !== "SKIP" && isBorderline(preview.stock, bench) && <NearCutoffBadge points={Math.round(BORDERLINE_BAND * 100)} />}
               <ConsistencyBadge c={trend.consistency} />
             </div>
             <p className="text-sm">{explain(preview.stock, bench)}</p>
@@ -131,7 +131,7 @@ export default function PreviewCard({
           Data from Yahoo Finance · {have} of {total} needed figures
           {entered.length > 0 && ` · ${entered.length} more entered by visitors`}
         </h4>
-        <ul className="mt-2 divide-y divide-line rounded-lg border border-line text-sm">
+        <ul className="mt-2 divide-y divide-line rounded-lg border border-line-strong text-sm">
           {preview.checks.map((c) => (
             <li key={c.key} className="flex items-start gap-3 px-3 py-2">
               <span aria-hidden className="mt-0.5 font-semibold" style={{ color: c.ok ? "var(--good)" : "var(--bad)" }}>
@@ -166,7 +166,7 @@ export default function PreviewCard({
 
 function Fig({ label, value, note }: { label: string; value: string; note?: string }) {
   return (
-    <div className="rounded-lg border border-line px-3 py-2">
+    <div className="rounded-lg border border-line-strong px-3 py-2">
       <dt className={eyebrow}>{label}</dt>
       <dd className="mt-0.5 text-base font-semibold tabular-nums">{value}</dd>
       {note && <p className="text-xs text-muted">{note}</p>}
@@ -260,7 +260,7 @@ function EnterFigure({
           autoComplete="off"
           placeholder="e.g. 18.5"
           aria-describedby={`${id}-help`}
-          className="w-24 rounded-lg border border-line bg-surface px-2 py-1 text-sm tabular-nums"
+          className="w-24 rounded-lg border border-line-strong bg-surface px-2 py-1 text-sm tabular-nums"
         />
         <button type="submit" disabled={busy} className="rounded-full border border-primary bg-primary px-3 py-1 text-xs font-semibold text-on-primary disabled:opacity-60">
           {busy ? "Saving…" : "Save for everyone"}

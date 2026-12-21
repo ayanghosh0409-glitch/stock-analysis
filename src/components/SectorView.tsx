@@ -1,18 +1,18 @@
 import { ROE_FLOOR, type Benchmarks, type PeerHealth } from "@/lib/screen";
-import { PeerBadge } from "./Badges";
-import { eyebrow } from "./SectorCards";
+import { GRADE } from "@/lib/sectorsPage";
+import AddedTag from "./AddedTag";
 import { fmtPct } from "./format";
 
 export type OverrideInput = { roe: string; roce: string; floor?: string };
 
-const card = "rounded-xl border border-line bg-surface p-5 shadow-sm";
+const card = "rounded-xl border border-line bg-surface p-5";
 
 function Card({ label, sub, children }: { label: string; sub: string; children: React.ReactNode }) {
   return (
-    <div className="rounded-xl border border-line bg-surface p-4 shadow-sm sm:p-5">
-      <h3 className={eyebrow}>{label}</h3>
-      <div className="num mt-2 flex min-h-9 items-center text-2xl sm:text-3xl font-semibold tracking-tight">{children}</div>
-      <p className="mt-1 text-xs text-muted">{sub}</p>
+    <div className="rounded-xl border border-line bg-surface px-4 py-4 sm:px-[18px]">
+      <h3 className="font-sans text-[13px] font-normal tracking-normal text-muted">{label}</h3>
+      <div className="num mt-1 font-display text-[28px] font-bold leading-tight tracking-tight sm:text-[32px]">{children}</div>
+      <p className="mt-0.5 text-xs text-muted">{sub}</p>
     </div>
   );
 }
@@ -53,7 +53,15 @@ export default function SectorView({
 
   return (
     <div className="mb-2 space-y-4">
-      <section aria-label={`${name} at a glance`} className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+      {added > 0 && (
+        <p className="flex items-start gap-2 rounded-xl border border-ink bg-surface px-4 py-3 text-sm">
+          <AddedTag className="shrink-0" />
+          <span>
+            <b>Includes {added} stock{added === 1 ? "" : "s"} you added.</b> {added === 1 ? "It does" : "They do"} not change the benchmark. Only you can see {added === 1 ? "it" : "them"}.
+          </span>
+        </p>
+      )}
+      <section aria-label={`${name} at a glance`} className="grid grid-cols-2 gap-3 sm:gap-3.5 lg:grid-cols-4">
         <Card label="Stocks in this sector" sub={added > 0 ? `+ ${added} added by you` : "every stock listed here is screened"}>
           {count}
         </Card>
@@ -73,7 +81,7 @@ export default function SectorView({
           {fmtPct(bench.roce)}
         </Card>
         <Card label="Peer set confidence" sub={peerNote}>
-          <PeerBadge health={health} />
+          <span title={health.reasons.length ? health.reasons.join(". ") + "." : undefined}>{GRADE[health.level]}</span>
         </Card>
       </section>
 
@@ -116,7 +124,7 @@ export default function SectorView({
                     value={override[k] ?? ""}
                     placeholder={placeholder}
                     onChange={(e) => onOverride(k, e.target.value)}
-                    className="mt-1 min-h-11 w-full rounded-lg border border-line bg-surface px-2.5 py-1.5 text-sm text-ink lg:min-h-9"
+                    className="mt-1 min-h-11 w-full rounded-lg border border-line-strong bg-surface px-2.5 py-1.5 text-sm text-ink lg:min-h-9"
                   />
                 </label>
               ))}

@@ -64,9 +64,13 @@ result (Strong, Moderate, Skip in a ring) and profit consistency (a segmented ba
 **Sector pages** show headline numbers for the sector, the screen-result ring and consistency bar, the ROE vs ROCE chart, and a
 collapsible panel with the benchmark workings and your overrides. The stock table sits below with its filters.
 
-**Look and feel:** the colours and the Inter typeface follow a fintech reference design. All colours are CSS tokens at the
-top of `src/app/globals.css` (light and dark), checked for WCAG AA contrast; the font is self-hosted through
-`@fontsource-variable/inter`, so the page makes no font requests to other sites.
+**Look and feel:** the site follows the website design board (US-22): warm paper as the page, ink text, one blue for links and
+actions, DM Sans for text and Space Grotesk for headlines and big numbers. All colours are CSS tokens at the top of
+`src/app/globals.css`, in a light theme and a dark theme derived from the same palette, checked for WCAG AA contrast. Verdicts
+never rely on colour: Strong is a filled ink pill, Moderate an outlined pill, Near cut-off a dashed pill and Skip a pale pill, each
+with its own shape (`Badges.tsx`, `GroupMark.tsx`). Both fonts are self-hosted through `@fontsource-variable`, so the page makes no
+font requests to other sites. The redesign ships in three pull requests: the theme and shell on every page, then the Overview, then
+All stocks.
 
 Screening aid only, not investment advice.
 

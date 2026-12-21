@@ -19,7 +19,7 @@ export default function BuiltBanner({ sector, share, onRemove }: { sector: Secto
     </>
   );
   return (
-    <section aria-label="About this sector" className="mb-4 rounded-xl border border-line bg-surface2 p-4 text-sm shadow-sm">
+    <section aria-label="About this sector" className="mb-4 rounded-xl border border-line bg-surface2 p-4 text-sm">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="max-w-3xl space-y-1.5">
           {b.shared ? (
@@ -51,7 +51,7 @@ export default function BuiltBanner({ sector, share, onRemove }: { sector: Secto
           )}
         </div>
         {!b.shared && (
-          <button type="button" onClick={onRemove} className="rounded-full border border-line bg-surface px-3 py-1 text-xs hover:bg-surface2">
+          <button type="button" onClick={onRemove} className="rounded-full border border-line-strong bg-surface px-3 py-1 text-xs hover:bg-surface2">
             Remove this sector
           </button>
         )}

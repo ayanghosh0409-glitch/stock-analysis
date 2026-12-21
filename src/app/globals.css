@@ -1,52 +1,68 @@
 @import "tailwindcss";
 
 /*
- * Theme taken from the fintech reference design (US-2): white canvas, near-black ink, a deep
- * navy for primary buttons, an indigo accent, lavender tints for surfaces and green / red for up / down.
- * Every colour in the app comes from these tokens, so a re-theme only ever touches this file.
+ * Theme from the website design board (US-22): warm paper as the page, ink for text, one blue for links and actions, and two
+ * quiet browns for borders and secondary text. Palette: Ink #1F1915, Primary #2456E6, Secondary #C5BCAE, Accent #6F6151, Paper #F5F2EB.
+ * Every colour in the app comes from these tokens, so a re-theme only ever touches this file. The dark theme is derived from the
+ * same palette (ink as the page, paper as the text, the blue lightened) and follows the device setting.
  * Pairs that carry text were checked for WCAG AA (4.5:1) in both modes; see the PR for the numbers.
+ *
+ * Verdicts never rely on colour: each one has its own shape (see Badges and GroupMark), and the colour only backs the shape up.
  */
 :root {
-  --bg: #ffffff;
-  --surface: #ffffff;
-  --surface-2: #f2f4ff; /* lavender tint: table headers, hover, active rows */
-  --line: #e2e5f1;
-  --text: #0a0b14;
-  --muted: #5a5f73;
-  --accent: #4850e0; /* indigo: links, focus, chart highlight */
-  --primary: #212636; /* navy: selected chips and other primary buttons */
+  --bg: #f5f2eb; /* paper: the page */
+  --surface: #fbfaf6; /* cards, inputs, the open row */
+  --surface-2: #ede8de; /* sidebar, table headers, hover */
+  --line: #d9d2c5; /* hairlines between rows and around cards */
+  --line-strong: #c5bcae; /* borders of controls: inputs, chips, pills */
+  --text: #1f1915; /* ink */
+  --muted: #6f6151; /* quiet text */
+  --accent: #2456e6; /* links, focus, highlights */
+  --primary: #2456e6; /* actions: Build, Preview, Add, Continue */
   --on-primary: #ffffff;
-  --good: #0b7a52;
-  --good-bg: #e2f6ed;
-  --warn: #8a5a00;
-  --warn-bg: #fdf0cf;
-  --bad: #c0282d;
-  --bad-bg: #fdeaea;
-  --info: #3a41c8;
-  --info-bg: #e8ebff;
-  --grey-bg: #eceef6;
+  --good: #2f6b3d;
+  --good-bg: #e3eedf;
+  --warn: #7a5200;
+  --warn-bg: #f3e7c8;
+  --bad: #b3261e;
+  --bad-bg: #f6dedb;
+  --info: #1d47c4;
+  --info-bg: #e1e8fb;
+  --grey-bg: #e9e4d9;
+  /* The four verdict shapes: Strong is filled ink, Moderate outlined, Near cut-off dashed, Skip pale. */
+  --v-strong: #1f1915;
+  --v-on-strong: #f5f2eb;
+  --v-moderate: #2456e6;
+  --v-near: #6f6151;
+  --v-skip: #e4ded2;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0b0d17;
-    --surface: #121521;
-    --surface-2: #1a1e2e;
-    --line: #272c40;
-    --text: #eef0f8;
-    --muted: #9aa1b8;
-    --accent: #8d94ff;
-    --primary: #eef0f8;
-    --on-primary: #0b0d17;
-    --good: #5fe0a6;
-    --good-bg: #123a2b;
-    --warn: #f1c25e;
-    --warn-bg: #3d3014;
-    --bad: #ff8d90;
-    --bad-bg: #42212a;
-    --info: #a3a9ff;
-    --info-bg: #222657;
-    --grey-bg: #272c3d;
+    --bg: #1b1612;
+    --surface: #26201b;
+    --surface-2: #2f2822;
+    --line: #41372e;
+    --line-strong: #5a4e42;
+    --text: #f5f2eb;
+    --muted: #b8ac9b;
+    --accent: #8fa8ff;
+    --primary: #8fa8ff;
+    --on-primary: #10131f;
+    --good: #7fd39a;
+    --good-bg: #1e3326;
+    --warn: #e8be6a;
+    --warn-bg: #3a2f14;
+    --bad: #ff9a93;
+    --bad-bg: #432220;
+    --info: #8fa8ff;
+    --info-bg: #1e2850;
+    --grey-bg: #342c25;
+    --v-strong: #f5f2eb;
+    --v-on-strong: #1b1612;
+    --v-moderate: #8fa8ff;
+    --v-near: #b8ac9b;
+    --v-skip: #3a3129;
   }
 }
 
@@ -55,12 +71,15 @@
   --color-surface: var(--surface);
   --color-surface2: var(--surface-2);
   --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
   --color-ink: var(--text);
+  --color-on-ink: var(--bg);
   --color-muted: var(--muted);
   --color-accent: var(--accent);
   --color-primary: var(--primary);
   --color-on-primary: var(--on-primary);
-  --font-sans: "Inter Variable", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-sans: "DM Sans Variable", "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-display: "Space Grotesk Variable", "Space Grotesk", "DM Sans Variable", system-ui, sans-serif;
 }
 
 html {
@@ -76,12 +95,15 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* The reference sets headlines tight and heavy. */
+/* Headlines and big numbers are set in Space Grotesk, tight and heavy. */
 h1,
-h2 {
+h2,
+h3 {
+  font-family: var(--font-display);
   letter-spacing: -0.02em;
 }
-h1 {
+h1,
+h2 {
   font-weight: 700;
 }
 

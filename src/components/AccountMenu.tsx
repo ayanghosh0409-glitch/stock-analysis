@@ -42,7 +42,7 @@ export default function AccountMenu() {
           e.preventDefault();
           window.location.assign(auth.signInPage());
         }}
-        className="inline-flex min-h-11 items-center rounded-full border border-line bg-surface px-4 text-sm font-semibold hover:bg-surface2 focus-visible:outline-2 focus-visible:outline-accent lg:min-h-9"
+        className="inline-flex min-h-11 items-center rounded-full border border-line-strong bg-surface px-4 text-sm font-semibold hover:bg-surface2 focus-visible:outline-2 focus-visible:outline-accent lg:min-h-9"
       >
         Sign in
       </a>
@@ -60,7 +60,7 @@ export default function AccountMenu() {
         aria-haspopup="true"
         aria-label={`Account: ${shown}`}
         onClick={() => setOpen((o) => !o)}
-        className="inline-flex min-h-11 items-center gap-2 rounded-full border border-line bg-surface pl-1.5 pr-3 text-sm hover:bg-surface2 focus-visible:outline-2 focus-visible:outline-accent lg:min-h-9"
+        className="inline-flex min-h-11 items-center gap-2 rounded-full border border-line-strong bg-surface pl-1.5 pr-3 text-sm hover:bg-surface2 focus-visible:outline-2 focus-visible:outline-accent lg:min-h-9"
       >
         <span aria-hidden="true" className="flex size-8 items-center justify-center rounded-full bg-primary text-xs font-semibold uppercase text-on-primary lg:size-6">
           {shown.charAt(0)}

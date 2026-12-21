@@ -17,7 +17,7 @@ export function OverviewStats({ total, sectors, near }: { total: Tally; sectors:
     { value: near, label: "Near the cut-off", sub: "within 2 points, could flip" },
   ];
   return (
-    <section aria-label="All sectors at a glance" className="mb-5 grid grid-cols-2 divide-line rounded-xl border border-line bg-surface shadow-sm lg:grid-cols-4 lg:divide-x">
+    <section aria-label="All sectors at a glance" className="mb-5 grid grid-cols-2 divide-line rounded-xl border border-line bg-surface lg:grid-cols-4 lg:divide-x">
       {tiles.map((t) => (
         <div key={t.label} className="px-5 py-4 text-center">
           <div className="num text-3xl font-semibold tracking-tight">{t.value}</div>
@@ -33,9 +33,9 @@ const Dot = ({ colour }: { colour: string }) => <span aria-hidden className="inl
 
 export function Donut({ t }: { t: Tally }) {
   const parts = [
-    { label: "Strong", count: t.strong, colour: "var(--good)" },
-    { label: "Moderate", count: t.moderate, colour: "var(--warn)" },
-    { label: "Skip", count: t.skip, colour: "var(--bad)" },
+    { label: "Strong", count: t.strong, colour: "var(--v-strong)" },
+    { label: "Moderate", count: t.moderate, colour: "var(--v-moderate)" },
+    { label: "Skip", count: t.skip, colour: "var(--line-strong)" },
     ...(t.na > 0 ? [{ label: "Not rated", count: t.na, colour: "var(--muted)" }] : []),
   ];
   const arcs = donutArcs(parts.map((p) => p.count));
@@ -182,11 +182,11 @@ export default function SectorCards({ sectors, onOpen }: { sectors: SectorSummar
     <section aria-label="Sector cards" className="mb-5">
       <div className="mb-2 flex items-center justify-between gap-3">
         <h2 className={eyebrow}>{sectors.length} sectors</h2>
-        <button type="button" onClick={() => setOpen(allOpen ? new Set() : new Set(sectors.map((s) => s.name)))} className="rounded-full border border-line bg-surface px-3 py-1 text-xs hover:bg-surface2">
+        <button type="button" onClick={() => setOpen(allOpen ? new Set() : new Set(sectors.map((s) => s.name)))} className="rounded-full border border-line-strong bg-surface px-3 py-1 text-xs hover:bg-surface2">
           {allOpen ? "Collapse all" : "Expand all"}
         </button>
       </div>
-      <ul className="divide-y divide-line rounded-xl border border-line bg-surface shadow-sm">
+      <ul className="divide-y divide-line rounded-xl border border-line bg-surface">
         {sectors.map((s, i) => {
           const isOpen = open.has(s.name);
           const id = `sector-row-${i}`;

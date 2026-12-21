@@ -64,7 +64,7 @@ export default function AddedRowMenu({ name, onRemove, onOpen }: { name: string;
         aria-haspopup="menu"
         aria-expanded={open}
         onClick={() => (open ? close() : show())}
-        className="inline-flex size-11 shrink-0 items-center justify-center rounded-lg border border-line bg-surface text-base hover:bg-surface2 focus-visible:outline-2 focus-visible:outline-accent lg:size-9"
+        className="inline-flex size-11 shrink-0 items-center justify-center rounded-lg border border-line-strong bg-surface text-base hover:bg-surface2 focus-visible:outline-2 focus-visible:outline-accent lg:size-9"
       >
         <span aria-hidden="true">⋯</span>
       </button>

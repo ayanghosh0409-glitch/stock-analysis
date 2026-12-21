@@ -81,7 +81,7 @@ function RoeCell({ value, cutoff }: { value: number | null; cutoff: number | nul
   );
 }
 
-function MarginCell({ margin, borderline }: { margin: number | null; borderline: boolean }) {
+function MarginCell({ margin, close }: { margin: number | null; close: boolean }) {
   if (margin == null) return <span className="text-muted">–</span>;
   const pts = margin * 100;
   const rounded = Math.round(pts * 10) / 10; // avoid showing "-0.0"
@@ -91,7 +91,7 @@ function MarginCell({ margin, borderline }: { margin: number | null; borderline:
         {rounded > 0 ? "+" : ""}
         {rounded.toFixed(1)} pts
       </span>
-      {borderline && <NearCutoffBadge points={Math.round(BORDERLINE_BAND * 100)} />}
+      {close && <NearCutoffBadge points={Math.round(BORDERLINE_BAND * 100)} />}
     </div>
   );
 }
@@ -121,7 +121,7 @@ export default function StockTable({
   );
 
   return (
-    <div className="overflow-x-auto rounded-xl border border-line bg-surface shadow-sm">
+    <div className="overflow-x-auto rounded-xl border border-line bg-surface">
       <table className="w-full min-w-[1260px] border-collapse text-sm">
         <thead className="bg-surface2 text-[11px] font-semibold uppercase tracking-wider text-muted">
           <tr>
@@ -167,10 +167,10 @@ export default function StockTable({
                 <td className="num px-3 py-2 text-right">{fmtCr(s.revenue)}</td>
                 <td className="num px-3 py-2 text-right">{fmtCr(s.profit)}</td>
                 <td className="px-3 py-2 text-right"><RoeCell value={s.roe} cutoff={r.bench.threshold} /></td>
-                <td className="px-3 py-2 text-right"><MarginCell margin={r.margin} borderline={r.borderline} /></td>
+                <td className="px-3 py-2 text-right"><MarginCell margin={r.margin} close={r.borderline && r.verdict !== "SKIP"} /></td>
                 <td className="px-3 py-2 text-right"><Delta value={s.roce} bench={r.bench.roce} /></td>
                 <td className="num px-3 py-2 text-right">{fmtX(s.pe)}</td>
-                <td className="px-3 py-2"><VerdictBadge v={r.verdict} /></td>
+                <td className="px-3 py-2"><VerdictBadge v={r.verdict} borderline={r.borderline} /></td>
                 <td className="px-3 py-2"><ConsistencyBadge c={r.consistency} /></td>
                 <td className="px-3 py-2">
                   <div className="flex items-center justify-end gap-2">

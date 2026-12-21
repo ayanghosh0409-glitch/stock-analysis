@@ -35,7 +35,7 @@ import BuiltBanner from "./BuiltBanner";
 import { firstPerSymbol, tally } from "@/lib/overview";
 import { isFresh } from "@/lib/sharedSectors";
 import { fmtPct } from "./format";
-import Sidebar from "./Sidebar";
+import Sidebar, { LogoMark } from "./Sidebar";
 import GlobalSearch from "./GlobalSearch";
 import NotificationCenter, { type WatchInfo } from "./NotificationCenter";
 import { useWatchNotify } from "./useWatchNotify";
@@ -409,7 +409,7 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
   };
 
   const chip = (active: boolean) =>
-    `rounded-full border px-3 py-1 text-xs ${active ? "border-primary bg-primary text-on-primary font-semibold" : "border-line bg-surface hover:bg-surface2"}`;
+    `rounded-full border px-3 py-1 text-xs ${active ? "border-ink bg-ink font-semibold text-on-ink" : "border-line-strong bg-surface hover:bg-surface2"}`;
 
   // What the sidebar and the search box list: every sector, and every stock once (a company in two sectors belongs to the first).
   const siteSectors: SiteSector[] = sectors.map((sec) => ({ name: sec.name, n: sec.stocks.length, built: !!sec.built }));
@@ -465,7 +465,7 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
   // The controls and the table of stocks, shared by the All stocks page and every sector page.
   const stockList = (
     <>
-      <section aria-label="Controls" className="mb-3 flex flex-wrap items-center gap-x-5 gap-y-3 rounded-xl border border-line bg-surface shadow-sm p-3">
+      <section aria-label="Controls" className="mb-3 flex flex-wrap items-center gap-x-5 gap-y-3 rounded-xl border border-line bg-surface p-3">
         <RecentSearch value={query} onChange={setQuery} />
         <div className="flex items-center gap-1.5 text-sm" role="group" aria-label="Verdict filter">
           <span className="text-muted">Verdict</span>
@@ -527,12 +527,12 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
 
   return (
     <div className="lg:flex">
-      <aside className="hidden border-r border-line bg-surface lg:sticky lg:top-0 lg:block lg:h-screen lg:w-64 lg:shrink-0 lg:overflow-y-auto lg:px-3 lg:py-5">{sidebar("Sectors")}</aside>
+      <aside className="hidden border-r border-line bg-surface2 lg:sticky lg:top-0 lg:block lg:h-screen lg:w-64 lg:shrink-0 lg:overflow-y-auto lg:px-3 lg:py-5">{sidebar("Sectors")}</aside>
 
       {menuOpen && (
         <div className="fixed inset-0 z-40 lg:hidden">
           <button type="button" tabIndex={-1} aria-label="Close menu" onClick={() => setMenuOpen(false)} className="absolute inset-0 bg-black/40" />
-          <div className="relative h-full w-72 max-w-[85vw] overflow-y-auto border-r border-line bg-surface px-3 py-4 shadow-xl">
+          <div className="relative h-full w-72 max-w-[85vw] overflow-y-auto border-r border-line bg-surface2 px-3 py-4 shadow-xl">
             <button ref={closeButton} type="button" aria-label="Close menu" onClick={() => setMenuOpen(false)} className="absolute right-2 top-2 flex size-11 items-center justify-center rounded-lg text-xl hover:bg-surface2">
               ×
             </button>
@@ -545,13 +545,16 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
       )}
 
       <div className="min-w-0 flex-1">
-        <div className="flex items-center gap-3 border-b border-line px-4 py-2 lg:hidden">
-          <button ref={menuButton} type="button" aria-label="Open menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(true)} className="flex size-11 items-center justify-center rounded-lg border border-line bg-surface hover:bg-surface2">
+        <div className="flex items-center gap-3 px-4 py-3 lg:hidden">
+          <button ref={menuButton} type="button" aria-label="Open menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(true)} className="flex size-11 items-center justify-center rounded-lg border border-line-strong bg-surface hover:bg-surface2">
             <svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20">
               <path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" fill="none" />
             </svg>
           </button>
-          <span className="truncate text-base font-bold tracking-tight">{tab}</span>
+          <a href={hashForTab(OVERVIEW)} className="flex min-w-0 items-center gap-2 font-display text-base font-bold tracking-tight">
+            <LogoMark size={30} />
+            <span className="truncate">Stock Analysis</span>
+          </a>
           <div className="ml-auto flex items-center gap-1.5">
             {signedIn && bell}
             <AccountMenu />
@@ -587,7 +590,7 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
           {tab === OVERVIEW && (
             <>
               <header className="mb-5">
-                <span className="inline-block rounded-full border border-line bg-surface px-3 py-1 text-[11px] font-medium uppercase tracking-wider text-muted">
+                <span className="inline-block rounded-full border border-line-strong bg-surface px-3 py-1 text-[11px] font-medium uppercase tracking-wider text-muted">
                   Sector screener · data as of {data.asOf}
                 </span>
                 <h1 className="mt-3 text-3xl sm:text-4xl">
@@ -619,7 +622,7 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
 
           {tab === ALL_STOCKS && (
             <>
-              <h1 className="mb-1 text-2xl sm:text-3xl">All stocks</h1>
+              <h1 className="mb-1 text-[28px] sm:text-[34px]">All stocks</h1>
               <p className="mb-4 max-w-3xl text-sm text-muted">Every stock from every sector in one table. A company that sits in two sectors appears once.</p>
               {stockList}
             </>
@@ -627,9 +630,9 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
 
           {tab !== OVERVIEW && tab !== ALL_STOCKS && tab !== SECTORS && (
             <>
-              <p className="text-[11px] font-medium uppercase tracking-wider text-muted">{sector?.built ? "Built from Yahoo" : sector ? "Listed sector" : "Sector"}</p>
+              <p className="text-[13px] text-muted">{sector?.built ? "Built from Yahoo" : sector ? "Listed sectors" : "Sectors"} / {tab}</p>
               <div className="mb-3 mt-1 flex flex-wrap items-center gap-x-4 gap-y-2">
-                <h1 className="text-2xl sm:text-3xl">{tab}</h1>
+                <h1 className="text-[28px] sm:text-[34px]">{tab}</h1>
                 {sector && (
                   <button
                     type="button"
@@ -637,7 +640,7 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
                     disabled={pins.length >= MAX_PINS && !pins.includes(sector.name)}
                     title={pins.length >= MAX_PINS && !pins.includes(sector.name) ? `${MAX_PINS} sectors are pinned. Unpin one on the Sectors page first.` : undefined}
                     onClick={() => onTogglePin(sector.name)}
-                    className="flex min-h-11 items-center gap-2 rounded-full border border-line bg-surface px-3.5 text-sm hover:bg-surface2 focus-visible:outline-2 focus-visible:outline-accent disabled:cursor-not-allowed disabled:opacity-40 lg:min-h-9"
+                    className="flex min-h-11 items-center gap-2 rounded-full border border-line-strong bg-surface px-3.5 text-sm hover:bg-surface2 focus-visible:outline-2 focus-visible:outline-accent disabled:cursor-not-allowed disabled:opacity-40 lg:min-h-9"
                   >
                     <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill={pins.includes(sector.name) ? "currentColor" : "none"} stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" strokeLinecap="round">
                       <path d="M7 3h6l-1 6 3 3v1.5H5V12l3-3z" />
@@ -699,7 +702,7 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
                   )}
                 </>
               ) : (
-                <section aria-label="Sector not found" className="rounded-xl border border-line bg-surface p-5 text-sm shadow-sm">
+                <section aria-label="Sector not found" className="rounded-xl border border-line bg-surface p-5 text-sm">
                   {sharedLoaded ? (
                     <>
                       <p className="font-semibold">“{tab}” is not on this site.</p>

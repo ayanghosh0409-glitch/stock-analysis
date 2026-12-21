@@ -7,7 +7,7 @@
  */
 export default function LookupEntry() {
   return (
-    <section aria-label="Look up a company" className="mb-5 flex flex-wrap items-center gap-3 rounded-xl border border-line bg-surface p-4 shadow-sm">
+    <section aria-label="Look up a company" className="mb-5 flex flex-wrap items-center gap-3 rounded-xl border border-line bg-surface p-4">
       <div className="min-w-0 flex-1 basis-64">
         <h2 className="text-base font-semibold tracking-tight">Look up a company not on the list</h2>
         <p className="mt-1 max-w-3xl text-sm text-muted">

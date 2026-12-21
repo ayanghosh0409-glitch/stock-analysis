@@ -27,23 +27,23 @@ import { PeerBadge } from "./Badges";
 import { fmtPct } from "./format";
 
 /**
- * Each part of the bar is told apart by more than colour: Strong is solid green, Moderate is striped green, Near cut-off
- * is solid amber and Skip is pale grey, and the counts are written beside it.
+ * Each part of the bar is told apart by more than colour: Strong is solid ink, Moderate is solid blue, Near cut-off is
+ * hatched, Skip is pale and Not rated is dotted, and the counts are written beside it.
  */
-const STRIPES = "repeating-linear-gradient(45deg, var(--surface) 0 2px, transparent 2px 5px)";
+const HATCH = "repeating-linear-gradient(45deg, var(--line-strong) 0 3px, var(--surface) 3px 6px)";
 const DOTS = "repeating-linear-gradient(90deg, var(--surface) 0 2px, transparent 2px 4px)";
 const SEGMENTS: { key: keyof Buckets; label: string; style: CSSProperties }[] = [
-  { key: "strong", label: "Strong", style: { background: "var(--good)" } },
-  { key: "moderate", label: "Moderate", style: { background: "var(--good)", backgroundImage: STRIPES } },
-  { key: "near", label: "Near cut-off", style: { background: "var(--warn)" } },
-  { key: "skip", label: "Skip", style: { background: "var(--grey-bg)", boxShadow: "inset 0 0 0 1px var(--line)" } },
+  { key: "strong", label: "Strong", style: { background: "var(--v-strong)" } },
+  { key: "moderate", label: "Moderate", style: { background: "var(--v-moderate)" } },
+  { key: "near", label: "Near cut-off", style: { background: "var(--surface)", backgroundImage: HATCH } },
+  { key: "skip", label: "Skip", style: { background: "var(--v-skip)" } },
   { key: "na", label: "Not rated", style: { background: "var(--muted)", backgroundImage: DOTS } },
 ];
 
 function ScreenBar({ name, b }: { name: string; b: Buckets }) {
   return (
     <div>
-      <div role="img" aria-label={barLabel(name, b)} className="flex h-2.5 gap-0.5 overflow-hidden rounded-full border border-line bg-surface">
+      <div role="img" aria-label={barLabel(name, b)} className="flex h-2.5 gap-0.5 overflow-hidden rounded-full border border-line-strong bg-surface">
         {SEGMENTS.filter((s) => b[s.key] > 0).map((s) => (
           <span key={s.key} style={{ ...s.style, flex: `${b[s.key]} 1 0` }} />
         ))}
@@ -56,9 +56,9 @@ function ScreenBar({ name, b }: { name: string; b: Buckets }) {
   );
 }
 
-const control = "min-h-11 rounded-lg border border-line bg-surface px-3 text-sm focus-visible:outline-2 focus-visible:outline-accent lg:min-h-9";
+const control = "min-h-11 rounded-lg border border-line-strong bg-surface px-3 text-sm focus-visible:outline-2 focus-visible:outline-accent lg:min-h-9";
 const chip = (on: boolean) =>
-  `min-h-11 rounded-full border px-3.5 text-sm lg:min-h-9 ${on ? "border-primary bg-primary font-semibold text-on-primary" : "border-line bg-surface hover:bg-surface2"}`;
+  `min-h-11 rounded-full border px-3.5 text-sm lg:min-h-9 ${on ? "border-ink bg-ink font-semibold text-on-ink" : "border-line-strong bg-surface hover:bg-surface2"}`;
 const th = "px-4 py-2.5 text-left text-xs font-medium text-muted";
 
 /**
@@ -181,7 +181,7 @@ export default function SectorsPage({
       )}
 
       <p className="mb-1 text-xs text-muted sm:hidden">Scroll the table sideways to see every column.</p>
-      <div className="overflow-hidden rounded-xl border border-line bg-surface shadow-sm">
+      <div className="overflow-hidden rounded-xl border border-line bg-surface">
         <div className="overflow-x-auto">
           <table className="w-full min-w-[860px] border-collapse text-sm">
             <caption className="sr-only">Sectors, with how many of their stocks pass the screen. Select a row to open the sector.</caption>
@@ -316,7 +316,7 @@ export default function SectorsPage({
                       aria-label={`Page ${n}`}
                       aria-current={n === pg.page ? "page" : undefined}
                       onClick={() => setPageAsked(n)}
-                      className={`num min-h-11 min-w-11 rounded-lg border text-sm lg:min-h-9 lg:min-w-9 ${n === pg.page ? "border-primary bg-primary font-semibold text-on-primary" : "border-line bg-surface hover:bg-surface2"}`}
+                      className={`num min-h-11 min-w-11 rounded-lg border text-sm lg:min-h-9 lg:min-w-9 ${n === pg.page ? "border-ink bg-ink font-semibold text-on-ink" : "border-line-strong bg-surface hover:bg-surface2"}`}
                     >
                       {n}
                     </button>

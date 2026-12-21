@@ -30,9 +30,9 @@ export type AddProps = {
 const primary =
   "inline-flex min-h-11 items-center justify-center rounded-full border border-primary bg-primary px-5 text-sm font-semibold text-on-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:cursor-not-allowed disabled:opacity-50 lg:min-h-9";
 const quiet =
-  "inline-flex min-h-11 items-center justify-center rounded-full border border-line bg-surface px-4 text-sm hover:bg-surface2 focus-visible:outline-2 focus-visible:outline-accent lg:min-h-9";
+  "inline-flex min-h-11 items-center justify-center rounded-full border border-line-strong bg-surface px-4 text-sm hover:bg-surface2 focus-visible:outline-2 focus-visible:outline-accent lg:min-h-9";
 const link = "inline-flex min-h-11 items-center px-1 text-sm font-medium text-accent hover:underline focus-visible:outline-2 focus-visible:outline-accent lg:min-h-9";
-const box = "rounded-lg border border-line bg-surface p-3 text-sm";
+const box = "rounded-lg border border-line-strong bg-surface p-3 text-sm";
 
 const NOTE = "Only you will see this stock. It is not starred, and it does not change the sector benchmark.";
 
@@ -266,7 +266,7 @@ export default function AddToDashboard({
         <label htmlFor={ids.full} className="sr-only">
           Sector
         </label>
-        <select id={ids.full} value={fullChoice} onChange={(e) => (setFullChoice(e.target.value), onPlace(e.target.value))} className="min-h-11 w-full max-w-sm rounded-lg border border-line bg-surface px-3 text-sm lg:min-h-9">
+        <select id={ids.full} value={fullChoice} onChange={(e) => (setFullChoice(e.target.value), onPlace(e.target.value))} className="min-h-11 w-full max-w-sm rounded-lg border border-line-strong bg-surface px-3 text-sm lg:min-h-9">
           {sectors.map((s) => (
             <option key={s.name} value={s.name}>
               {s.name} · {s.built ? "Built from Yahoo" : "Listed"} · {s.stocks.length} stocks
@@ -328,7 +328,7 @@ export default function AddToDashboard({
                 onChange={(e) => (setName(e.target.value), setAlt(null))}
                 maxLength={40}
                 autoComplete="off"
-                className="min-h-11 w-full max-w-sm rounded-lg border border-line bg-surface px-3 text-sm lg:min-h-9"
+                className="min-h-11 w-full max-w-sm rounded-lg border border-line-strong bg-surface px-3 text-sm lg:min-h-9"
               />
               <datalist id={`${ids.name}-list`}>
                 {[preview.yahooIndustry, preview.yahooSector].filter((x): x is string => !!x).map((x) => (
@@ -396,7 +396,7 @@ export default function AddToDashboard({
           <legend className="mb-1 text-sm font-semibold">More than one sector fits. Choose one</legend>
           <div className="space-y-1">
             {options.map((o) => (
-              <label key={o.name} className="flex min-h-11 cursor-pointer items-center gap-3 rounded-lg border border-line px-3 py-1.5 text-sm hover:bg-surface2 lg:min-h-9">
+              <label key={o.name} className="flex min-h-11 cursor-pointer items-center gap-3 rounded-lg border border-line-strong px-3 py-1.5 text-sm hover:bg-surface2 lg:min-h-9">
                 <input type="radio" name={ids.choice} value={o.name} checked={choice === o.name} onChange={() => pick(o.name)} className="size-4 accent-[var(--primary)]" />
                 <span>
                   <span className="font-medium">{o.name}</span>
@@ -411,7 +411,7 @@ export default function AddToDashboard({
       ) : changing ? (
         <div className="flex flex-wrap items-center gap-2 text-sm">
           <label htmlFor={ids.change}>Place it in</label>
-          <select id={ids.change} value={choice} onChange={(e) => pick(e.target.value)} className="min-h-11 rounded-lg border border-line bg-surface px-3 text-sm lg:min-h-9">
+          <select id={ids.change} value={choice} onChange={(e) => pick(e.target.value)} className="min-h-11 rounded-lg border border-line-strong bg-surface px-3 text-sm lg:min-h-9">
             {sectors.map((s) => (
               <option key={s.name} value={s.name}>
                 {s.name}

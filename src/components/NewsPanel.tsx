@@ -5,9 +5,9 @@ import { formatFetched, formatNewsDate, tagStocks, type SectorNews } from "@/lib
 const ALIASES = aliasData as Record<string, string[]>;
 
 const dot: Record<Verdict, string> = {
-  "CONSIDER – Strong": "var(--good)",
-  "CONSIDER – Moderate": "var(--warn)",
-  SKIP: "var(--bad)",
+  "CONSIDER – Strong": "var(--v-strong)",
+  "CONSIDER – Moderate": "var(--v-moderate)",
+  SKIP: "var(--muted)",
   "n/a": "var(--muted)",
 };
 
@@ -44,7 +44,7 @@ export default function NewsPanel({
   }
 
   return (
-    <section aria-label={`${sector} news`} className="rounded-xl border border-line bg-surface p-5 shadow-sm">
+    <section aria-label={`${sector} news`} className="rounded-xl border border-line bg-surface p-5">
       <div className="flex flex-wrap items-start justify-between gap-2">
         <div>
           <h3 className="text-base font-semibold tracking-tight">Latest news</h3>
@@ -106,7 +106,7 @@ export default function NewsPanel({
 
       <p className="mt-4 text-[11px] leading-relaxed text-muted">
         Collected automatically from Google News and not reviewed. A stock tag means its name appears in the headline; the dot shows
-        its current screen result (green Strong, amber Moderate, red Skip). A tag does not say whether the news is good or bad for the
+        its current screen result (black Strong, blue Moderate, grey Skip). A tag does not say whether the news is good or bad for the
         stock, so read the story before acting.
       </p>
     </section>
