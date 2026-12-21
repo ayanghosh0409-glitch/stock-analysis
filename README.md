@@ -71,7 +71,8 @@ never rely on colour: Strong is a filled ink pill, Moderate an outlined pill, Ne
 with its own shape (`Badges.tsx`, `GroupMark.tsx`). Both fonts are self-hosted through `@fontsource-variable`, so the page makes no
 font requests to other sites. The logo is a fixed-colour blue tile (`LogoMark` in `Sidebar.tsx`, also the tab icon in `src/app/icon.svg`).
 A sector page opens with a banner: a small picture, the breadcrumb, the name and a one-line description (`SectorBanner.tsx`,
-`lib/sectorBanner.ts`). The redesign ships in pull requests: the theme and shell on every page (merged), this logo and banner update,
+`lib/sectorBanner.ts`). The sign-in page is a two-panel layout: an ink panel with the big logo and the three listed sectors with the most Strong
+picks (worked out from the data at build time, `lib/signInHighlights.ts`), and a card with Continue with Google or Continue as a guest. The redesign ships in pull requests: the theme and shell on every page (merged), this logo and banner update,
 then the Overview, then All stocks.
 
 Screening aid only, not investment advice.
