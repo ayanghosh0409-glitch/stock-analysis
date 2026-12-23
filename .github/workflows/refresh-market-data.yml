@@ -3,7 +3,12 @@ name: Refresh market data
 on:
   schedule:
     - cron: "30 1 * * 1" # Mondays 07:00 IST (01:30 UTC)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      accept:
+        description: "Symbols whose big price move (over 25%, held back in the last report) you have checked and want written, e.g. TECHM,INFY"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -19,7 +24,16 @@ jobs:
           cache: pip
           cache-dependency-path: scripts/requirements.txt
       - run: pip install -r scripts/requirements.txt
-      - run: python scripts/refresh_market_data.py
+      - name: Test the safeguards
+        run: python -m unittest discover -s scripts -p "test_refresh_market_data.py"
+      - name: Refresh prices (holds back moves over 25%, fails if too few stocks refreshed)
+        env:
+          ACCEPT: ${{ inputs.accept }}
+        run: python scripts/refresh_market_data.py --accept "$ACCEPT"
+      - name: Check the file before it is committed
+        env:
+          ACCEPT: ${{ inputs.accept }}
+        run: python scripts/check_data.py --against HEAD --accept "$ACCEPT"
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"

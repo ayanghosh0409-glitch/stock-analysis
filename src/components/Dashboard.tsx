@@ -46,6 +46,7 @@ import { ALL_STOCKS, OVERVIEW, SECTORS, tabFromHash, hashForTab } from "@/lib/ro
 import type { SiteSector, SiteStock } from "@/lib/siteSearch";
 import { PINS_KEY, defaultPins, effectivePins, parsePins, recentlyBuilt, togglePin, MAX_PINS } from "@/lib/pins";
 import { buildSectorRows } from "@/lib/sectorsPage";
+import { formatDay, freshnessOf } from "@/lib/freshness";
 
 const STORE = "stock-analysis:v1";
 
@@ -376,6 +377,7 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
     t: tally(baseRows.filter((r) => r.sector === sec.name)),
   }));
   const total = useMemo(() => tally(overviewRows), [overviewRows]);
+  const fresh = freshnessOf(data);
   const nearCount = overviewRows.filter((r) => r.borderline).length;
 
   // A search that matches no stock anywhere on the list (not merely none under the current tab or filters) offers a Yahoo lookup.
@@ -592,8 +594,12 @@ export default function Dashboard({ data, news }: { data: Dataset; news: NewsFil
             <>
               <header className="mb-5">
                 <span className="inline-block rounded-full border border-line-strong bg-surface px-3 py-1 text-[11px] font-medium uppercase tracking-wider text-muted">
-                  Sector screener · data as of {data.asOf}
+                  Sector screener
                 </span>
+                <p className="mt-2 text-xs text-muted">
+                  Prices as of {formatDay(fresh.prices)}
+                  {fresh.fundamentals && <> · ROE, ROCE and profit as of {formatDay(fresh.fundamentals)}</>}
+                </p>
                 <h1 className="mt-3 text-3xl sm:text-4xl">
                   Stock Analysis<span className="text-accent"> by sector</span>
                 </h1>

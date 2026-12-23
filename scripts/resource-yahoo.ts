@@ -49,7 +49,9 @@ async function main() {
   const before = JSON.parse(readFileSync(DATA, "utf8")) as Dataset;
   const sectorNames = before.sectors.map((s) => s.name);
   const merges = new Map<string, Merge>();
-  const after: Dataset = { ...before, asOf: new Date().toISOString().slice(0, 10), sectors: [] };
+  const today = new Date().toISOString().slice(0, 10);
+  // Fundamentals are re-sourced here, so this is the date the page shows for them. asOf stays the day of the last price refresh.
+  const after: Dataset = { ...before, fundamentalsAsOf: today, sectors: [] };
 
   for (const sec of before.sectors) {
     const stocks = [];

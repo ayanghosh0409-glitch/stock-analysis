@@ -1,5 +1,7 @@
 {
  "asOf": "2026-12-21",
+ "pricesAsOf": "2026-12-21",
+ "fundamentalsAsOf": "2026-11-18",
  "units": "INR crore unless stated; ROE/ROCE as fractions",
  "sectors": [
   {

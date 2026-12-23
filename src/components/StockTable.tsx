@@ -171,7 +171,7 @@ export default function StockTable({
                 <td className="px-3 py-2 text-right"><Delta value={s.roce} bench={r.bench.roce} /></td>
                 <td className="num px-3 py-2 text-right">{fmtX(s.pe)}</td>
                 <td className="px-3 py-2"><VerdictBadge v={r.verdict} borderline={r.borderline} /></td>
-                <td className="px-3 py-2"><ConsistencyBadge c={r.consistency} /></td>
+                <td className="px-3 py-2"><ConsistencyBadge c={r.consistency} notes={r.stock.notes} /></td>
                 <td className="px-3 py-2">
                   <div className="flex items-center justify-end gap-2">
                     <span className="num text-xs text-muted">{typeof r.cagr === "number" ? fmtPct(r.cagr) : r.cagr === "n/m" ? "n/m" : "–"}</span>

@@ -61,7 +61,7 @@ export default function StockDetail({
         <div className="flex flex-wrap items-center gap-2">
           <VerdictBadge v={row.verdict} borderline={row.borderline} />
           {row.borderline && row.verdict !== "SKIP" && <NearCutoffBadge points={Math.round(BORDERLINE_BAND * 100)} />}
-          <ConsistencyBadge c={row.consistency} />
+          <ConsistencyBadge c={row.consistency} notes={s.notes} />
         </div>
         <p className="text-sm">{explain(s, row.bench)}</p>
         <p className="text-xs text-muted">

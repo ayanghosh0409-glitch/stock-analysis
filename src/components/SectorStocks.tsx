@@ -225,7 +225,7 @@ export default function SectorStocks({
                         <td className="px-4 py-2.5">
                           <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
                             <Arrows history={s.profitHistory} />
-                            <ConsistencyBadge c={r.consistency} />
+                            <ConsistencyBadge c={r.consistency} notes={s.notes} />
                           </div>
                         </td>
                         <td className="px-4 py-2.5">
