@@ -35,4 +35,13 @@ export type BuiltInfo = {
 
 export type Sector = { name: string; title: string; stocks: Stock[]; built?: BuiltInfo };
 
-export type Dataset = { asOf: string; units: string; sectors: Sector[] };
+export type Dataset = {
+  /** The day of the last price refresh. Kept for older readers; the page uses the two dates below. */
+  asOf: string;
+  /** When price, 52-week range, market cap and P/E were last refreshed (the Monday job). */
+  pricesAsOf?: string;
+  /** When ROE, ROCE, profit and the other fundamentals were last re-sourced from Yahoo. They change only with company results. */
+  fundamentalsAsOf?: string;
+  units: string;
+  sectors: Sector[];
+};

@@ -212,8 +212,22 @@ reads that file, so a failed fetch never breaks the page: the previous headlines
 `scripts/refresh_market_data.py`, which uses `yfinance` to update price and 52-week high/low, rescales market cap and P/E by
 the price change, writes `data/refresh-report.md`, and commits. A push redeploys the site.
 
-If a ticker fails, its previous values are kept and listed in the report. `yfinance` is unofficial and can break;
-the job fails only if nothing could be refreshed.
+If a ticker fails, its previous values are kept and listed in the report. `yfinance` is unofficial and can break.
+
+Because a push to `main` goes live at once, the job has three safeguards:
+
+- **Big moves are held.** A price that moved more than 25% since the last refresh (a split, a demerger or a bad value) is not
+  written. The stock keeps its old values and is listed under "Held back" in `data/refresh-report.md`. Once you have checked
+  the move is real, run the workflow by hand from the Actions tab and put the symbol in **accept** (for example `TECHM`).
+- **Too few refreshed means nothing is published.** If fewer than 80% of the stocks refreshed, the job writes nothing and fails.
+- **A check before the commit.** `scripts/check_data.py` runs between the refresh and the commit. It stops the commit if a
+  stock is missing, duplicated or added, a number is not positive, a price is outside its 52-week range, or a price or
+  market cap jumped more than 25% without being accepted.
+
+The tests for these are `scripts/test_refresh_market_data.py`; the workflow runs them first.
+
+The page shows two dates: **prices as of** (`pricesAsOf`, set by this job) and **fundamentals as of** (`fundamentalsAsOf`,
+set when the figures are re-sourced from Yahoo by the "Re-source stocks from Yahoo" workflow). `asOf` is kept for older readers.
 
 Fundamentals are **not** refreshed by this job. Update them after results (Aug, Nov, Feb, May quarterly; May–June annual).
 

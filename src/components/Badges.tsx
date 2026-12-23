@@ -17,6 +17,8 @@ const PILL: Record<GroupKey, { background: string; color: string; border: string
   na: { background: "transparent", color: "var(--muted)", border: "1px dashed var(--line-strong)" },
 };
 
+import { oneOffNote } from "@/lib/oneOff";
+
 export function GroupPill({ group, title }: { group: GroupKey; title?: string }) {
   const { background, color, border } = PILL[group];
   return (
@@ -60,8 +62,19 @@ export function PeerBadge({ health }: { health: PeerHealth }) {
 }
 
 /** The profit trend as a plain word, next to its arrows. Ink, except when there is nothing to judge by. */
-export function ConsistencyBadge({ c }: { c: Consistency }) {
-  return <span className={`text-[13px] ${c === "Insufficient data" ? "text-muted" : "font-medium"}`}>{c}</span>;
+export function ConsistencyBadge({ c, notes }: { c: Consistency; notes?: readonly string[] }) {
+  const oneOff = oneOffNote(notes);
+  return (
+    <span className="inline-flex flex-wrap items-center gap-x-1.5">
+      <span className={`text-[13px] ${c === "Insufficient data" ? "text-muted" : "font-medium"}`}>{c}</span>
+      {oneOff && (
+        // Words and a symbol, not colour alone, so it reads the same without colour vision.
+        <span className="whitespace-nowrap text-[11px] text-muted" title={oneOff} aria-label={`One-off in profit: ${oneOff}`}>
+          ⚠ one-off
+        </span>
+      )}
+    </span>
+  );
 }
 
 /** For a stock that passes but only just: the verdict pill says Strong or Moderate, and this says the call is close. */
